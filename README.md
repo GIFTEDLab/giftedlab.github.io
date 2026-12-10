@@ -26,6 +26,10 @@ Add a new publication by copying a record in `_data/publications.json`. Use a un
 
 The Publications page groups all works by `year`, newest first. Include `published` as `YYYY-MM-DD` or `YYYY-MM` when available to sort within that year. Use the online publication date or first preprint submission, or the issue month when only that is known. Year-only entries follow the dated ones. The optional type filter uses `group`.
 
+Every record needs an `area` matching an ID in `_data/lab.json` under `research`. Research uses the same publication cards, grouped by that primary topic. Add a `related_figures` list with `src` and `title` for supporting illustrations. The main graphical abstract stays with the publication.
+
+Home uses `home.selection` in `_data/lab.json` for both Selected publications and the banner. It includes papers strictly above the citation threshold plus journal articles and arXiv preprints from the selected focus areas and year. To refresh the Google Scholar snapshot, update `scholar_as_of` and `scholar_citations` using publication IDs. The optional `short_title` on a publication supplies its banner caption. The `first_slide` entry sets the opening paper. The banner advances every seven seconds unless paused or offscreen, and starts paused when reduced motion is enabled.
+
 ## Sources
 
 The [original Google Site](https://sites.google.com/site/junwang2020umd/) supplies the lab content and legacy citations. Publication resources also draw on the [Jun Wang Google Scholar profile](https://scholar.google.com/citations?user=hnPB1o8AAAAJ), DOI and preprint records, the [lab’s GitHub organization](https://github.com/GIFTEDLab), and [Shaoliang Yang’s publication figures and code links](https://nbbllxx0.github.io/). Newly drawn publication visuals are marked “Visual summary.” Article figures and institutional marks retain their respective rights. The repository license applies to the website code.

@@ -1,6 +1,8 @@
 [
   {
     "id": "llm-optimization",
+    "area": "human-ai",
+    "short_title": "LLM control of topology optimization",
     "title": "Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -37,6 +39,7 @@
   },
   {
     "id": "style-ih-gan",
+    "area": "data-driven-design",
     "title": "Style-IH-GAN: diverse inverse homogenization and continuous graded synthesis of cellular metamaterials",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -65,6 +68,7 @@
   },
   {
     "id": "ch-wgan",
+    "area": "data-driven-design",
     "title": "CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -93,6 +97,7 @@
   },
   {
     "id": "neural-basis",
+    "area": "geometric-modeling",
     "title": "Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures",
     "authors": "Shaoliang Yang, Jun Wang",
     "year": 2026,
@@ -117,10 +122,17 @@
       "height": 700
     },
     "figure_label": "Figure from the authors",
-    "figure_source": "https://nbbllxx0.github.io/assets/pubs/neuralbasis_arch.jpg"
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/neuralbasis_arch.jpg",
+    "related_figures": [
+      {
+        "src": "assets/images/surface-basis-workflow.webp",
+        "title": "Implicit surface families, homogenized properties, and neural surrogate model"
+      }
+    ]
   },
   {
     "id": "quantized-topology",
+    "area": "data-driven-design",
     "title": "To Quantize or Not to Quantize: Effects on Generative Models for Topology Optimization Problems",
     "authors": "Arthur Drake, Qiuyi Chen, Jun Wang, Ardalan Nejat, James K Guest, Mark Fuge",
     "year": 2026,
@@ -148,6 +160,7 @@
   },
   {
     "id": "inverse-design-economics",
+    "area": "data-driven-design",
     "title": "When is it Actually Worth Learning Inverse Design?",
     "authors": "Milad Habibi, Jun Wang, and Mark Fuge",
     "year": 2026,
@@ -179,6 +192,7 @@
   },
   {
     "id": "aerospace-cellular",
+    "area": "architected-materials",
     "title": "High-Performance Aerospace Components Design with Architected Cellular Materials",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2025,
@@ -206,6 +220,7 @@
   },
   {
     "id": "triple-parametric",
+    "area": "geometric-modeling",
     "title": "Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2025,
@@ -238,6 +253,7 @@
   },
   {
     "id": "nurbs-ot",
+    "area": "geometric-modeling",
     "title": "NURBS-OT: An Advanced Model for Generative Curve Modeling",
     "authors": "Shaoliang Yang, Jun Wang, and Kang Wang",
     "year": 2024,
@@ -262,10 +278,17 @@
       "height": 510
     },
     "figure_label": "Figure from the authors",
-    "figure_source": "https://nbbllxx0.github.io/assets/pubs/nurbsot_arch.jpg"
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/nurbsot_arch.jpg",
+    "related_figures": [
+      {
+        "src": "assets/images/nurbs-curve-modeling.webp",
+        "title": "An Advanced Model for Generative NURBS Curve Modeling"
+      }
+    ]
   },
   {
     "id": "mse-inverse-design",
+    "area": "data-driven-design",
     "title": "Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods",
     "authors": "Milad Habibi, Shai Bernard, Jun Wang, and Mark Fuge",
     "year": 2024,
@@ -297,6 +320,7 @@
   },
   {
     "id": "deep-learning-review",
+    "area": "data-driven-design",
     "title": "Deep Learning in Computational Design Synthesis: A Comprehensive Review",
     "authors": "Shubhendu Kumar Singh, Rahul Rai, Raj Pradip Khawale, Darshil Patel, Dustin Bielecki, Ryan Nguyen, Jun Wang, and Zhibo Zhang",
     "year": 2023,
@@ -323,6 +347,7 @@
   },
   {
     "id": "implicit-architected-materials",
+    "area": "architected-materials",
     "title": "Implicitly Represented Architected Materials for Multi-Scale Design and High-Resolution Additive Manufacturing",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2023,
@@ -346,10 +371,17 @@
       "width": 1600,
       "height": 778
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "related_figures": [
+      {
+        "src": "assets/images/implicit-multiscale-design.webp",
+        "title": "Multi-Scale Design with Implicitly Represented Cellular Materials for High-Resolution Structured Materials Design and Manufacturing"
+      }
+    ]
   },
   {
     "id": "composites",
+    "area": "data-driven-design",
     "title": "Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites",
     "authors": "Darshil Patel, Ruoyu Yang, Jun Wang, Rahul Rai, and Gary Dargush",
     "year": 2023,
@@ -373,10 +405,18 @@
       "width": 1600,
       "height": 571
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "related_figures": [
+      {
+        "src": "assets/images/composite-inverse-design.webp",
+        "title": "Optimized geometries and printed composite specimens for target properties"
+      }
+    ],
+    "project_title": "Data-Driven Inverse Design for Property Targeted Novel Architectured Interpenetrating Phase Composites"
   },
   {
     "id": "neural-topology",
+    "area": "topology-optimization",
     "title": "Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2022,
@@ -404,10 +444,21 @@
       "width": 900,
       "height": 480
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Visual summary",
+    "related_figures": [
+      {
+        "src": "assets/images/graded-topology-workflow.webp",
+        "title": "Microstructure property modeling and smoothly graded multiscale topology optimization workflow"
+      },
+      {
+        "src": "assets/images/lattice-benchmarks.webp",
+        "title": "Armadillo and rabbit geometries with optimized lattices"
+      }
+    ]
   },
   {
     "id": "isotropic-orthotropic",
+    "area": "topology-optimization",
     "title": "Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2022,
@@ -435,6 +486,8 @@
   },
   {
     "id": "ih-gan",
+    "area": "data-driven-design",
+    "short_title": "IH-GAN for inverse design of cellular structures",
     "title": "IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures",
     "authors": "Jun Wang, Wei (Wayne) Chen, Daicong Da, Mark Fuge, and Rahul Rai",
     "year": 2022,
@@ -470,6 +523,7 @@
   },
   {
     "id": "graded-nonperiodic",
+    "area": "topology-optimization",
     "title": "Functionally Graded Non-Periodic Cellular Structure Design and Optimization",
     "authors": "Jun Wang and Jida Huang",
     "year": 2021,
@@ -497,12 +551,14 @@
   },
   {
     "id": "conditional-airfoils",
+    "area": "data-driven-design",
+    "short_title": "Designing airfoils for target performance",
     "title": "Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods",
     "authors": "Qiuyi Chen, Jun Wang, Phillip Pope, Wei (Wayne) Chen, and Mark Fuge",
     "year": 2021,
     "published": "2021-12-06",
     "group": "Journal articles",
-    "citation": "Qiuyi Chen, Jun Wang, Phillip Pope, Wei (Wayne) Chen, and Mark Fuge. &quot;Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods.&quot; Journal of Mechanical Design (2021). <a href=\"https://doi.org/10.1115/1.4052846\">https://doi.org/10.1115/1.4052846</a>. [<a href=\"https://drive.google.com/file/d/1hi-Kwrh2H4KcY9vTGMASUT8m1zsqYXoS/view?usp=sharing\">PDF</a>]",
+    "citation": "Qiuyi Chen, Jun Wang, Phillip Pope, Wei (Wayne) Chen, and Mark Fuge. &quot;Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods.&quot; Journal of Mechanical Design (2021). <a href=\"https://doi.org/10.1115/1.4052846\">https://doi.org/10.1115/1.4052846</a>. [<a href=\"https://drive.google.com/file/d/1hi-Kwrh2H4KcY9vTGMASUT8m1zsqYXoS/view?usp=sharing\">PDF</a>] [<a href=\"https://drive.google.com/file/d/183Oa4-ud9QiGGmRRUd1hRsEkUuilFXd_/view?usp=sharing\">Alternate PDF</a>]",
     "kind": "Journal article",
     "venue": "Journal of Mechanical Design",
     "primary": "https://doi.org/10.1115/1.4052846",
@@ -528,10 +584,18 @@
       "width": 960,
       "height": 384
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "related_figures": [
+      {
+        "src": "assets/images/airfoil-efficiency.webp",
+        "title": "Airfoil efficiency by number of evaluations for several optimization methods"
+      }
+    ]
   },
   {
     "id": "hierarchical-metamaterials",
+    "area": "architected-materials",
+    "short_title": "Designing non-periodic metamaterials",
     "title": "Hierarchical combinatorial design and optimization of non-periodic metamaterial structures",
     "authors": "Jun Wang, Jesse Callanan, Oladapo Ogunbodede, and Rahul Rai",
     "year": 2020,
@@ -562,6 +626,7 @@
   },
   {
     "id": "conformal-periodic",
+    "area": "architected-materials",
     "title": "Generative design of conformal cubic periodic cellular structures using a surrogate model-based optimization scheme",
     "authors": "Jun Wang and Rahul Rai",
     "year": 2020,
@@ -589,10 +654,17 @@
       "width": 1600,
       "height": 641
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "related_figures": [
+      {
+        "src": "assets/images/periodic-design.webp",
+        "title": "Generative Design of Cellular Structures using Traditional Iterative Design Optimization Scheme"
+      }
+    ]
   },
   {
     "id": "compressive-deformation",
+    "area": "architected-materials",
     "title": "Investigation of Compressive Deformation Behaviors of Cubic Periodic Cellular Structural Cubes through 3D Printed Parts and FE Simulations",
     "authors": "Jun Wang, Rahul Rai, and Jason Armstrong",
     "year": 2019,
@@ -620,10 +692,13 @@
       "width": 1600,
       "height": 723
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "project_title": "Additive Manufacturing and Physical Testing of Metamaterials"
   },
   {
     "id": "sla-stress",
+    "area": "manufacturing-simulation",
+    "short_title": "Predicting stress in 3D-printed parts",
     "title": "Deep Learning-Based Stress Prediction for Bottom-Up SLA 3D Printing Process",
     "authors": "Aditya Khadilkar, Jun Wang, and Rahul Rai",
     "year": 2019,
@@ -655,6 +730,8 @@
   },
   {
     "id": "sla-journal",
+    "area": "manufacturing-simulation",
+    "short_title": "Simulating the pull-up step in 3D printing",
     "title": "Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-lithography",
     "authors": "Jun Wang, Sonjoy Das, Rahul Rai, and Chi Zhou",
     "year": 2018,
@@ -686,10 +763,17 @@
       "width": 1600,
       "height": 597
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "related_figures": [
+      {
+        "src": "assets/images/manufacturing-surrogate.webp",
+        "title": "Surrogate Simulator for Fast Prediction of Advanced Manufacturing Processes using Machine Learning Models"
+      }
+    ]
   },
   {
     "id": "periodic-cell-patent",
+    "area": "architected-materials",
     "title": "Periodic Cellular Structure Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts",
     "authors": "Rahul Rai and Jun Wang",
     "year": 2021,
@@ -721,6 +805,7 @@
   },
   {
     "id": "aperiodic-inference",
+    "area": "geometric-modeling",
     "title": "Inverse Inference of Aperiodic Structures: Decoding Signed Distance Fields Into Learnable Parameters for 3D Reconstruction",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2025,
@@ -749,6 +834,7 @@
   },
   {
     "id": "quantized-heat-sinks",
+    "area": "data-driven-design",
     "title": "To Quantize or Not to Quantize: Effects on Generative Models for 2D Heat Sink Design",
     "authors": "Arthur Drake, Jun Wang, Qiuyi Chen, Ardalan Nejat, James Guest, Mark Fuge",
     "year": 2024,
@@ -776,6 +862,7 @@
   },
   {
     "id": "isogeometric-synthesis",
+    "area": "geometric-modeling",
     "title": "Enhancing Isogeometric Analysis with NURBS-Based Synthesis",
     "authors": "Shaoliang Yang, Kang Wang, Jun Wang",
     "year": 2024,
@@ -804,6 +891,7 @@
   },
   {
     "id": "active-airfoil-learning",
+    "area": "data-driven-design",
     "title": "Training Efficiency Gains in Data-Driven 2D Airfoil Inverse Design using Active Learning",
     "authors": "Jun Wang and Mark Fuge",
     "year": 2024,
@@ -831,6 +919,7 @@
   },
   {
     "id": "inverse-design-cost-conference",
+    "area": "data-driven-design",
     "title": "When Is it Actually Worth Learning Inverse Design?",
     "authors": "Milad Habibi, Jun Wang, Mark Fuge",
     "year": 2023,
@@ -858,6 +947,7 @@
   },
   {
     "id": "quasi-periodic-microstructures",
+    "area": "architected-materials",
     "title": "Design and Optimization of Quasi-Periodic Volumetric Microstructures by Aperiodic Tiling and Implicit Function",
     "authors": "Jun Wang and Rahul Rai",
     "year": 2023,
@@ -885,6 +975,7 @@
   },
   {
     "id": "air-shield",
+    "area": "manufacturing-simulation",
     "title": "Air Shield Design for Preventing Inhalation on Turbofan-Engines of Passenger-Jets",
     "authors": "Yunchen Li and Jun Wang",
     "year": 2023,
@@ -912,6 +1003,7 @@
   },
   {
     "id": "aerospace-cellular-conference",
+    "area": "architected-materials",
     "title": "Architected Cellular Materials for Aerospace Components Design and Manufacturing",
     "authors": "Sina Rastegarzadeh, Jida Huang, and Jun Wang",
     "year": 2023,
@@ -939,6 +1031,7 @@
   },
   {
     "id": "mse-conference",
+    "area": "data-driven-design",
     "title": "Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods",
     "authors": "Shai Bernard, Jun Wang, Mark Fuge",
     "year": 2022,
@@ -970,6 +1063,7 @@
   },
   {
     "id": "neural-topology-conference",
+    "area": "topology-optimization",
     "title": "Multi-Scale Topology Optimization With Neural Network-Assisted Optimizer",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2022,
@@ -997,6 +1091,7 @@
   },
   {
     "id": "graded-nonperiodic-conference",
+    "area": "topology-optimization",
     "title": "Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme",
     "authors": "Jun Wang and Jida Huang",
     "year": 2021,
@@ -1024,6 +1119,7 @@
   },
   {
     "id": "parameterized-cellular-structures",
+    "area": "topology-optimization",
     "title": "Two-Scale Topology Optimization with Parameterized Cellular Structures",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2021,
@@ -1051,6 +1147,7 @@
   },
   {
     "id": "mechanical-device-composition",
+    "area": "manufacturing-simulation",
     "title": "Learning to Abstract and Compose Mechanical Device Function and Behavior",
     "authors": "Jun Wang, Kevin Chiu, and Mark Fuge",
     "year": 2020,
@@ -1086,6 +1183,7 @@
   },
   {
     "id": "quasi-periodic-conference",
+    "area": "architected-materials",
     "title": "Hierarchical Combinatorial Design and Optimization of Quasi-Periodic Metamaterial Structures",
     "authors": "Jesse Callanan, Oladapo Ogunbodede, Maulikkumar Dhameliya, Jun Wang, and Rahul Rai",
     "year": 2018,
@@ -1117,6 +1215,7 @@
   },
   {
     "id": "cellular-classification",
+    "area": "architected-materials",
     "title": "Classification of Bio-Inspired Periodic Cubic Cellular Materials Based on Compressive Deformation Behaviors of 3D Printed Parts and FE Simulations",
     "authors": "Jun Wang and Rahul Rai",
     "year": 2016,
@@ -1148,6 +1247,7 @@
   },
   {
     "id": "sla-conference",
+    "area": "manufacturing-simulation",
     "title": "Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-Lithography",
     "authors": "Jun Wang, Sonjoy Das, Chi Zhou, and Rahul Rai",
     "year": 2016,
@@ -1179,6 +1279,7 @@
   },
   {
     "id": "ih-gan-workshop",
+    "area": "data-driven-design",
     "title": "IH-GAN: A Conditional Generative Model for Inverse Design of Heterogeneous Cellular Structures",
     "authors": "Jun Wang, Wei (Wayne) Chen, Daicong Da, Mark Fuge, and Rahul Rai",
     "year": 2022,
@@ -1214,10 +1315,13 @@
       "width": 1600,
       "height": 610
     },
-    "figure_label": "Lab research figure"
+    "figure_label": "Lab research figure",
+    "project_title": "Inverse Design of Cellular Metamaterials using Deep Generative Models"
   },
   {
     "id": "periodic-cell-band-gaps",
+    "area": "human-ai",
+    "short_title": "Lattice design for vibration isolation",
     "title": "Selecting and verifying load-bearing periodic cells for elastic-wave band gaps with numerical acceptance checks",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1254,6 +1358,8 @@
   },
   {
     "id": "agenticto-solver-checked-release",
+    "area": "human-ai",
+    "short_title": "From a design brief to a solver-checked structure",
     "title": "From topology-optimization brief to solver-checked release: separating intent, admissibility and acceptance knowledge for language agents",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1290,6 +1396,8 @@
   },
   {
     "id": "consequence-guided-clarification",
+    "area": "human-ai",
+    "short_title": "When should a design agent ask for clarification?",
     "title": "Consequence-guided clarification: releasing minimum-compliance topology-optimized designs from incomplete specifications",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1326,6 +1434,8 @@
   },
   {
     "id": "classical-baselines-topology-speed",
+    "area": "gpu-acceleration",
+    "short_title": "Measuring speedups in topology optimization",
     "title": "How the Classical Baseline Shapes Machine-Learning Speed Claims in Topology Optimization",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1362,6 +1472,8 @@
   },
   {
     "id": "impossible-engineering-problems",
+    "area": "human-ai",
+    "short_title": "Can language models spot impossible problems?",
     "title": "Language models can notice an impossible engineering problem yet still report it as solved",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1398,6 +1510,8 @@
   },
   {
     "id": "lattice-registry",
+    "area": "human-ai",
+    "short_title": "Checking thermal and mechanical requirements",
     "title": "A property-registry contract for retrieve-or-refuse thermal-mechanical lattice search",
     "authors": "Shaoliang Yang, Henry Chu, Zu Yashengjiang, and Jun Wang",
     "year": 2026,
@@ -1434,6 +1548,7 @@
   },
   {
     "id": "saferestore",
+    "area": "inspection-reliability",
     "title": "SafeRestore: Detector-Relative Risk Certificates for Selective Industrial Image Restoration",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1470,6 +1585,8 @@
   },
   {
     "id": "simp-density-floor",
+    "area": "gpu-acceleration",
+    "short_title": "Checking convergence in 3D topology optimization",
     "title": "When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1506,6 +1623,7 @@
   },
   {
     "id": "inspection-super-resolution",
+    "area": "inspection-reliability",
     "title": "Does Super-Resolution Preserve Defect Evidence? A Low-False-Call Benchmark for Semiconductor Inspection",
     "authors": "Shaoliang Yang and Jun Wang",
     "year": 2026,
@@ -1542,6 +1660,7 @@
   },
   {
     "id": "bearing-reliability",
+    "area": "inspection-reliability",
     "title": "Empirical Calibration and Conditional-Reliability Diagnostics for Bearing RUL Prediction under Operating-Regime Shift",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1578,6 +1697,8 @@
   },
   {
     "id": "itersimp",
+    "area": "human-ai",
+    "short_title": "LLM-guided changes to high-stress regions",
     "title": "IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1610,10 +1731,18 @@
       "height": 683
     },
     "figure_label": "Figure from the authors",
-    "figure_source": "https://nbbllxx0.github.io/assets/pubs/itersimp_arch.jpg"
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/itersimp_arch.jpg",
+    "related_figures": [
+      {
+        "src": "assets/images/stress-aware-topology.webp",
+        "title": "Side-by-side topology optimization results for different intervention policies"
+      }
+    ]
   },
   {
     "id": "galerkin-multigrid",
+    "area": "gpu-acceleration",
+    "short_title": "Solving 3D elasticity problems on a single GPU",
     "title": "A Matrix-Free Galerkin Multigrid Solver and Failure-Mode Screen for Single-GPU 3D SIMP Linear Systems",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1650,6 +1779,8 @@
   },
   {
     "id": "fused-kernels",
+    "area": "gpu-acceleration",
+    "short_title": "Fusing GPU kernels for 3D topology optimization",
     "title": "Matrix-Free 3D SIMP Topology Optimization with Fused Gather-GEMM-Scatter Kernels",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1686,6 +1817,8 @@
   },
   {
     "id": "llm-optimization-preprint",
+    "area": "human-ai",
+    "short_title": "How a language model adjusts solver settings",
     "title": "Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization",
     "authors": "Shaoliang Yang, Jun Wang and Yunsheng Wang",
     "year": 2026,
@@ -1721,6 +1854,8 @@
   },
   {
     "id": "autosimp",
+    "area": "human-ai",
+    "short_title": "AutoSiMP turns written briefs into designs",
     "title": "AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control",
     "authors": "Shaoliang Yang, Jun Wang, and Yunsheng Wang",
     "year": 2026,
@@ -1753,10 +1888,17 @@
       "height": 1050
     },
     "figure_label": "Figure from the authors",
-    "figure_source": "https://nbbllxx0.github.io/assets/pubs/autosimp_arch.jpg"
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/autosimp_arch.jpg",
+    "related_figures": [
+      {
+        "src": "assets/images/autosimp-workflow.webp",
+        "title": "AutoSiMP workflow linking a design brief, solver settings, and an optimized structure"
+      }
+    ]
   },
   {
     "id": "cellular-design-thesis",
+    "area": "architected-materials",
     "title": "Integrated Framework for Design Exploration and Analysis of Periodic, Non-periodic, and Quasi-periodic Cellular Structures Based Components",
     "authors": "Jun Wang",
     "year": 2019,
@@ -1784,6 +1926,7 @@
   },
   {
     "id": "ih-gan-preprint",
+    "area": "data-driven-design",
     "title": "IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures",
     "authors": "Jun Wang, Wei Chen, Mark Fuge, and Rahul Rai",
     "year": 2021,
@@ -1806,7 +1949,7 @@
         "href": "https://github.com/GIFTEDLab/IH-GAN_CMAME_2022"
       }
     ],
-    "citation": "Jun Wang, Wei Chen, Mark Fuge, and Rahul Rai. “IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.” arXiv (2021). <a href=\"https://arxiv.org/abs/2103.02588\">Preprint</a>.",
+    "citation": "Jun Wang, Wei Chen, Mark Fuge, and Rahul Rai. “IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.” arXiv (2021). <a href=\"https://arxiv.org/abs/2103.02588\">Preprint</a>. [<a href=\"https://arxiv.org/pdf/2103.02588.pdf\">PDF</a>]",
     "abstract": "The preprint introduces a conditional GAN for finding diverse unit-cell geometries from target material properties, using compact implicit parameterizations.",
     "abstract_source": "https://arxiv.org/abs/2103.02588",
     "image": {
@@ -1819,6 +1962,7 @@
   },
   {
     "id": "anisotropic-microstructures",
+    "area": "topology-optimization",
     "title": "Study the Effect of Microstructures with Anisotropic Mechanical Properties in Two-Scale Topology Optimization",
     "authors": "Sina Rastegarzadeh, Jun Wang, and Jida Huang",
     "year": 2021,

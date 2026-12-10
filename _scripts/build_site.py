@@ -6,7 +6,6 @@ from html import escape
 from pathlib import Path
 from string import Template
 import json
-import re
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -15,7 +14,7 @@ SITE_URL = "https://giftedlab.github.io/"
 EMAIL = "jwang22@scu.edu"
 SCU = "https://www.scu.edu/"
 SCHOLAR = "https://scholar.google.com/citations?user=hnPB1o8AAAAJ&hl=en"
-EXPANSION = "Geometric Informatics For Technology, Engineering, and Design"
+EXPANSION = "Geometric Informatics for Technology, Engineering, and Design"
 ADDRESS = "500 El Camino Real, Santa Clara, CA 95053"
 MAP = "https://www.google.com/maps/search/?api=1&query=500+El+Camino+Real+Santa+Clara+CA+95053"
 SCU_LOGO = {
@@ -45,12 +44,28 @@ def read_data(filename):
 
 
 LAB = read_data("lab.json")
-PUBLICATIONS = read_data("publications.json")
+PUBLICATIONS = sorted(
+    read_data("publications.json"),
+    key=lambda paper: (paper["year"], paper.get("published", "")),
+    reverse=True,
+)
 SOFTWARE = read_data("software.json")
 HOME = LAB["home"]
-PAPER_BY_ID = {paper["id"]: paper for paper in PUBLICATIONS}
+BY_AREA = {area["id"]: [] for area in LAB["research"]}
+for paper in PUBLICATIONS:
+    BY_AREA[paper["area"]].append(paper)
+if len({paper["id"] for paper in PUBLICATIONS}) != len(PUBLICATIONS):
+    raise ValueError("Publication IDs must be unique.")
 BASE = Template((REPO / "_templates" / "base.html").read_text(encoding="utf-8"))
-STYLE_VERSION = sha256((REPO / "assets" / "site.css").read_text(encoding="utf-8").encode("utf-8")).hexdigest()[:12]
+
+
+def asset_version(filename):
+    source = (REPO / "assets" / filename).read_text(encoding="utf-8")
+    return sha256(source.encode("utf-8")).hexdigest()[:12]
+
+
+STYLE_VERSION = asset_version("site.css")
+SCRIPT_VERSION = asset_version("site.js")
 
 
 def url(route=""):
@@ -197,9 +212,8 @@ def drawer(label, body, css="drawer", summary_css=""):
     )
 
 
-def paper_card(paper, element_id=True, eager=False):
+def paper_card(paper):
     title = paper["title"]
-    identifier = f' id="{paper["id"]}"' if element_id else ""
     year, group = paper["year"], paper["group"]
     controls = "".join(button(item["href"], item["label"]) for item in paper["actions"])
     abstract = escape(paper["abstract"])
@@ -208,9 +222,15 @@ def paper_card(paper, element_id=True, eager=False):
         abstract += f'</p><p class="meta">Research summary. {source_link}'
     controls += drawer("Abstract", f'<div class="abstract-text"><p>{abstract}</p></div>', "paper-disclosure", "button")
     citation = drawer("Citation", f'<div class="abstract-text paper-citation"><p>{paper["citation"]}</p></div>', "paper-disclosure", "button")
-    image_caption = paper["figure_label"] + " · " + title
-    image = figure(paper["image"], "paper-figure", image_caption, paper.get("figure_source", ""), eager)
-    return f"""<article class="paper"{identifier} data-year="{year}" data-type="{escape(group)}">
+    if paper.get("related_figures"):
+        figures = "".join(
+            f'<p><a href="{ROOT}{escape(item["src"])}" data-zoom data-caption="{escape(item["title"])}">'
+            f'{escape(item["title"])}</a></p>' for item in paper["related_figures"]
+        )
+        controls += drawer("More figures", f'<div class="abstract-text">{figures}</div>', "paper-disclosure", "button")
+    image_caption = paper["figure_label"] + " · " + paper.get("project_title", title)
+    image = figure(paper["image"], "paper-figure", image_caption, paper.get("figure_source", ""))
+    return f"""<article class="paper" id="{paper["id"]}" data-year="{year}" data-type="{escape(group)}">
       {image}
       <div class="paper-content">
         <p class="paper-meta">{year} · {escape(paper["kind"])}</p>
@@ -222,16 +242,62 @@ def paper_card(paper, element_id=True, eager=False):
     </article>"""
 
 
-def area_card(area):
-    return f"""<a class="area-card" href="{url("research")}#{area["id"]}">
-      {img(area["images"][0], True)}
-      <div class="area-card-text"><h3>{escape(area["label"])}</h3><p>{escape(area["summary"])}</p></div>
-    </a>"""
+def area_index(on_research_page=False):
+    prefix = "" if on_research_page else url("research")
+    links = []
+    for area in LAB["research"]:
+        key = area["id"]
+        count = len(BY_AREA[key])
+        links.append(
+            f'<a href="{prefix}#{key}"><span>{escape(area["label"])}</span>'
+            f'<span class="topic-count">{count}<span class="sr-only"> publications</span></span></a>'
+        )
+    return f'<nav class="topic-index" id="topics" aria-label="Research topics">{"".join(links)}</nav>'
+
+
+def selected_publications():
+    selection = HOME["selection"]
+    result = []
+    for paper in PUBLICATIONS:
+        citations = selection["scholar_citations"].get(paper["id"], 0)
+        in_focus = (
+            paper["year"] == selection["focus_year"]
+            and paper["area"] in selection["focus_areas"]
+            and (paper["kind"] == "Journal article" or paper["primary"].startswith("https://arxiv.org/abs/"))
+        )
+        if citations > selection["citation_threshold"] or in_focus:
+            result.append(paper)
+    return result
+
+
+def publication_banner(papers):
+    first = HOME["selection"]["first_slide"]
+    ordered = sorted(papers, key=lambda p: p["id"] != first)
+    slides = []
+    for index, paper in enumerate(ordered):
+        hidden = " hidden" if index else ""
+        title = escape(paper.get("short_title", paper["title"]))
+        slides.append(f"""<a class="banner-slide" href="#{paper["id"]}"{hidden}>
+          {img(paper["image"], eager=index == 0)}
+          <span class="banner-caption">{title} <span aria-hidden="true">→</span></span>
+        </a>""")
+    return f"""<section class="publication-banner" aria-roledescription="carousel" aria-label="Selected publications">
+      <div class="banner-bar">
+        <span class="eyebrow">Featured research</span>
+        <div class="banner-controls" hidden>
+          <span class="banner-counter">1 / {len(slides)}</span>
+          <button type="button" data-step="-1" aria-label="Previous publication"><span class="chevron"></span></button>
+          <button type="button" class="banner-toggle" aria-label="Pause slideshow"><span></span></button>
+          <button type="button" data-step="1" aria-label="Next publication"><span class="chevron"></span></button>
+        </div>
+      </div>
+      <div class="banner-slides" aria-live="off">{"".join(slides)}</div>
+    </section>"""
 
 
 def home_page():
-    featured = "".join(paper_card(PAPER_BY_ID[paper_id], False, True) for paper_id in ["llm-optimization", "style-ih-gan"])
-    selected = "".join(area_card(area) for area in LAB["research"][:3])
+    selected = selected_publications()
+    featured = "".join(paper_card(paper) for paper in selected)
     headline_news = [
         ("LLMs as optimization controllers", "Published in Advances in Engineering Software", "news-1"),
         ("Style-IH-GAN published", "Published in Engineering with Computers", "news-2"),
@@ -249,10 +315,7 @@ def home_page():
           <p class="lead">The GIFTED Lab develops computational methods to design, simulate, and manufacture engineered systems.</p>
           <div class="action-set">{button(url("research"), "Explore research", True)}{button(url("publications"), "View publications")}</div>
         </div>
-        <figure class="hero-figure">
-          {img(HOME["hero"], True)}
-          <figcaption>Architected cellular materials</figcaption>
-        </figure>
+        {publication_banner(selected)}
       </div>
     </section>
     <section class="section" aria-labelledby="about">
@@ -272,11 +335,11 @@ def home_page():
     </section>
     <section class="section">
       <div class="wrap">
-        {section_head("Research", url("research"), "All research areas")}
-        <div class="areas-grid">{selected}</div>
+        {section_head("Research", url("research"), "Browse by topic")}
+        {area_index()}
       </div>
     </section>
-    <section class="section section-tint">
+    <section class="section section-tint" id="selected-publications">
       <div class="wrap">
         {section_head("Selected publications", url("publications"), "All publications")}
         <div class="paper-list">{featured}</div>
@@ -288,51 +351,24 @@ def home_page():
     </section>"""
 
 
-def article_key(text):
-    return "".join(ch.lower() for ch in text if ch.isalnum()).replace("twodimensional", "2d")
-
-
-def find_paper(reference):
-    links = set(reference["urls"])
-    for paper in PUBLICATIONS:
-        if any(action["href"] in links for action in paper["actions"]):
-            return paper
-    key = article_key(reference["title"])
-    return next((paper for paper in PUBLICATIONS if article_key(paper["title"]) == key), None)
-
-
 def research_page():
-    areas = LAB["research"]
-    related = ["llm-optimization", "style-ih-gan", "implicit-architected-materials", "sla-journal", "neural-topology"]
-    nav = "".join(link("#" + area["id"], area["label"], "button") for area in areas)
-    nav += link("#project-gallery", "Project gallery", "button")
-    rows = []
-    for area, paper_id in zip(areas, related):
-        refs = []
-        for reference in area["references"]:
-            paper = find_paper(reference)
-            record_link = link(url("publications") + "#" + paper["id"], "Publication details", "record-link") if paper else ""
-            refs.append(f'<li>{reference["citation"]} {record_link}</li>')
-        refs_list = f'<ul class="reference-list">{"".join(refs)}</ul>'
-        figures = "".join(figure(asset) for asset in area["images"])
-        description = body_paragraphs(area["body"]) if area["body"] else f'<p>{escape(area["summary"])}</p>'
-        rows.append(f"""<section id="{area["id"]}">
-          <h2>{escape(area["title"])}</h2>
-          <div class="prose narrow">{description}</div>
-          <div class="image-grid">{figures}</div>
-          <div class="research-paper">{paper_card(PAPER_BY_ID[paper_id], False)}</div>
-          {drawer(f"Related publications ({len(refs)})", refs_list)}
+    sections = []
+    for area in LAB["research"]:
+        key = area["id"]
+        articles = "".join(paper_card(paper) for paper in BY_AREA[key])
+        sections.append(f"""<section class="research-topic" id="{key}" aria-labelledby="{key}-heading">
+          <div class="topic-heading">
+            <h2 id="{key}-heading">{escape(area["title"])}</h2>
+            <a class="text-link" href="#topics">All topics <span aria-hidden="true">↑</span></a>
+          </div>
+          <p class="topic-summary">{escape(area["summary"])}</p>
+          <div class="paper-list">{articles}</div>
         </section>""")
-    gallery = "".join(
-        f'<figure class="gallery-figure">{figure(asset)}<figcaption>{link(ROOT + asset["link"], asset["title"])}</figcaption></figure>'
-        for asset in HOME["gallery"]
-    )
     return f"""{page_heading("Research", LAB["research_intro"])}
-    <div class="subnav"><nav class="wrap pill-navigation" aria-label="Research areas">{nav}</nav></div>
-    <div class="section wrap section-stack">{"".join(rows)}</div>
-    <section class="section section-tint" id="project-gallery"><div class="wrap">
-      <h2 class="gallery-heading">Project gallery</h2><div class="gallery-grid">{gallery}</div>
-    </div></section>"""
+    <div class="wrap section" id="project-gallery">
+      {area_index(on_research_page=True)}
+      {"".join(sections)}
+    </div>"""
 
 
 def publications_page():
@@ -342,8 +378,7 @@ def publications_page():
     years = sorted(by_year, reverse=True)
     groups = []
     for year in years:
-        papers = sorted(by_year[year], key=lambda p: p.get("published", ""), reverse=True)
-        articles = "".join(paper_card(paper) for paper in papers)
+        articles = "".join(paper_card(paper) for paper in by_year[year])
         groups.append(f'<section class="paper-group" id="year-{year}"><h2>{year}</h2><div class="paper-list">{articles}</div></section>')
     year_options = "".join(f'<option value="{year}">{year}</option>' for year in years)
     types = sorted({paper["group"] for paper in PUBLICATIONS})
@@ -516,7 +551,7 @@ def write_page(slug, title, description, content):
     canonical = "" if status_page else f'<link rel="canonical" href="{SITE_URL}{slug + "/" if slug else ""}">'
     html = BASE.substitute(
         root=ROOT, title=escape(title), description=escape(description),
-        style_version=STYLE_VERSION,
+        style_version=STYLE_VERSION, script_version=SCRIPT_VERSION,
         page_class=slug or "home", canonical=canonical,
         header=header(slug), content=content, footer=footer(),
     ).replace(ROOT, rel)
@@ -527,7 +562,7 @@ def write_page(slug, title, description, content):
 def main():
     pages = [
         ("", "GIFTED Lab at Santa Clara University", "Engineering design with geometry and AI at Santa Clara University.", home_page),
-        ("research", "Research", "Explore the GIFTED Lab’s five areas of engineering design research.", research_page),
+        ("research", "Research", "Browse GIFTED Lab publications by research topic, from language agents and GPU solvers to materials and manufacturing.", research_page),
         ("publications", "Publications", "Papers, graphical abstracts, and code from the GIFTED Lab.", publications_page),
         ("team", "Team", "Meet the GIFTED Lab’s researchers and alumni at Santa Clara University.", team_page),
         ("teaching", "Teaching", "Courses taught by Jun Wang at Santa Clara University, University of Maryland, and University at Buffalo.", teaching_page),
