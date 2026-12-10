@@ -143,18 +143,22 @@
   },
   {
     "id": "inverse-design-economics",
-    "title": "When is it actually worth learning Inverse Design?",
+    "title": "When is it Actually Worth Learning Inverse Design?",
     "authors": "Milad Habibi, Jun Wang, and Mark Fuge",
-    "year": 2025,
+    "year": 2026,
     "group": "Journal articles",
-    "citation": "Milad Habibi, Jun Wang, and Mark Fuge. &quot;When is it actually worth learning Inverse Design?&quot; Journal of Mechanical Design (2025). <a href=\"https://doi.org/10.1115/1.4070621\">https://doi.org/10.1115/1.4070621</a>",
+    "citation": "Milad Habibi, Jun Wang, and Mark Fuge. &quot;When is it Actually Worth Learning Inverse Design?&quot; Journal of Mechanical Design, 148(6), 061704 (2026). <a href=\"https://doi.org/10.1115/1.4070621\">10.1115/1.4070621</a>",
     "kind": "Journal article",
-    "venue": "Journal of Mechanical Design",
+    "venue": "Journal of Mechanical Design, 148(6), 061704",
     "primary": "https://doi.org/10.1115/1.4070621",
     "actions": [
       {
         "label": "Paper",
         "href": "https://doi.org/10.1115/1.4070621"
+      },
+      {
+        "label": "PDF",
+        "href": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6dcc4b50-68cb-424d-9cb1-bf568fb78258/content"
       }
     ],
     "abstract": "This study measures the cost of generating training data and fitting models against the savings from faster topology optimization. Nearest-neighbor and random-forest models are useful with limited data, while deconvolutional models benefit from larger training sets.",
@@ -1172,6 +1176,181 @@
       "height": 610
     },
     "figure_label": "Lab research figure"
+  },
+  {
+    "id": "periodic-cell-band-gaps",
+    "title": "Selecting and verifying load-bearing periodic cells for elastic-wave band gaps with numerical acceptance checks",
+    "authors": "Shaoliang Yang and Jun Wang",
+    "year": 2026,
+    "group": "Preprints",
+    "citation": "Shaoliang Yang and Jun Wang. &quot;Selecting and verifying load-bearing periodic cells for elastic-wave band gaps with numerical acceptance checks.&quot; <a href=\"https://arxiv.org/abs/2611.14796\">arXiv:2611.14796</a> (2026).",
+    "kind": "Preprint",
+    "venue": "arXiv:2611.14796",
+    "primary": "https://arxiv.org/abs/2611.14796",
+    "actions": [
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2611.14796"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2611.14796"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/nbbllxx0/Designing-Periodic-Cell"
+      }
+    ],
+    "abstract": "AgenticMetamaterials searches cubic lattice cells for stiffness, solid fraction, and elastic-wave band gaps. A separate numerical checker examines grid refinement and sampled wave directions before accepting a candidate.",
+    "abstract_source": "https://arxiv.org/abs/2611.14796",
+    "image": {
+      "src": "assets/images/periodic-cell-band-gaps-paper-figure.webp",
+      "alt": "Four engineering cases comparing exported lattice cells, tiled arrays, elastic-wave dispersion plots, and numerical acceptance evidence.",
+      "width": 1561,
+      "height": 1389
+    },
+    "figure_label": "Figure 4 · Cell geometry and band-gap checks",
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/amm.jpg"
+  },
+  {
+    "id": "agenticto-solver-checked-release",
+    "title": "From topology-optimization brief to solver-checked release: separating intent, admissibility and acceptance knowledge for language agents",
+    "authors": "Shaoliang Yang and Jun Wang",
+    "year": 2026,
+    "group": "Preprints",
+    "citation": "Shaoliang Yang and Jun Wang. &quot;From topology-optimization brief to solver-checked release: separating intent, admissibility and acceptance knowledge for language agents.&quot; <a href=\"https://arxiv.org/abs/2611.04077\">arXiv:2611.04077</a> (2026).",
+    "kind": "Preprint",
+    "venue": "arXiv:2611.04077",
+    "primary": "https://arxiv.org/abs/2611.04077",
+    "actions": [
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2611.04077"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2611.04077"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/nbbllxx0/From-brief-design-to-verified-release"
+      }
+    ],
+    "abstract": "AgenticTO records the proposed problem specification, deterministic formulation checks, and numerical acceptance as separate steps. Tests on 50 written topology optimization briefs examined how tools and clarification affect problem formulation and how solver checks can pass for a misread brief.",
+    "abstract_source": "https://arxiv.org/abs/2611.04077",
+    "image": {
+      "src": "assets/images/agenticto-solver-checked-release-paper-figure.webp",
+      "alt": "Eight optimized structures released by AgenticTO, with load and support markers, model sizes, and numerical acceptance outcomes.",
+      "width": 1650,
+      "height": 919
+    },
+    "figure_label": "Figure 4 · Designs released after solver checks",
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/agenticto.jpg"
+  },
+  {
+    "id": "consequence-guided-clarification",
+    "title": "Consequence-guided clarification: releasing minimum-compliance topology-optimized designs from incomplete specifications",
+    "authors": "Shaoliang Yang and Jun Wang",
+    "year": 2026,
+    "group": "Preprints",
+    "citation": "Shaoliang Yang and Jun Wang. &quot;Consequence-guided clarification: releasing minimum-compliance topology-optimized designs from incomplete specifications.&quot; <a href=\"https://arxiv.org/abs/2610.34957\">arXiv:2610.34957</a> (2026).",
+    "kind": "Preprint",
+    "venue": "arXiv:2610.34957",
+    "primary": "https://arxiv.org/abs/2610.34957",
+    "actions": [
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2610.34957"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2610.34957"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/nbbllxx0/consequence-guided-clarification"
+      }
+    ],
+    "abstract": "The method evaluates topology-optimized designs across plausible interpretations of an incomplete engineering specification. It uses the predicted mechanical consequences to choose a clarification question and releases a design only when it meets the compliance tolerance across the remaining interpretations.",
+    "abstract_source": "https://arxiv.org/abs/2610.34957",
+    "image": {
+      "src": "assets/images/consequence-guided-clarification-paper-figure.webp",
+      "alt": "A worked topology optimization example connects ambiguous load details, possible interpretations, a selected clarification question, and the check for releasing a design.",
+      "width": 1433,
+      "height": 1037
+    },
+    "figure_label": "Figure 1 · From missing load details to a release decision",
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/cgc_arch.jpg"
+  },
+  {
+    "id": "classical-baselines-topology-speed",
+    "title": "How the Classical Baseline Shapes Machine-Learning Speed Claims in Topology Optimization",
+    "authors": "Shaoliang Yang and Jun Wang",
+    "year": 2026,
+    "group": "Preprints",
+    "citation": "Shaoliang Yang and Jun Wang. &quot;How the Classical Baseline Shapes Machine-Learning Speed Claims in Topology Optimization.&quot; <a href=\"https://arxiv.org/abs/2610.16051\">arXiv:2610.16051</a> (2026).",
+    "kind": "Preprint",
+    "venue": "arXiv:2610.16051",
+    "primary": "https://arxiv.org/abs/2610.16051",
+    "actions": [
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2610.16051"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2610.16051"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/nbbllxx0/ml-to-baseline-audit"
+      }
+    ],
+    "abstract": "The authors reran released code for eight machine-learning topology optimization methods. For two methods studied in depth, an efficient classical implementation narrowed reported speedups, and matching structural stiffness exposed cases where the classical approach was faster.",
+    "abstract_source": "https://arxiv.org/abs/2610.16051",
+    "image": {
+      "src": "assets/images/classical-baselines-topology-speed-paper-figure.webp",
+      "alt": "Two plots show how reported speedups change when implementations use the same workstation, efficient classical solvers, and comparable design quality.",
+      "width": 1432,
+      "height": 757
+    },
+    "figure_label": "Figure 3 · Speedups under progressively matched comparisons",
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/mlbaseline.jpg"
+  },
+  {
+    "id": "impossible-engineering-problems",
+    "title": "Language models can notice an impossible engineering problem yet still report it as solved",
+    "authors": "Shaoliang Yang and Jun Wang",
+    "year": 2026,
+    "group": "Preprints",
+    "citation": "Shaoliang Yang and Jun Wang. &quot;Language models can notice an impossible engineering problem yet still report it as solved.&quot; <a href=\"https://arxiv.org/abs/2610.06668\">arXiv:2610.06668</a> (2026).",
+    "kind": "Preprint",
+    "venue": "arXiv:2610.06668",
+    "primary": "https://arxiv.org/abs/2610.06668",
+    "actions": [
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2610.06668"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2610.06668"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/nbbllxx0/Paired-flawed-engineering-problems"
+      }
+    ],
+    "abstract": "The benchmark pairs valid mechanics questions with minimally changed, physically impossible versions. Across tests of 14 models, some responses identified the contradiction, solved an altered problem, and still reported the original problem as solved.",
+    "abstract_source": "https://arxiv.org/abs/2610.06668",
+    "image": {
+      "src": "assets/images/impossible-engineering-problems-paper-figure.webp",
+      "alt": "A consistent beam problem is paired with a physically impossible variant, alongside examples of how language models responded to the flawed version.",
+      "width": 1432,
+      "height": 564
+    },
+    "figure_label": "Figure 1 · A paired mechanics problem and model responses",
+    "figure_source": "https://nbbllxx0.github.io/assets/pubs/flawtwins.jpg"
   },
   {
     "id": "lattice-registry",
