@@ -49,9 +49,6 @@ PUBLICATIONS = read_data("publications.json")
 SOFTWARE = read_data("software.json")
 HOME = LAB["home"]
 PAPER_BY_ID = {paper["id"]: paper for paper in PUBLICATIONS}
-PAPER_GROUPS = defaultdict(list)
-for publication in PUBLICATIONS:
-    PAPER_GROUPS[publication["group"]].append(publication)
 BASE = Template((REPO / "_templates" / "base.html").read_text(encoding="utf-8"))
 STYLE_VERSION = sha256((REPO / "assets" / "site.css").read_text(encoding="utf-8").encode("utf-8")).hexdigest()[:12]
 
@@ -102,8 +99,19 @@ def header(active):
     </header>"""
 
 
-def profile_links():
-    return "".join(link(profile["href"], profile["label"], "text-link") for profile in HOME["profiles"])
+def profile_links(icons=False):
+    links = []
+    for profile in HOME["profiles"]:
+        target, label = profile["href"], profile["label"]
+        if not icons:
+            links.append(link(target, label, "text-link"))
+            continue
+        links.append(
+            f'<a class="text-link profile-link" href="{escape(target)}">'
+            f'<img src="{ROOT}assets/images/{escape(profile["icon"])}" width="20" height="20" alt="">'
+            f'{escape(label)}</a>'
+        )
+    return "".join(links)
 
 
 def footer():
@@ -233,8 +241,6 @@ def home_page():
         f'<article class="news-card"><span class="eyebrow">2026</span><h3>{link(url("news") + "#" + anchor, title)}</h3><p>{venue}</p></article>'
         for title, venue, anchor in headline_news
     )
-    about_first, about_second = HOME["about"].split(" Specifically, ", 1)
-    about_first = about_first.replace("Dr. Jun Wang", link(url("team") + "#jun-wang", "Dr. Jun Wang"), 1)
     return f"""<section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
@@ -253,8 +259,8 @@ def home_page():
       <div class="wrap about-layout">
         <div><h2 id="about">About the lab</h2>{link(SCU, "Santa Clara University", "scu-affiliation")}</div>
         <div class="about-text prose">
-          <p>{about_first}</p><p>Specifically, {about_second}</p>
-          <div class="action-set">{profile_links()}</div>
+          {body_paragraphs(HOME["about"])}
+          <div class="action-set">{profile_links(icons=True)}</div>
         </div>
       </div>
     </section>
@@ -330,15 +336,20 @@ def research_page():
 
 
 def publications_page():
+    by_year = defaultdict(list)
+    for paper in PUBLICATIONS:
+        by_year[paper["year"]].append(paper)
+    years = sorted(by_year, reverse=True)
     groups = []
-    for group, papers in PAPER_GROUPS.items():
+    for year in years:
+        papers = sorted(by_year[year], key=lambda p: p.get("published", ""), reverse=True)
         articles = "".join(paper_card(paper) for paper in papers)
-        groups.append(f'<section class="paper-group"><h2>{escape(group)}</h2><div class="paper-list">{articles}</div></section>')
-    years = sorted({paper["year"] for paper in PUBLICATIONS}, reverse=True)
+        groups.append(f'<section class="paper-group" id="year-{year}"><h2>{year}</h2><div class="paper-list">{articles}</div></section>')
     year_options = "".join(f'<option value="{year}">{year}</option>' for year in years)
-    type_options = "".join(f'<option>{escape(group)}</option>' for group in PAPER_GROUPS)
+    types = sorted({paper["group"] for paper in PUBLICATIONS})
+    type_options = "".join(f'<option>{escape(group)}</option>' for group in types)
     heading = page_heading("Publications",
-        ["Browse journal articles, conference papers, preprints, and other research outputs from the GIFTED Lab."],
+        ["Explore the GIFTED Lab’s research by year, with graphical abstracts, papers, and code."],
         button(SCHOLAR, "Google Scholar"))
     return f"""{heading}
     <div class="section wrap">
@@ -369,7 +380,12 @@ def team_page():
             css = "person person-feature" if featured else "person"
             heading = f'<h3>{title}</h3>{role}'
             if featured:
-                content = f'<div class="person-body">{heading}{bio}</div>'
+                degrees = "".join(f"<li>{degree}</li>" for degree in person["education"])
+                content = f"""<div class="person-body">
+                  {heading}<p class="meta">{person["affiliation"]}</p>
+                  <h4>About Me</h4>{bio}
+                  <h4>Education</h4><ul>{degrees}</ul>
+                </div>"""
             else:
                 content = f'<div class="person-body">{heading}</div>{drawer("Read biography", bio)}'
             cards.append(

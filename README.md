@@ -24,8 +24,12 @@ Open [localhost:8000](http://localhost:8000/).
 
 Add a new publication by copying a record in `_data/publications.json`. Use a unique `id`, add the reference and image, and include public PDF and code links when available. Give a research summary an `abstract_source` link. Rebuild and commit the source and generated HTML together. The Pages workflow verifies that the checked-in pages match their sources.
 
+The Publications page groups all works by `year`, newest first. Include `published` as `YYYY-MM-DD` or `YYYY-MM` when available to sort within that year. Use the online publication date or first preprint submission, or the issue month when only that is known. Year-only entries follow the dated ones. The optional type filter uses `group`.
+
 ## Sources
 
 The [original Google Site](https://sites.google.com/site/junwang2020umd/) supplies the lab content and legacy citations. Publication resources also draw on the [Jun Wang Google Scholar profile](https://scholar.google.com/citations?user=hnPB1o8AAAAJ), DOI and preprint records, the [lab’s GitHub organization](https://github.com/GIFTEDLab), and [Shaoliang Yang’s publication figures and code links](https://nbbllxx0.github.io/). Newly drawn publication visuals are marked “Visual summary.” Article figures and institutional marks retain their respective rights. The repository license applies to the website code.
 
 The site uses the official [Santa Clara University logo](https://www.scu.edu/umc/brand/university-logos/) and [primary palette](https://www.scu.edu/umc/brand/colors/). Aptos and Aptos Light load from the visitor’s device when installed. The CSS font stack supplies fallbacks.
+
+The Home page uses the [GitHub Invertocat](https://brand.github.com/foundations/logo), [Google Scholar logo](https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg), and [LinkedIn “in” logo](https://brand.linkedin.com/downloads). The marks belong to their respective owners.

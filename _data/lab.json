@@ -1,17 +1,24 @@
 {
   "home": {
-    "about": "Dr. Jun Wang (Principal Investigator) is an Assistant Professor in the Department of Mechanical Engineering at Santa Clara University (SCU). He leads SCU&#x27;s GIFTED (Geometric Informatics For Technology, Engineering, and Design) lab. The GIFTED lab aims to push the frontier of research in design and manufacturing by leveraging advanced techniques in geometric modeling, AI/machine learning, and advanced manufacturing. Specifically, the lab focuses on overcoming scientific barriers in achieving Data-Driven Design/Simulation/Manufacturing (Inverse Design &amp; Generative Design), Physics-Driven Design, and Human-AI Collaboration in Engineering Design. The research objective is to leverage Artificial Intelligence, Big Data, and Cloud Computing power to generate diverse yet performance-equivalent designs on short time scales, while maintaining functionality and manufacturability.",
+    "about": [
+      "The GIFTED Lab studies how engineers can work with large language models (LLMs) to formulate and solve design problems. Its <a href=\"{{root}}publications/#autosimp\">AutoSiMP</a> system translates written descriptions of loads and supports into topology optimization problems. As the solver runs, an LLM can use its feedback to <a href=\"{{root}}publications/#llm-optimization\">adjust the optimization settings</a>.",
+      "The lab’s 2026 studies show how a design can <a href=\"{{root}}publications/#agenticto-solver-checked-release\">pass numerical checks</a> even when an AI agent misreads a requirement, such as where a load acts on a beam. When a brief is ambiguous, the lab compares how the design performs under each plausible interpretation to decide <a href=\"{{root}}publications/#consequence-guided-clarification\">what to ask the engineer</a>.",
+      "The lab also develops inverse and generative design methods for cellular materials that meet specific performance and manufacturing requirements."
+    ],
     "profiles": [
       {
         "label": "GitHub",
+        "icon": "github.svg",
         "href": "https://github.com/GIFTEDLab"
       },
       {
         "label": "Google Scholar",
+        "icon": "google-scholar.svg",
         "href": "https://scholar.google.com/citations?user=hnPB1o8AAAAJ&hl=en&authuser=1"
       },
       {
         "label": "LinkedIn",
+        "icon": "linkedin.png",
         "href": "https://www.linkedin.com/in/mejunwang/"
       }
     ],
@@ -735,7 +742,8 @@
         {
           "name": "Jun Wang, Ph.D.",
           "id": "jun-wang",
-          "position": "",
+          "position": "Assistant Professor",
+          "affiliation": "<a href=\"https://www.scu.edu/engineering/academic-programs/department-of-mechanical-engineering/faculty-and-staff/\">Department of Mechanical Engineering</a><br><a href=\"https://www.scu.edu/\">Santa Clara University</a>, Santa Clara, CA, US",
           "photo": {
             "src": "assets/images/jun-wang.webp",
             "alt": "Portrait of Jun Wang, Ph.D.",
@@ -745,44 +753,24 @@
           "bio": [
             {
               "kind": "paragraph",
-              "html": "Assistant Professor"
+              "html": "Dr. Jun Wang leads the Geometric Informatics for Technology, Engineering, and Design (GIFTED) Lab. His research focuses on human–AI collaboration in engineering design. He studies how engineers can guide agents powered by large language models (LLMs) as they formulate and solve topology optimization problems."
             },
             {
               "kind": "paragraph",
-              "html": "<a href=\"https://www.scu.edu/engineering/academic-programs/department-of-mechanical-engineering/faculty-and-staff/\">Department of Mechanical Engineering</a>"
+              "html": "In a <a href=\"{{root}}publications/#impossible-engineering-problems\">2026 study of 14 language models</a>, his group found that some LLMs recognized a physically impossible mechanics problem, solved a modified version, and still reported the original problem as solved. His goal is to advance responsible AI in engineering by helping engineers inspect an agent’s assumptions and verify its recommendations before acting on them."
             },
             {
               "kind": "paragraph",
-              "html": "<a href=\"https://www.scu.edu/\">Santa Clara University</a>, Santa Clara, CA, US"
+              "html": "Dr. Wang also combines geometric modeling, physics-based simulation, and machine learning for inverse and generative design. In 2023, he received a National Science Foundation award through the Computational and Data-Enabled Science and Engineering program for his work on the inverse design of architected cellular materials."
             },
             {
               "kind": "paragraph",
-              "html": "About me: I am an Assistant Professor in the Mechanical Engineering Department at Santa Clara University. I was a Postdoctoral Associate in Mechanical Engineering at the University of Maryland at College Park, working in the<a href=\"https://ideal.umd.edu/\"> IDEAL Lab</a> -- an interdisciplinary research lab at the intersection of Engineering Design, Optimization, and Machine Learning. I am exploring areas at the intersection of Engineering Design, Machine Learning/Artificial Intelligence, Advanced Manufacturing, and Topology Optimization. My specific research topics include Geometric Modeling, Metamaterial Design, Physics-Driven Design, and Data-Driven Design/Simulation (Inverse Design &amp; Generative Design)."
-            },
-            {
-              "kind": "paragraph",
-              "html": "Ph.D., Mechanical Engineering, 2019"
-            },
-            {
-              "kind": "paragraph",
-              "html": "The State University of New York at Buffalo (<a href=\"http://www.buffalo.edu/\">SUNY-Buffalo</a>), Buffalo, NY"
-            },
-            {
-              "kind": "paragraph",
-              "html": "M.S., Mechanical Engineering, 2015"
-            },
-            {
-              "kind": "paragraph",
-              "html": "The State University of New York at Buffalo (SUNY-Buffalo), Buffalo, NY"
-            },
-            {
-              "kind": "paragraph",
-              "html": "B.S., Mechanical Engineering, 2012"
-            },
-            {
-              "kind": "paragraph",
-              "html": "<a href=\"http://en.xjtu.edu.cn/\">Xi&#x27;an Jiaotong University</a>, Xi&#x27;an, China"
+              "html": "Before joining Santa Clara, Dr. Wang was a postdoctoral associate in the <a href=\"https://ideal.umd.edu/\">IDEAL Lab</a> in the Department of Mechanical Engineering at the University of Maryland, College Park."
             }
+          ],
+          "education": [
+            "Ph.D. (2019) and M.S. (2015) in Mechanical Engineering, <a href=\"http://www.buffalo.edu/\">University at Buffalo</a> (SUNY), Buffalo, NY",
+            "B.S. (2012) in Mechanical Engineering, <a href=\"http://en.xjtu.edu.cn/\">Xi’an Jiaotong University</a>, Xi’an, China"
           ]
         }
       ]
