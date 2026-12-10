@@ -115,8 +115,22 @@ h4 { font-size: 1.0625rem; }
 .brand { display: inline-flex; color: var(--black); text-decoration: none; align-items: center; gap: .65rem; white-space: nowrap; }
 .brand img { width: 11.5rem; }
 .brand-name { border-left: 1px solid var(--line); padding-left: .9rem; font-weight: 700; font-size: 1.0625rem; line-height: 1.4; }
+.site-header .brand {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) 1px minmax(0, 1fr);
+  gap: clamp(.4rem, 1.1vw, .875rem);
+  width: 23.5rem;
+  min-width: 0;
+}
+.site-header .brand::before { content: ""; grid-area: 1 / 2; height: 65%; background: var(--line); }
+.site-header .brand img { width: 100%; }
+.site-header .brand img + img {
+  /* The supplied PNG is at 45% opacity. Restore its ink on the white header. */
+  background: var(--white);
+  filter: invert(1) brightness(2.22) invert(1);
+}
 .nav-toggle { display: none; }
-.site-nav { display: flex; gap: clamp(.75rem, 1.7vw, 1.8rem); align-items: center; }
+.site-nav { display: flex; flex-shrink: 0; gap: clamp(.75rem, 1.7vw, 1.8rem); align-items: center; }
 .nav-link, .nav-more > summary { color: var(--black); text-decoration: none; font-size: .9rem; font-weight: 700; padding-block: .5rem; white-space: nowrap; }
 .nav-link:hover, .nav-more > summary:hover, .nav-link[aria-current="page"] { color: var(--scu-red); text-decoration: underline; }
 .site-nav .button[aria-current="page"] { background: var(--bronco-red); }
@@ -359,7 +373,7 @@ details[open] > summary > .chevron { transform: rotate(225deg); }
 
 @media (max-width: 970px) {
   .header-inner { min-height: 65px; }
-  .nav-toggle { display: inline-flex; margin-left: auto; }
+  .nav-toggle { display: inline-flex; flex: none; margin-left: auto; }
   .site-nav { display: none; position: absolute; background: var(--white); left: 0; right: 0; top: 100%; padding: .7rem var(--pad) 1.2rem; border-bottom: 1px solid var(--line); box-shadow: 0 12px 22px rgb(0 0 0 / .07); align-items: stretch; }
   .site-nav.is-open { display: flex; flex-direction: column; gap: .12rem; max-height: calc(100dvh - 65px); overflow-y: auto; }
   .site-nav .button { align-self: start; margin-top: .48rem; }
@@ -417,7 +431,6 @@ details[open] > summary > .chevron { transform: rotate(225deg); }
 
 @media (max-width: 355px) {
   .home .topic-index { grid-template-columns: 1fr; }
-  .header-inner .brand img { width: 6.35rem; }
   .hero-copy .button { padding-inline: .65rem; }
   .banner-counter { margin-right: .1rem; font-size: .77rem; }
   .banner-controls { gap: .1rem; }

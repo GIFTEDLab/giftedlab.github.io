@@ -23,6 +23,12 @@ SCU_LOGO = {
     "width": 1801,
     "height": 646,
 }
+LAB_LOGO = {
+    "src": "assets/images/gifted-lab-logo.png",
+    "alt": "GIFTED Lab",
+    "width": 1112,
+    "height": 393,
+}
 
 NAV = [
     ("research", "Research"),
@@ -86,10 +92,11 @@ def nav_link(route, label, active, css="nav-link"):
     return f'<a class="{css}" href="{url(route)}"{current}>{escape(label)}</a>'
 
 
-def brand():
+def brand(*, show_logo=False):
+    lab = img(LAB_LOGO, eager=True) if show_logo else '<span class="brand-name">GIFTED Lab</span>'
     return (
         f'<a class="brand" href="{url()}" aria-label="GIFTED Lab at Santa Clara University home">'
-        f'{img(SCU_LOGO, eager=True)}<span class="brand-name">GIFTED Lab</span></a>'
+        f'{img(SCU_LOGO, eager=True)}{lab}</a>'
     )
 
 
@@ -99,7 +106,7 @@ def header(active):
     join = nav_link("join", "Join the lab", active, "button button-primary")
     return f"""<header class="site-header">
       <div class="wrap header-inner">
-        {brand()}
+        {brand(show_logo=True)}
         <button type="button" class="button nav-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
         <nav id="site-nav" class="site-nav" aria-label="Main navigation">
           {nav}
