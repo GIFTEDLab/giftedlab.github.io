@@ -28,6 +28,8 @@ The Publications page groups all works by `year`, newest first. Include `publish
 
 Every record needs an `area` matching an ID in `_data/lab.json` under `research`. Research uses the same publication cards, grouped by that primary topic. Add a `related_figures` list with `src` and `title` for supporting illustrations. The main graphical abstract stays with the publication.
 
+For each homepage research card, set `cover_paper` in `_data/lab.json` to a paper ID from that topic. The card uses the paper’s graphical abstract by default. An optional `cover_image` selects a different figure from the same publication. Keep its original URL in `source`, and include a figure link and credit when available. The magnifier opens the figure with the publication citation.
+
 Home uses `home.selection` in `_data/lab.json` for both Selected publications and the banner. It includes papers strictly above the citation threshold plus journal articles and arXiv preprints from the selected focus areas and year. To refresh the Google Scholar snapshot, update `scholar_as_of` and `scholar_citations` using publication IDs. The optional `short_title` on a publication supplies its banner caption. The `first_slide` entry sets the opening paper. The banner advances every seven seconds unless paused or offscreen, and starts paused when reduced motion is enabled.
 
 ## Sources

@@ -242,14 +242,46 @@ def paper_card(paper):
     </article>"""
 
 
+def topic_card(area, count):
+    key = area["id"]
+    paper = next((p for p in BY_AREA[key] if p["id"] == area["cover_paper"]), None)
+    if paper is None:
+        raise ValueError(f'The cover paper for {key} must be a publication in that topic.')
+    asset = area.get("cover_image", paper["image"])
+    label = escape(area["label"])
+    caption = f'{paper["authors"]} ({paper["year"]}). {paper["title"]}'
+    if asset.get("credit"):
+        caption += " · " + asset["credit"]
+    source = asset.get("figure_url", paper["primary"])
+    license_attrs = ""
+    if asset.get("license"):
+        license_attrs = f' data-license="{escape(asset["license"])}" data-license-url="{escape(asset["license_url"])}"'
+    return f"""<div class="topic-card">
+      <a class="topic-link" href="{url("research")}#{key}" aria-label="{label}, {count} publications">
+        {img(asset)}
+        <span class="topic-name">{label}</span>
+        <span class="topic-count">{count} publications <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="topic-zoom" href="{ROOT}{escape(asset["src"])}" data-zoom
+        aria-label="Enlarge figure for {label}" title="Enlarge figure"
+        data-caption="{escape(caption)}" data-source="{escape(source)}" data-source-label="View publication"{license_attrs}>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/>
+        </svg>
+      </a>
+    </div>"""
+
+
 def area_index(on_research_page=False):
-    prefix = "" if on_research_page else url("research")
     links = []
     for area in LAB["research"]:
         key = area["id"]
         count = len(BY_AREA[key])
+        if not on_research_page:
+            links.append(topic_card(area, count))
+            continue
         links.append(
-            f'<a href="{prefix}#{key}"><span>{escape(area["label"])}</span>'
+            f'<a href="#{key}"><span>{escape(area["label"])}</span>'
             f'<span class="topic-count">{count}<span class="sr-only"> publications</span></span></a>'
         )
     return f'<nav class="topic-index" id="topics" aria-label="Research topics">{"".join(links)}</nav>'
@@ -333,7 +365,7 @@ def home_page():
         <div class="news-grid">{news}</div>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="research">
       <div class="wrap">
         {section_head("Research", url("research"), "Browse by topic")}
         {area_index()}

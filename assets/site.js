@@ -144,16 +144,23 @@ if (typeof viewer?.showModal === "function") {
   const image = viewer.querySelector("img");
   const caption = viewer.querySelector(".image-caption");
   const credit = viewer.querySelector(".image-credit");
+  const source = credit.querySelector("a");
+  const license = credit.querySelector(".image-license");
   for (const link of document.querySelectorAll("[data-zoom]")) {
     link.addEventListener("click", (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       image.src = link.href;
-      image.alt = link.querySelector("img")?.alt || link.dataset.caption || "";
+      const thumbnail = link.querySelector("img") || link.closest(".topic-card")?.querySelector("img");
+      image.alt = thumbnail?.alt || link.dataset.caption || "";
       caption.textContent = link.dataset.caption || "";
       caption.hidden = !caption.textContent;
       credit.hidden = !link.dataset.source;
-      credit.querySelector("a").href = link.dataset.source || "#";
+      source.href = link.dataset.source || "#";
+      source.textContent = link.dataset.sourceLabel || "Original figure";
+      license.hidden = !link.dataset.license;
+      license.querySelector("a").href = link.dataset.licenseUrl || "#";
+      license.querySelector("a").textContent = link.dataset.license || "";
       viewer.showModal();
     });
   }
