@@ -1,6 +1,7 @@
 """Build the static GIFTED Lab website with Python's standard library."""
 
 from collections import defaultdict
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 from string import Template
@@ -52,6 +53,7 @@ PAPER_GROUPS = defaultdict(list)
 for publication in PUBLICATIONS:
     PAPER_GROUPS[publication["group"]].append(publication)
 BASE = Template((REPO / "_templates" / "base.html").read_text(encoding="utf-8"))
+STYLE_VERSION = sha256((REPO / "assets" / "site.css").read_text(encoding="utf-8").encode("utf-8")).hexdigest()[:12]
 
 
 def url(route=""):
@@ -498,6 +500,7 @@ def write_page(slug, title, description, content):
     canonical = "" if status_page else f'<link rel="canonical" href="{SITE_URL}{slug + "/" if slug else ""}">'
     html = BASE.substitute(
         root=ROOT, title=escape(title), description=escape(description),
+        style_version=STYLE_VERSION,
         page_class=slug or "home", canonical=canonical,
         header=header(slug), content=content, footer=footer(),
     ).replace(ROOT, rel)
