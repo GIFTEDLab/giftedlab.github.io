@@ -1,1 +1,29 @@
-# giftedlab.github.io
+# GIFTED Lab website
+
+The GIFTED Lab website at Santa Clara University. The repository contains the static site served at [giftedlab.github.io](https://giftedlab.github.io/).
+
+## Preview and edit
+
+From the repository root, run the following commands with Python 3.10 or later.
+
+```sh
+python _scripts/build_site.py
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [localhost:8000](http://localhost:8000/).
+
+| Content | Source |
+| --- | --- |
+| About, openings, research, bios, news, teaching, talks, grants, and links | `_data/lab.json` |
+| Publication records, images, and resource links | `_data/publications.json` |
+| Software list | `_data/software.json` |
+| Page layout and templates | `_templates/base.html` and `_scripts/build_site.py` |
+| Typography, layout, and interactions | `assets/site.css` and `assets/site.js` |
+| Site images | `assets/images/` |
+
+Add a new publication by copying a record in `_data/publications.json`. Use a unique `id`, add the reference and image, and include public PDF and code links when available. Give a research summary an `abstract_source` link. Rebuild and commit the source and generated HTML together. The Pages workflow verifies that the checked-in pages match their sources.
+
+## Sources
+
+The [original Google Site](https://sites.google.com/site/junwang2020umd/) supplies the lab content and legacy citations. Publication resources also draw on the [Jun Wang Google Scholar profile](https://scholar.google.com/citations?user=hnPB1o8AAAAJ), DOI and preprint records, the [lab’s GitHub organization](https://github.com/GIFTEDLab), and [Shaoliang Yang’s publication figures and code links](https://nbbllxx0.github.io/). Newly drawn publication visuals are marked “Visual summary.” Article figures and institutional marks retain their respective rights. The repository license applies to the website code.

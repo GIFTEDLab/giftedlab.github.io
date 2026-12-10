@@ -1,0 +1,8 @@
+title: GIFTED Lab
+description: Geometric Informatics For Technology, Engineering, and Design at Santa Clara University.
+url: https://giftedlab.github.io
+exclude:
+  - README.md
+  - LICENSE
+  - _scripts
+  - _templates

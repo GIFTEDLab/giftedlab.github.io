@@ -1,0 +1,1398 @@
+{
+  "home": {
+    "about": "Dr. Jun Wang (Principal Investigator) is an Assistant Professor in the Department of Mechanical Engineering at Santa Clara University (SCU). He leads SCU&#x27;s GIFTED (Geometric Informatics For Technology, Engineering, and Design) lab. The GIFTED lab aims to push the frontier of research in design and manufacturing by leveraging advanced techniques in geometric modeling, AI/machine learning, and advanced manufacturing. Specifically, the lab focuses on overcoming scientific barriers in achieving Data-Driven Design/Simulation/Manufacturing (Inverse Design &amp; Generative Design), Physics-Driven Design, and Human-AI Collaboration in Engineering Design. The research objective is to leverage Artificial Intelligence, Big Data, and Cloud Computing power to generate diverse yet performance-equivalent designs on short time scales, while maintaining functionality and manufacturability.",
+    "profiles": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/GIFTEDLab"
+      },
+      {
+        "label": "Google Scholar",
+        "href": "https://scholar.google.com/citations?user=hnPB1o8AAAAJ&hl=en&authuser=1"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/mejunwang/"
+      }
+    ],
+    "openings": [
+      {
+        "kind": "item",
+        "html": "Our GIFTED Lab is looking for a motivated Ph.D. student to join the lab to work on a newly received <a href=\"https://www.nsf.gov/awardsearch/showAward?AWD_ID=2245299&amp;HistoricalAwards=false\">NSF-funded project</a>, &quot;Collaborative Research: Data-Driven Inverse Design of Additively Manufacturable Aperiodic Architected Cellular Materials.&quot;"
+      },
+      {
+        "kind": "paragraph",
+        "html": "About Lab. Dr. Jun Wang is an Assistant Professor in the Department of Mechanical Engineering at the Santa Clara University (SCU). He leads SCU&#x27;s GIFTED (Geometric Informatics For Technology, Engineering, and Design) lab. The GIFTED lab aims to push the frontier of research in design and manufacturing by leveraging advanced techniques in geometric modeling, machine learning, and advanced manufacturing. Specifically, the lab focuses on overcoming scientific barriers in achieving Data-Driven Design/Simulation/Manufacturing (Inverse Design &amp; Generative Design), Physics-Driven Design, and Design for Additive Manufacturing. The research objective is to leverage Artificial Intelligence, Big Data, and Cloud-Computing power to generate diverse but performance-equivalent designs in short time scales, given functionality and manufacturability. For more information, please see Dr. Wang&#x27;s website: <a href=\"https://webpages.scu.edu/ftp/jwang22/HOME.html\">https://webpages.scu.edu/ftp/jwang22/HOME.html</a>."
+      },
+      {
+        "kind": "paragraph",
+        "html": "About Graduate Programs. We are featured by providing a funded Master’s degree program to talented candidates in addition to the Ph.D. program in Mechanical Engineering."
+      },
+      {
+        "kind": "paragraph",
+        "html": "About SCU. Located in the heart of Silicon Valley, SCU blends high-tech innovation with a social consciousness grounded in the Jesuit educational tradition. Consistently recognized as one of the top universities in the nation, SCU is committed to leaving the world a better place. SCU pursues new technology, encourages creativity, engages with our communities, and shares an entrepreneurial mindset. The goal is to help shape the next generation of leaders and global thinkers. More information can be found at <a href=\"https://www.scu.edu/\">https://www.scu.edu/</a>. Students will benefit from Silicon Valley’s thriving job market after graduation."
+      },
+      {
+        "kind": "paragraph",
+        "html": "Qualifications"
+      },
+      {
+        "kind": "paragraph",
+        "html": "The GIFTED lab is recruiting highly motivated Ph.D. and Master students with a research interest in Geometric Modeling/Simulation, Computer Graphics, and Data-Driven Design."
+      },
+      {
+        "kind": "paragraph",
+        "html": "· Experience with IGA (Isogeometric Analysis)/FEA/CFD platforms (e.g., LS-DYNA, Abaqus, FEniCS, OpenFOAM), geometric modeling/graphics platforms (CGAL, GIBBON), and machine learning platforms (e.g., TensorFlow, PyTorch), will be highly valued for this position."
+      },
+      {
+        "kind": "paragraph",
+        "html": "· Ideal candidates are expected to have a BS or master’s (needed for the Ph.D. program) degree in Mechanical Engineering, Computer Science, Industrial Engineering, Mathematics, or closely related fields."
+      },
+      {
+        "kind": "paragraph",
+        "html": "· It is desirable that the candidate has strong programming experience in Python/C++/Matlab and a mathematical background in statistics and probability."
+      },
+      {
+        "kind": "paragraph",
+        "html": "· Fluent communication skills (verbal, presentation, and writing in English) are required to effectively interact with technical peers, scholars, and sponsors."
+      },
+      {
+        "kind": "paragraph",
+        "html": "Expected Start Time: Position Available Immediately"
+      },
+      {
+        "kind": "paragraph",
+        "html": "Candidates will need to send a CV to Dr. Wang (<a href=\"mailto:jwang22@scu.edu\">jwang22@scu.edu</a>)."
+      },
+      {
+        "kind": "item",
+        "html": "We are also looking for undergraduate researchers in our lab to explore!"
+      }
+    ],
+    "news": [
+      "Our journal paper, &quot;Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization,&quot; has been accepted and is available online in Advances in Engineering Software (2026). <a href=\"https://doi.org/10.1016/j.advengsoft.2026.104304\">10.1016/j.advengsoft.2026.104304</a>",
+      "Our journal paper, &quot;<a href=\"https://link.springer.com/article/10.1007/s00366-026-02393-3\">Style-IH-GAN: diverse inverse homogenization and continuous graded synthesis of cellular metamaterials</a> .&quot; has been published and is available online in Engineering with Computers (2026). <a href=\"https://doi.org/10.1007/s00366-026-02393-3\">https://doi.org/10.1007/s00366-026-02393-3</a>",
+      "Check out our latest works on LLM agents for SIMP Topology Optimization: &quot;Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.25099\">https://doi.org/10.48550/arXiv.2603.25099</a> and &quot;AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.27000\">https://doi.org/10.48550/arXiv.2603.27000</a>",
+      "Our journal paper, &quot;<a href=\"https://asmedigitalcollection.asme.org/mechanicaldesign/article/doi/10.1115/1.4071593/1232303\">CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields</a>,&quot; has been accepted and is available online in the Journal of Mechanical Design (2026). <a href=\"https://doi.org/10.1115/1.4071593\">https://doi.org/10.1115/1.4071593</a>",
+      "Our journal paper, &quot;Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures,&quot; has been accepted and is available online in Computer-Aided Design (2026). <a href=\"https://doi.org/10.1016/j.cad.2026.104064\">https://doi.org/10.1016/j.cad.2026.104064</a>",
+      "I am excited to have my Ph.D. researcher, <a href=\"{{root}}team/\">Yunsheng Wang</a>, join our GIFTED Lab this fall. Welcome to SCU!",
+      "Our journal paper, &quot;High-Performance Aerospace Components Design with Architected Cellular Materials,&quot; has been accepted and is available online in Integrating Materials and Manufacturing Innovation (2025). <a href=\"https://doi.org/10.1007/s40192-025-00424-3\">https://doi.org/10.1007/s40192-025-00424-3</a>",
+      "Congratulations to our GIFTED lab member, <a href=\"{{root}}team/\">Charlie Wallace</a>, on securing a Propulsion Engineering position at SpaceX, Hawthome, CA. He will be working on the Raptor rocket engine manufacturing team on the Starship rocket.",
+      "Congratulations to Kevin Wang on receiving the Best Poster Award with a travel stipend in the 2025 CIE Graduate Award Poster Session at the ASME CIE-IDETC conferences in Anaheim.",
+      "I was grateful for the opportunity to serve as the 2025 CIE CAPPD (Computer-Aided Product and Process Development) technical committee chair this year and receive the service award.",
+      "Our journal paper, &quot;Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations,&quot; has been accepted and is available online in Computer-Aided Design (2025). <a href=\"https://doi.org/10.1016/j.cad.2025.103936\">https://doi.org/10.1016/j.cad.2025.103936</a>",
+      "Congratulations to my undergraduate researcher, <a href=\"{{root}}team/\">Steven Wu</a>, on receiving the SCU SoE Kuehler Undergraduate Research Award for $7,899.",
+      "Our journal paper, &quot;NURBS-OT: An Advanced Model for Generative Curve Modeling,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). <a href=\"https://doi.org/10.1115/1.4066549\"> https://doi.org/10.1115/1.4066549</a>",
+      "Congratulations to our GIFTED labbers, <a href=\"{{root}}team/\">Shaoliang Yang and Kevin Wang</a>, for their first talk, &quot;Enhancing Isogeometric Analysis with NURBS-Based Synthesis,&quot; at ASME IDETC-CIE 2024 in DC. Nice presentation! (<a href=\"{{root}}talk/\">pics</a>)",
+      "Our journal paper, &quot;Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). https://doi.org/10.1115/1.4066102",
+      "Congratulations to my graduate researcher, Matthew Franke, on securing an LTD Module Engineer position at Intel, Oregon. He will be working in the dielectric area, focusing on process technology.",
+      "Congratulations to my undergraduate researcher, Charlie Wallace, on receiving the SoE Kuehler Undergraduate Research Award for $8,475 and the SCUSPUR (De Novo Fellowship Award) Undergraduate Research Award for $6,000. Additionally, Charlie has secured a 2024 Summer Internship at Jet Parts Engineering.",
+      "Our journal paper, &quot;Deep Learning in Computational Design Synthesis: A Comprehensive Review,&quot; has been accepted and is available online in the Journal of Computing and Information Science in Engineering (2024). https://doi.org/10.1115/1.4064215",
+      "I am excited to have my Ph.D. researcher, Shaoliang Yang, join our GIFTED Lab this fall. Welcome to SCU!",
+      "I am glad to announce that I received a $249,829 award from NSF. These funds will support our project &quot;Collaborative Research: Data-Driven Inverse Design of Additively Manufacturable Aperiodic Architected Cellular Materials.&quot; Our GIFTED Lab is seeking a motivated Ph.D. student to join the team.",
+      "Our journal paper, &quot;Implicitly Represented Architected Materials for Multi-Scale Design and High-Resolution Additive Manufacturing,&quot; has been accepted and is available online in Advanced Materials Technologies (2023). IF: 8.856. <a href=\"https://doi.org/10.1002/admt.202300274\">https://doi.org/10.1002/admt.202300274</a>",
+      "Congratulations to my undergraduate researcher, Tomas Ronderos, on securing his internship at Armada Aeronautics!",
+      "Congratulations to my undergraduate researcher, Kevin Wang, on the Award under SAURO (Single Application for Undergraduate Research Opportunities)! Kevin has been awarded a De Novo Fellowship of $5,000 for student wages and up to $1,000 for conference expenses.",
+      "Please encourage your graduate students to submit posters to the ASME-CIE Graduate Research Poster Session at the ASME IDTEC-CIE conferences, which will take place August 20-23, 2023, in Boston, Massachusetts, USA.",
+      "Our journal paper, &quot;Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites,&quot; has been accepted and is available online in Composite Structures (2023). Acceptance Rate: 23%. <a href=\"https://doi.org/10.1016/j.compstruct.2023.116783\">10.1016/j.compstruct.2023.116783 </a>",
+      "Our journal paper, &quot;Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures,&quot; published in the Journal of Mechanical Design (2022), is now available online at https://www.novatechsetproofs.com/authors/ASME/MD-22-1154.pdf.",
+      "Our journal paper, &quot;Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures,&quot; published in Designs, is now available online at <a href=\"https://www.mdpi.com/2411-9660/6/5/73\">https://www.mdpi.com/2411-9660/6/5/73</a>.",
+      "I will join the Department of Mechanical Engineering at Santa Clara University as an Assistant Professor in Fall 2022.",
+      "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; published in Computer Methods in Applied Mechanics and Engineering (2022), has been available online with the following personalized free-access share link: <a href=\"https://authors.elsevier.com/a/1f7TmAQEIzVqB\">https://authors.elsevier.com/a/1f7TmAQEIzVqB </a>",
+      "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; has been accepted for publication in Computer Methods in Applied Mechanics and Engineering (2022). Acceptance Rate: 23.7%.",
+      "Our pre-print, &quot;<a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997650\">Study the Effect of Microstructures with Anisotropic Mechanical Properties in Two-Scale Topology Optimization,</a>&quot; is available online in the SSRN electronic journal (2021).",
+      "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4053039\">Functionally Graded Non-Periodic Cellular Structure Design and Optimization</a>,&quot; has been published online in the Journal of Computing and Information Science in Engineering (2021).",
+      "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4052846\">Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods</a>,&quot; has been published online in the Journal of Mechanical Design (2021).",
+      "Our peer-reviewed conference publication, &quot;<a href=\"https://doi.org/10.1115/DETC2021-71678\">Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme</a>,&quot; has won the Best Paper Award for ASME International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference (IDETC-CIE) 2021 awarded by CIE Division.",
+      "Our periodic cellular structural design methods, &quot;Periodic Cellular Structure-Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts,&quot; have been published as a <a href=\"https://patents.google.com/patent/US20210216683A1/en\">US patent</a> (2021)."
+    ],
+    "contact": [
+      "Address: 500 El Camino Real, Santa Clara, CA 95053",
+      "Email: jwang22@scu.edu"
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/periodic-design.webp",
+        "alt": "Generative Design of Cellular Structures using Traditional Iterative Design Optimization Scheme",
+        "width": 1600,
+        "height": 641,
+        "title": "Generative Design of Cellular Structures using Traditional Iterative Design Optimization Scheme",
+        "link": "research/#geometric-modeling"
+      },
+      {
+        "src": "assets/images/inverse-cellular-design.webp",
+        "alt": "Inverse Design of Cellular Metamaterials using Deep Generative Models",
+        "width": 1600,
+        "height": 610,
+        "title": "Inverse Design of Cellular Metamaterials using Deep Generative Models",
+        "link": "research/#data-driven-design"
+      },
+      {
+        "src": "assets/images/manufacturing-tests.webp",
+        "alt": "Additive Manufacturing and Physical Testing of Metamaterials",
+        "width": 1600,
+        "height": 723,
+        "title": "Additive Manufacturing and Physical Testing of Metamaterials",
+        "link": "research/#manufacturing-simulation"
+      },
+      {
+        "src": "assets/images/implicit-multiscale-design.webp",
+        "alt": "Multi-Scale Design with Implicitly Represented Cellular Materials for High-Resolution Structured Materials Design and Manufacturing",
+        "width": 1600,
+        "height": 466,
+        "title": "Multi-Scale Design with Implicitly Represented Cellular Materials for High-Resolution Structured Materials Design and Manufacturing",
+        "link": "research/#geometric-modeling"
+      },
+      {
+        "src": "assets/images/interpenetrating-composites.webp",
+        "alt": "Data-Driven Inverse Design for Property Targeted Novel Architectured Interpenetrating Phase Composites",
+        "width": 1600,
+        "height": 571,
+        "title": "Data-Driven Inverse Design for Property Targeted Novel Architectured Interpenetrating Phase Composites",
+        "link": "publications/#composites"
+      },
+      {
+        "src": "assets/images/manufacturing-surrogate.webp",
+        "alt": "Surrogate Simulator for Fast Prediction of Advanced Manufacturing Processes using Machine Learning Models",
+        "width": 1600,
+        "height": 597,
+        "title": "Surrogate Simulator for Fast Prediction of Advanced Manufacturing Processes using Machine Learning Models",
+        "link": "research/#manufacturing-simulation"
+      },
+      {
+        "src": "assets/images/nurbs-curve-modeling.webp",
+        "alt": "An Advanced Model for Generative NURBS Curve Modeling",
+        "width": 723,
+        "height": 302,
+        "title": "An Advanced Model for Generative NURBS Curve Modeling",
+        "link": "publications/#nurbs-ot"
+      }
+    ],
+    "banner": {
+      "src": "assets/images/scu-architected-structures.webp",
+      "alt": "Santa Clara University and architected structures designed in the lab",
+      "width": 1536,
+      "height": 515
+    },
+    "wordmark": {
+      "src": "assets/images/gifted-original-wordmark.webp",
+      "alt": "GIFTED Lab, Department of Mechanical Engineering",
+      "width": 1112,
+      "height": 393
+    },
+    "hero": {
+      "src": "assets/images/architected-cellular-cube.webp",
+      "alt": "Olive-green cubic metallic lattice showing a repeating cellular architecture",
+      "width": 1700,
+      "height": 956
+    },
+    "campus": {
+      "src": "assets/images/santa-clara-campus.webp",
+      "alt": "Mission Santa Clara de Asís on the Santa Clara University campus",
+      "width": 1150,
+      "height": 767
+    }
+  },
+  "research_intro": [
+    "We are exploring areas at the intersection of Engineering Design, Machine Learning/Artificial Intelligence, Advanced Manufacturing, and Topology Optimization. My specific research topics include Human-AI Collaboration in Engineering Design, Geometric Modeling, Metamaterial Design, Physics-Driven Design, and Data-Driven Design/Simulation/Manufacturing (Inverse Design &amp; Generative Design).",
+    "We are open to collaborative projects related but not limited to the above areas."
+  ],
+  "research": [
+    {
+      "id": "human-ai",
+      "title": "Human-AI Collaboration in Engineering Design",
+      "label": "Human–AI collaboration",
+      "summary": "Models and agents that help engineers formulate design problems and steer simulation and optimization.",
+      "images": [
+        {
+          "src": "assets/images/llm-continuation.webp",
+          "alt": "Solver observations, language model decision, and safety rails for SIMP continuation",
+          "width": 1129,
+          "height": 753
+        },
+        {
+          "src": "assets/images/autosimp-workflow.webp",
+          "alt": "AutoSiMP workflow linking a design brief, solver settings, and an optimized structure",
+          "width": 820,
+          "height": 1000
+        }
+      ],
+      "body": [],
+      "references": [
+        {
+          "citation": "Shaoliang Yang, Henry Chu, Zu Yashengjiang, and Jun Wang. &quot;A property-registry contract for retrieve-or-refuse thermal-mechanical lattice search.&quot; <a href=\"https://doi.org/10.48550/arXiv.2609.14741\"> https://doi.org/10.48550/arXiv.2609.14741</a> (2026).",
+          "title": "A property-registry contract for retrieve-or-refuse thermal-mechanical lattice search.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2609.14741"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization,&quot; Advances in Engineering Software (2026). <a href=\"https://doi.org/10.1016/j.advengsoft.2026.104304\">10.1016/j.advengsoft.2026.104304</a>",
+          "title": "Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization,",
+          "urls": [
+            "https://doi.org/10.1016/j.advengsoft.2026.104304"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization.&quot; <a href=\"https://doi.org/10.48550/arXiv.2605.19110\"> https://doi.org/10.48550/arXiv.2605.19110</a> (2026).",
+          "title": "IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2605.19110"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, Yunsheng Wang. &quot;Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization.&quot; <a href=\"https://doi.org/10.48550/arXiv.2603.25099\">https://doi.org/10.48550/arXiv.2603.25099</a> (2026).",
+          "title": "Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2603.25099"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, Yunsheng Wang. &quot;AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control.&quot;<a href=\"https://doi.org/10.48550/arXiv.2603.27000\">https://doi.org/10.48550/arXiv.2603.27000</a> (2026).",
+          "title": "AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2603.27000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-driven-design",
+      "title": "Data-Driven Design (Inverse Design, Generative Design)",
+      "label": "Data-driven design",
+      "summary": "Inverse and generative methods that connect target performance to feasible shapes and material architectures.",
+      "images": [
+        {
+          "src": "assets/images/ihgan-workflow.webp",
+          "alt": "IH-GAN inverse design workflow for generating a cellular structure with target properties",
+          "width": 1600,
+          "height": 610
+        },
+        {
+          "src": "assets/images/airfoil-samples.webp",
+          "alt": "Several families of airfoil profiles generated for inverse design",
+          "width": 960,
+          "height": 384
+        },
+        {
+          "src": "assets/images/airfoil-efficiency.webp",
+          "alt": "Airfoil efficiency by number of evaluations for several optimization methods",
+          "width": 1026,
+          "height": 642
+        },
+        {
+          "src": "assets/images/surface-basis-workflow.webp",
+          "alt": "Implicit surface families, homogenized properties, and neural surrogate model",
+          "width": 1600,
+          "height": 952
+        }
+      ],
+      "body": [
+        "Topics include deep generative models (e.g., GANs), geometric modeling, finite-element (FE) simulation, adjoint optimization, shape representation, homogenization, high-performance computing, and topology optimization.",
+        "We developed two Inverse Design models for 2D airfoils and cellular structures via the use of Deep Generative Models (i.e., Entropic GAN and Conditional GAN), which short-circuit the costly iteration in traditional derivative designs by constructing a direct mapping from performance/environments to design variables."
+      ],
+      "references": [
+        {
+          "citation": "Shaoliang Yang, Jun Wang. &quot;CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields.&quot; Journal of Mechanical Design (2026). <a href=\"https://doi.org/10.1115/1.4071593\">https://doi.org/10.1115/1.4071593</a>",
+          "title": "CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields.",
+          "urls": [
+            "https://doi.org/10.1115/1.4071593"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang. &quot;Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures.&quot; Computer-Aided Design (2026). <a href=\"https://doi.org/10.1016/j.cad.2026.104064\">https://doi.org/10.1016/j.cad.2026.104064</a>",
+          "title": "Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures.",
+          "urls": [
+            "https://doi.org/10.1016/j.cad.2026.104064"
+          ]
+        },
+        {
+          "citation": "Arthur Drake, Qiuyi Chen, Jun Wang, Ardalan Nejat, James K Guest, Mark Fuge. &quot;To Quantize or Not to Quantize: Effects on Generative Models for Topology Optimization Problems.&quot; Journal of Mechanical Design (2026). <a href=\"https://doi.org/10.1115/1.4071440\">https://doi.org/10.1115/1.4071440</a>",
+          "title": "To Quantize or Not to Quantize: Effects on Generative Models for Topology Optimization Problems.",
+          "urls": [
+            "https://doi.org/10.1115/1.4071440"
+          ]
+        },
+        {
+          "citation": "Milad Habibi, Jun Wang, and Mark Fuge. &quot;When is it actually worth learning Inverse Design?&quot; Journal of Mechanical Design (2025). <a href=\"https://doi.org/10.1115/1.4070621\">https://doi.org/10.1115/1.4070621</a>",
+          "title": "When is it actually worth learning Inverse Design?",
+          "urls": [
+            "https://doi.org/10.1115/1.4070621"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang and Jun Wang. &quot;Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations.&quot; Computer-Aided Design (2025). <a href=\"https://doi.org/10.1016/j.cad.2025.103936\">https://doi.org/10.1016/j.cad.2025.103936</a>",
+          "title": "Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations.",
+          "urls": [
+            "https://doi.org/10.1016/j.cad.2025.103936"
+          ]
+        },
+        {
+          "citation": "Arthur Drake, Jun Wang, Qiuyi Chen, Ardalan Nejat, James Guest, Mark Fuge. &quot;To Quantize or Not to Quantize: Effects on Generative Models for 2D Heat Sink Design.&quot; Proceedings of ASME 2024 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 25-28, 2024, Washington, DC, USA. <a href=\"https://doi.org/10.1115/DETC2024-142052\">https://doi.org/10.1115/DETC2024-142052 </a>",
+          "title": "To Quantize or Not to Quantize: Effects on Generative Models for 2D Heat Sink Design.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2024-142052"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Kang Wang, Jun Wang. &quot;Enhancing Isogeometric Analysis with NURBS-Based Synthesis.&quot; Proceedings of ASME 2024 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 25-28, 2024, Washington, DC, USA. <a href=\"https://doi.org/10.1115/DETC2024-142195\">https://doi.org/10.1115/DETC2024-142195 </a>",
+          "title": "Enhancing Isogeometric Analysis with NURBS-Based Synthesis.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2024-142195"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Kang Wang. &quot;NURBS-OT: An Advanced Model for Generative Curve Modeling.&quot; Journal of Mechanical Design (2024). <a href=\"https://doi.org/10.1115/1.4066549\"> https://doi.org/10.1115/1.4066549</a>",
+          "title": "NURBS-OT: An Advanced Model for Generative Curve Modeling.",
+          "urls": [
+            "https://doi.org/10.1115/1.4066549"
+          ]
+        },
+        {
+          "citation": "Millad Habibi, Shai Bernard, Jun Wang, and Mark Fuge. &quot;Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods.&quot; Journal of Mechanical Design (2024). <a href=\"https://doi.org/10.1115/1.4066102\">https://doi.org/10.1115/1.4066102</a>",
+          "title": "Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods.",
+          "urls": [
+            "https://doi.org/10.1115/1.4066102"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Mark Fuge. &quot;Training Efficiency Gains in Data-Driven 2D Airfoil Inverse Design using Active Learning.&quot; Proceedings of AIAA SciTech 2024 Forum, January 8-12, 2024, Orlando, Florida, USA. <a href=\"https://arc.aiaa.org/doi/abs/10.2514/6.2024-1229\">https://arc.aiaa.org/doi/abs/10.2514/6.2024-1229</a>.",
+          "title": "Training Efficiency Gains in Data-Driven 2D Airfoil Inverse Design using Active Learning.",
+          "urls": [
+            "https://arc.aiaa.org/doi/abs/10.2514/6.2024-1229"
+          ]
+        },
+        {
+          "citation": "Milad Habibi, Jun Wang, Mark Fuge. &quot;When Is it Actually Worth Learning Inverse Design?&quot; Proceedings of ASME 2023 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 20-23, 2023, Boston, Massachusetts, USA. <a href=\"https://doi.org/10.1115/DETC2023-116678\">https://doi.org/10.1115/DETC2023-116678</a>.",
+          "title": "When Is it Actually Worth Learning Inverse Design?",
+          "urls": [
+            "https://doi.org/10.1115/DETC2023-116678"
+          ]
+        },
+        {
+          "citation": "Darshil Patel, Ruoyu Yang, Jun Wang, Rahul Rai, and Gary Gargush. &quot;Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites.&quot; Composite Structures (2023). <a href=\"https://doi.org/10.1016/j.compstruct.2023.116783\">10.1016/j.compstruct.2023.116783 </a>",
+          "title": "Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites.",
+          "urls": [
+            "https://doi.org/10.1016/j.compstruct.2023.116783"
+          ]
+        },
+        {
+          "citation": "Shai Bernard, Jun Wang, Mark Fuge. &quot;Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods.&quot; Proceedings of ASME 2022 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 14-17, 2022, St. Louis, Missouri, USA. <a href=\"https://doi.org/10.1115/DETC2022-90065\">https://doi.org/10.1115/DETC2022-90065</a>.",
+          "title": "Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2022-90065"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Wei (Wayne) Chen, Daicong Da, Mark Fuge, and Rahul Rai. &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.&quot; Computer Methods in Applied Mechanics and Engineering (2022). <a href=\"https://authors.elsevier.com/a/1f7TmAQEIzVqB\">https://authors.elsevier.com/a/1f7TmAQEIzVqB</a>.",
+          "title": "IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.",
+          "urls": [
+            "https://authors.elsevier.com/a/1f7TmAQEIzVqB"
+          ]
+        },
+        {
+          "citation": "Qiuyi Chen, Jun Wang, Phillip Pope, Wei (Wayne) Chen, and Mark Fuge. &quot;Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods.&quot; Journal of Mechanical Design (2021). <a href=\"https://doi.org/10.1115/1.4052846\">https://doi.org/10.1115/1.4052846</a>. [<a href=\"https://drive.google.com/file/d/183Oa4-ud9QiGGmRRUd1hRsEkUuilFXd_/view?usp=sharing\">PDF</a>]",
+          "title": "Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods.",
+          "urls": [
+            "https://doi.org/10.1115/1.4052846",
+            "https://drive.google.com/file/d/183Oa4-ud9QiGGmRRUd1hRsEkUuilFXd_/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Wei Chen, Mark Fuge, and Rahul Rai. &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.&quot; <a href=\"https://arxiv.org/abs/2103.02588\">https://arxiv.org/abs/2103.02588</a> (2021). [<a href=\"https://arxiv.org/pdf/2103.02588.pdf\">PDF</a>]",
+          "title": "IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures.",
+          "urls": [
+            "https://arxiv.org/abs/2103.02588",
+            "https://arxiv.org/pdf/2103.02588.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geometric-modeling",
+      "title": "Geometric Modeling & Physics-Driven Design",
+      "label": "Geometric modeling",
+      "summary": "Design and simulation of architected materials and lightweight structures under physical and manufacturing constraints.",
+      "images": [
+        {
+          "src": "assets/images/conformal-periodic-design.webp",
+          "alt": "Cubic lattices and lightweight conformal components produced by generative design",
+          "width": 1600,
+          "height": 641
+        },
+        {
+          "src": "assets/images/hierarchical-metamaterials.webp",
+          "alt": "Multistage optimization and manufacture of non-periodic metamaterials",
+          "width": 1600,
+          "height": 270
+        },
+        {
+          "src": "assets/images/cellular-design-overview.webp",
+          "alt": "Geometric representations, simulated response, 3D-printed cells, and designed components",
+          "width": 1600,
+          "height": 501
+        },
+        {
+          "src": "assets/images/graded-nonperiodic-cells.webp",
+          "alt": "Graded non-periodic cellular structures shown inside bounding cubes",
+          "width": 1600,
+          "height": 855
+        },
+        {
+          "src": "assets/images/implicit-architected-materials.webp",
+          "alt": "Design, optimization, and printing of components with implicitly represented cellular materials",
+          "width": 1600,
+          "height": 778
+        }
+      ],
+      "body": [
+        "Topics include cellular structure, computational geometry, FE simulation, design optimization, 3D printing, inverse problem-solving, and generative design.",
+        "We provided a set of Generative Design solutions for generating lightweight optimized conformal cellular structures (Meta-Materials) with built-in functional requirements using a traditional iterative design optimization framework."
+      ],
+      "references": [
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;High-Performance Aerospace Components Design with Architected Cellular Materials.&quot; Integrating Materials and Manufacturing Innovation (2025). <a href=\"https://doi.org/10.1007/s40192-025-00424-3\">https://doi.org/10.1007/s40192-025-00424-3</a>",
+          "title": "High-Performance Aerospace Components Design with Architected Cellular Materials.",
+          "urls": [
+            "https://doi.org/10.1007/s40192-025-00424-3"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Rahul Rai. &quot;Design and Optimization of Quasi-Periodic Volumetric Microstructures by Aperiodic Tiling and Implicit Function.&quot; Proceedings of ASME 2023 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 20-23, 2023, Boston, Massachusetts, USA. <a href=\"https://doi.org/10.1115/DETC2023-116668\">https://doi.org/10.1115/DETC2023-116668</a>.",
+          "title": "Design and Optimization of Quasi-Periodic Volumetric Microstructures by Aperiodic Tiling and Implicit Function.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2023-116668"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jida Huang, and Jun Wang. &quot;Architected Cellular Materials for Aerospace Components Design and Manufacturing.&quot; Proceedings of ASME 2023 Aerospace Structures, Structural Dynamics, and Materials Conference, June 19-21, 2023, San Diego, CA, USA. <a href=\"https://doi.org/10.1115/SSDM2023-107329\">https://doi.org/10.1115/SSDM2023-107329</a>.",
+          "title": "Architected Cellular Materials for Aerospace Components Design and Manufacturing.",
+          "urls": [
+            "https://doi.org/10.1115/SSDM2023-107329"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Implicitly Represented Architected Materials for Multi-ScaleDesign and High-Resolution Additive Manufacturing,&quot; Advanced MaterialsTechnologies (2023). <a href=\"https://doi.org/10.1002/admt.202300274\">https://doi.org/10.1002/admt.202300274</a>.",
+          "title": "Implicitly Represented Architected Materials for Multi-ScaleDesign and High-Resolution Additive Manufacturing,",
+          "urls": [
+            "https://doi.org/10.1002/admt.202300274"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Jida Huang. &quot;Functionally Graded Non-Periodic Cellular Structure Design and Optimization.&quot; Journal of Computing and Information Science in Engineering (2021). <a href=\"https://doi.org/10.1115/1.4053039\">https://doi.org/10.1115/1.4053039</a>. [PDF]",
+          "title": "Functionally Graded Non-Periodic Cellular Structure Design and Optimization.",
+          "urls": [
+            "https://doi.org/10.1115/1.4053039"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Jida Huang. &quot;Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme.&quot; Proceedings of ASME 2021 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 17-19, 2021, Online, Virtual, USA. (2021 ASME CIE Best Paper Award). <a href=\"https://doi.org/10.1115/DETC2021-71678\">https://doi.org/10.1115/DETC2021-71678</a> [PDF]",
+          "title": "Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2021-71678"
+          ]
+        },
+        {
+          "citation": "Rahul Rai and Jun Wang. &quot;Periodic Cellular Structure Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts.&quot; U.S. Patent Application No. 17/141,169. <a href=\"https://patents.google.com/patent/US20210216683A1/en\">https://patents.google.com/patent/US20210216683A1/en</a> (2021). [<a href=\"https://patentimages.storage.googleapis.com/ae/e3/76/096d2ef2d78d3d/US20210216683A1.pdf\">PDF</a>]",
+          "title": "Periodic Cellular Structure Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts.",
+          "urls": [
+            "https://patents.google.com/patent/US20210216683A1/en",
+            "https://patentimages.storage.googleapis.com/ae/e3/76/096d2ef2d78d3d/US20210216683A1.pdf"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Jesse Callanan, Oladapo Ogunbodede, and Rahul Rai. &quot;Hierarchical combinatorial design and optimization of non-periodic metamaterial structures.&quot; Additive Manufacturing (2020). <a href=\"https://doi.org/10.1016/j.addma.2020.101710\">https://doi.org/10.1016/j.addma.2020.101710</a>. [<a href=\"https://drive.google.com/file/d/1sWNW8AqohFg88W7ZdM2TL9FhXNIYVBZ4/view?usp=sharing\">PDF</a>]",
+          "title": "Hierarchical combinatorial design and optimization of non-periodic metamaterial structures.",
+          "urls": [
+            "https://doi.org/10.1016/j.addma.2020.101710",
+            "https://drive.google.com/file/d/1sWNW8AqohFg88W7ZdM2TL9FhXNIYVBZ4/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Rahul Rai. &quot;Generative design of conformal cubic periodic cellular structures using a surrogate model-based optimisation scheme.&quot; International Journal of Production Research (2020). <a href=\"https://doi.org/10.1080/00207543.2020.1859637\">https://doi.org/10.1080/00207543.2020.1859637</a>. [<a href=\"https://drive.google.com/file/d/1WsUvmNRv7z7bHBBSno9CjXAD-geSv8_s/view?usp=sharing\">PDF</a>}",
+          "title": "Generative design of conformal cubic periodic cellular structures using a surrogate model-based optimisation scheme.",
+          "urls": [
+            "https://doi.org/10.1080/00207543.2020.1859637",
+            "https://drive.google.com/file/d/1WsUvmNRv7z7bHBBSno9CjXAD-geSv8_s/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "&quot;Integrated Framework for Design Exploration and Analysis of Periodic, Non-periodic, and Quasi-periodic Cellular Structures Based Components.&quot; Thesis for Ph.D., February 2019. [<a href=\"https://www.dropbox.com/s/8glc0c23alncjo2/thesis.pdf?dl=0\">PDF</a>]",
+          "title": "Integrated Framework for Design Exploration and Analysis of Periodic, Non-periodic, and Quasi-periodic Cellular Structures Based Components.",
+          "urls": [
+            "https://www.dropbox.com/s/8glc0c23alncjo2/thesis.pdf?dl=0"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Rahul Rai, and Jason Armstrong. &quot;Investigation of Compressive Deformation Behaviors of Cubic Periodic Cellular Structural Cubes through 3D Printed Parts and FE Simulations&quot;. Rapid Prototyping Journal (2019). DOI: 10.1108/RPJ-03-2019-0069. [<a href=\"https://drive.google.com/file/d/1KHnsoyrwyTkUnCOtqiihTA1HHKaGJcCt/view?usp=sharing\">PDF</a>]",
+          "title": "Investigation of Compressive Deformation Behaviors of Cubic Periodic Cellular Structural Cubes through 3D Printed Parts and FE Simulations",
+          "urls": [
+            "https://drive.google.com/file/d/1KHnsoyrwyTkUnCOtqiihTA1HHKaGJcCt/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jesse Callanan, Oladapo Ogunbodede, Maulikkumar Dhameliya, Jun Wang, and Rahul Rai. &quot;Hierarchical Combinatorial Design and Optimization of Quasi-Periodic Metamaterial Structures&quot;. Proceedings of ASME 2018 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 26-29, 2018, Quebec City, Quebec, Canada. [<a href=\"https://drive.google.com/file/d/1moa06Z87hk44r75jcLEW7TSl--8lHX5G/view?usp=sharing\">PDF</a>]",
+          "title": "Hierarchical Combinatorial Design and Optimization of Quasi-Periodic Metamaterial Structures",
+          "urls": [
+            "https://drive.google.com/file/d/1moa06Z87hk44r75jcLEW7TSl--8lHX5G/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jun Wang and Rahul Rai. &quot;Classification of Bio-Inspired Periodic Cubic Cellular Materials Based on Compressive Deformation Behaviors of 3D Printed Parts and FE Simulations&quot;. Proceedings of ASME 2016 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 21-24, 2016, Charlotte, North Carolina, USA. [<a href=\"https://drive.google.com/file/d/1b9l2RxoZ_yWcKZby1LcMoohe0lkg0L7e/view?usp=sharing\">PDF</a>]",
+          "title": "Classification of Bio-Inspired Periodic Cubic Cellular Materials Based on Compressive Deformation Behaviors of 3D Printed Parts and FE Simulations",
+          "urls": [
+            "https://drive.google.com/file/d/1b9l2RxoZ_yWcKZby1LcMoohe0lkg0L7e/view?usp=sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manufacturing-simulation",
+      "title": "Data-Driven Manufacturing & Simulation",
+      "label": "Manufacturing and simulation",
+      "summary": "Data-driven surrogates for physical simulation and advanced manufacturing processes.",
+      "images": [
+        {
+          "src": "assets/images/sla-surrogate-workflow.webp",
+          "alt": "Digital shape creation, training data, neural prediction, and validation for bottom-up SLA",
+          "width": 1600,
+          "height": 597
+        },
+        {
+          "src": "assets/images/sla-stress-prediction.webp",
+          "alt": "Neural prediction of 3D-printing stress from CAD shapes, sliced geometry, and simulations",
+          "width": 1240,
+          "height": 707
+        },
+        {
+          "src": "assets/images/manufacturing-ml-pipeline.webp",
+          "alt": "Simulation and neural-network pipeline for predicting mechanical response",
+          "width": 1600,
+          "height": 333
+        }
+      ],
+      "body": [
+        "Topics include neural networks, finite-element (FE) simulation, 3D printing, shape representation, image processing, fluid mechanics, and geometric deep learning.",
+        "I developed Machine Learning (ML)-based prediction models for Advanced Manufacturing processes (e.g., SLA 3D printing) and Fluid Mechanics (e.g., CFD)."
+      ],
+      "references": [
+        {
+          "citation": "Jun Wang, Sonjoy Das, Rahul Rai, and Chi Zhou. &quot;Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-lithography&quot;. Computer-Aided Design 99 (2018): 29-42. [<a href=\"https://drive.google.com/file/d/1BJX6aUo7DZi3IY2hV44L0DZIpgaBAz4N/view?usp=sharing\">PDF</a>]",
+          "title": "Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-lithography",
+          "urls": [
+            "https://drive.google.com/file/d/1BJX6aUo7DZi3IY2hV44L0DZIpgaBAz4N/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Sonjoy Das, Chi Zhou, and Rahul Rai. &quot;Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-Lithography&quot;. Proceedings of ASME 2016 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 21-24, 2016, Charlotte, North Carolina, USA. [<a href=\"https://drive.google.com/file/d/1qNJMW52MPNmA7MBFHRH6vfEsdXRaHwiw/view?usp=sharing\">PDF</a>]",
+          "title": "Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-Lithography",
+          "urls": [
+            "https://drive.google.com/file/d/1qNJMW52MPNmA7MBFHRH6vfEsdXRaHwiw/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Aditya Khadikar, Jun Wang, and Rahul Rai. &quot;Deep Learning-Based Stress Prediction for Bottom-Up SLA 3D Printing Process&quot;. The International Journal of Advanced Manufacturing Technology 102, no. 5-8 (2019): 2555-2569. [<a href=\"https://drive.google.com/file/d/1WsUvmNRv7z7bHBBSno9CjXAD-geSv8_s/view?usp=sharing\">PDF</a>]",
+          "title": "Deep Learning-Based Stress Prediction for Bottom-Up SLA 3D Printing Process",
+          "urls": [
+            "https://drive.google.com/file/d/1WsUvmNRv7z7bHBBSno9CjXAD-geSv8_s/view?usp=sharing"
+          ]
+        },
+        {
+          "citation": "Jun Wang, Kevin Chiu, and Mark Fuge. &quot;Learning to Abstract and Compose Mechanical Device Function and Behavior&quot;. Submitted to ASME 2020 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 16-19, 2020, St. Louis, Missouri, USA. [<a href=\"https://drive.google.com/file/d/13wQZ23ZyKH_1LU8xxLD5xla4pWAA_jOE/view?usp=sharing\">PDF</a>]",
+          "title": "Learning to Abstract and Compose Mechanical Device Function and Behavior",
+          "urls": [
+            "https://drive.google.com/file/d/13wQZ23ZyKH_1LU8xxLD5xla4pWAA_jOE/view?usp=sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topology-optimization",
+      "title": "Topology Optimization",
+      "label": "Topology optimization",
+      "summary": "Multiscale design of graded cellular materials and methods for large structural optimization problems.",
+      "images": [
+        {
+          "src": "assets/images/stress-aware-topology.webp",
+          "alt": "Side-by-side topology optimization results for different intervention policies",
+          "width": 1292,
+          "height": 778
+        },
+        {
+          "src": "assets/images/graded-topology-workflow.webp",
+          "alt": "Microstructure property modeling and smoothly graded multiscale topology optimization workflow",
+          "width": 1600,
+          "height": 708
+        },
+        {
+          "src": "assets/images/composite-inverse-design.webp",
+          "alt": "Optimized geometries and printed composite specimens for target properties",
+          "width": 1188,
+          "height": 771
+        },
+        {
+          "src": "assets/images/lattice-benchmarks.webp",
+          "alt": "Armadillo and rabbit geometries with optimized lattices",
+          "width": 1600,
+          "height": 493
+        }
+      ],
+      "body": [
+        "Topics include multi-scale topology optimization, functional graded cellular structural design, machine learning-based topology optimization."
+      ],
+      "references": [
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization.&quot; <a href=\"https://doi.org/10.48550/arXiv.2607.26382\"> https://doi.org/10.48550/arXiv.2607.26382</a> (2026).",
+          "title": "When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2607.26382"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization.&quot; <a href=\"https://doi.org/10.48550/arXiv.2605.19110\"> https://doi.org/10.48550/arXiv.2605.19110</a> (2026).",
+          "title": "IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2605.19110"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;A Matrix-Free Galerkin Multigrid Solver and Failure-Mode Screen for Single-GPU 3D SIMP Linear Systems.&quot; <a href=\"https://doi.org/10.48550/arXiv.2604.26441\"> https://doi.org/10.48550/arXiv.2604.26441</a> (2026).",
+          "title": "A Matrix-Free Galerkin Multigrid Solver and Failure-Mode Screen for Single-GPU 3D SIMP Linear Systems.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2604.26441"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, and Yunsheng Wang. &quot;Matrix-Free 3D SIMP Topology Optimization with Fused Gather-GEMM-Scatter Kernels.&quot; <a href=\"https://doi.org/10.48550/arXiv.2604.18020\"> https://doi.org/10.48550/arXiv.2604.18020</a> (2026).",
+          "title": "Matrix-Free 3D SIMP Topology Optimization with Fused Gather-GEMM-Scatter Kernels.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2604.18020"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, Yunsheng Wang. &quot;Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization.&quot; <a href=\"https://doi.org/10.48550/arXiv.2603.25099\">https://doi.org/10.48550/arXiv.2603.25099</a> (2026).",
+          "title": "Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2603.25099"
+          ]
+        },
+        {
+          "citation": "Shaoliang Yang, Jun Wang, Yunsheng Wang. &quot;AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control.&quot;<a href=\"https://doi.org/10.48550/arXiv.2603.27000\">https://doi.org/10.48550/arXiv.2603.27000</a> (2026).",
+          "title": "AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control.",
+          "urls": [
+            "https://doi.org/10.48550/arXiv.2603.27000"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jida Huang, and Jun Wang. &quot;Architected Cellular Materials for Aerospace Components Design and Manufacturing.&quot; Proceedings of ASME 2023 Aerospace Structures, Structural Dynamics, and Materials Conference, June 19-21, 2023, San Diego, CA, USA. <a href=\"https://doi.org/10.1115/SSDM2023-107329\">https://doi.org/10.1115/SSDM2023-107329</a>.",
+          "title": "Architected Cellular Materials for Aerospace Components Design and Manufacturing.",
+          "urls": [
+            "https://doi.org/10.1115/SSDM2023-107329"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Implicitly Represented Architected Materials for Multi-ScaleDesign and High-Resolution Additive Manufacturing,&quot; Advanced MaterialsTechnologies (2023). <a href=\"https://doi.org/10.1002/admt.202300274\">https://doi.org/10.1002/admt.202300274</a>.",
+          "title": "Implicitly Represented Architected Materials for Multi-ScaleDesign and High-Resolution Additive Manufacturing,",
+          "urls": [
+            "https://doi.org/10.1002/admt.202300274"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Multi-Scale Topology Optimization With Neural Network-Assisted Optimizer.&quot; Proceedings of ASME 2022 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 14-17, 2022, St. Louis, Missouri, USA. <a href=\"https://doi.org/10.1115/DETC2022-89538\">https://doi.org/10.1115/DETC2022-89538</a>.",
+          "title": "Multi-Scale Topology Optimization With Neural Network-Assisted Optimizer.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2022-89538"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures .&quot; Journal of Mechanical Design (2022). [<a href=\"https://drive.google.com/file/d/11Wh7BeS7nGIj-iaiXbQ5MReygD96HOlp/view?usp=share_link\">PDF</a>].",
+          "title": "Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures .",
+          "urls": [
+            "https://drive.google.com/file/d/11Wh7BeS7nGIj-iaiXbQ5MReygD96HOlp/view?usp=share_link"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures.&quot; Designs (2022). <a href=\"https://www.mdpi.com/2411-9660/6/5/73\">https://www.mdpi.com/2411-9660/6/5/73</a>.",
+          "title": "Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures.",
+          "urls": [
+            "https://www.mdpi.com/2411-9660/6/5/73"
+          ]
+        },
+        {
+          "citation": "Sina Rastegarzadeh, Jun Wang, and Jida Huang. &quot;Two-Scale Topology Optimization with Parameterized Cellular Structures.&quot; Proceedings of ASME 2021 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 17-19, 2021, Online, Virtual, USA. <a href=\"https://doi.org/10.1115/DETC2021-71980\">https://doi.org/10.1115/DETC2021-71980</a> [PDF]",
+          "title": "Two-Scale Topology Optimization with Parameterized Cellular Structures.",
+          "urls": [
+            "https://doi.org/10.1115/DETC2021-71980"
+          ]
+        }
+      ]
+    }
+  ],
+  "team": [
+    {
+      "title": "Principal Investigator",
+      "people": [
+        {
+          "name": "Jun Wang, Ph.D.",
+          "id": "jun-wang",
+          "position": "",
+          "photo": {
+            "src": "assets/images/jun-wang.webp",
+            "alt": "Portrait of Jun Wang, Ph.D.",
+            "width": 1000,
+            "height": 800
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "Assistant Professor"
+            },
+            {
+              "kind": "paragraph",
+              "html": "<a href=\"https://www.scu.edu/engineering/academic-programs/department-of-mechanical-engineering/faculty-and-staff/\">Department of Mechanical Engineering</a>"
+            },
+            {
+              "kind": "paragraph",
+              "html": "<a href=\"https://www.scu.edu/\">Santa Clara University</a>, Santa Clara, CA, US"
+            },
+            {
+              "kind": "paragraph",
+              "html": "About me: I am an Assistant Professor in the Mechanical Engineering Department at Santa Clara University. I was a Postdoctoral Associate in Mechanical Engineering at the University of Maryland at College Park, working in the<a href=\"https://ideal.umd.edu/\"> IDEAL Lab</a> -- an interdisciplinary research lab at the intersection of Engineering Design, Optimization, and Machine Learning. I am exploring areas at the intersection of Engineering Design, Machine Learning/Artificial Intelligence, Advanced Manufacturing, and Topology Optimization. My specific research topics include Geometric Modeling, Metamaterial Design, Physics-Driven Design, and Data-Driven Design/Simulation (Inverse Design &amp; Generative Design)."
+            },
+            {
+              "kind": "paragraph",
+              "html": "Ph.D., Mechanical Engineering, 2019"
+            },
+            {
+              "kind": "paragraph",
+              "html": "The State University of New York at Buffalo (<a href=\"http://www.buffalo.edu/\">SUNY-Buffalo</a>), Buffalo, NY"
+            },
+            {
+              "kind": "paragraph",
+              "html": "M.S., Mechanical Engineering, 2015"
+            },
+            {
+              "kind": "paragraph",
+              "html": "The State University of New York at Buffalo (SUNY-Buffalo), Buffalo, NY"
+            },
+            {
+              "kind": "paragraph",
+              "html": "B.S., Mechanical Engineering, 2012"
+            },
+            {
+              "kind": "paragraph",
+              "html": "<a href=\"http://en.xjtu.edu.cn/\">Xi&#x27;an Jiaotong University</a>, Xi&#x27;an, China"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Graduate Researchers",
+      "people": [
+        {
+          "name": "Yunsheng Wang",
+          "id": "yunsheng-wang",
+          "position": "",
+          "photo": {
+            "src": "assets/images/yunsheng-wang.webp",
+            "alt": "Portrait of Yunsheng Wang",
+            "width": 750,
+            "height": 1000
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: Hi there! I’m Ryan Wang, a Ph.D. student in Mechanical Engineering with a background in Computer Science. My research focuses on applying generative AI, machine learning, and geometric modeling methods to advance mechanical design. Currently, I’m working on Triply Periodic Minimal Surface (TPMS) generation projects."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I earned my M.S. in Imaging Science from Washington University in St. Louis, where I developed machine learning methods for image reconstruction. Before beginning my Ph.D., I worked as an Algorithm Engineer Intern at Lenovo, contributed to knowledge graph construction and LLM-powered chatbots, and earned me the VP Instant Award for AI Innovation. I’ve also published research on Jingdong’s self-built logistics system in BCPublication."
+            },
+            {
+              "kind": "paragraph",
+              "html": "In my free time, I enjoy playing the piano and guitar, which help me stay creative and balanced outside of research."
+            }
+          ]
+        },
+        {
+          "name": "Shaoliang Yang",
+          "id": "shaoliang-yang",
+          "position": "",
+          "photo": {
+            "src": "assets/images/shaoliang-yang.webp",
+            "alt": "Portrait of Shaoliang Yang",
+            "width": 200,
+            "height": 267
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "My website: <a href=\"https://nbbllxx0.github.io/\">https://nbbllxx0.github.io/</a>"
+            },
+            {
+              "kind": "paragraph",
+              "html": "About me: I am currently pursuing my Ph.D. in Mechanical Engineering at Santa Clara University with a primary focus on mechanical engineering with machine learning and data-driven techniques under supervision of Dr. Wang Jun. Having completed my Master&#x27;s in Control Theory and Control Engineering at Yunnan University, my expertise lies in leveraging neural network architectures to address complex challenges."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I am proficient in computer vision, deep learning, neural modules, and skilled in methodologies including learning transfer and ensemble learning, generative network, vision transformer, complex architectures, image processing, digital processing. My research has led to several high-impact publications, including co-authored works in IEEE Signal Processing Letters and IEEE Transactions on Computational Imaging . These publications include the development of a Vision Transformer-based Generative Adversarial Network for low-light image enhancement and an integrated learning approach that employs advanced techniques like Vision Transformers and Generative Adversarial Networks to improve image quality significantly."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I have experience in collaborating with top institutions like Hong Kong Polytechnic University (HKPU) and HKBU, I have had the privilege to contribute both theoretically and in code support. Furthermore, I have co-authored with Prof. Cao Jinde, he is the Chief Professor of Southeast University, IEEE fellow, and Member of the European Academy of Sciences."
+            },
+            {
+              "kind": "paragraph",
+              "html": "As I move forward in my Ph.D. program, my ambition is to integrate my multidisciplinary expertise into mechanical engineering. I am committed to pushing the boundaries of research and practical applications through innovative solutions and cross-disciplinary approaches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Undergraduate Researchers",
+      "people": [
+        {
+          "name": "Tomas Ronderos",
+          "id": "tomas-ronderos",
+          "position": "",
+          "photo": {
+            "src": "assets/images/tomas-ronderos.webp",
+            "alt": "Portrait of Tomas Ronderos",
+            "width": 800,
+            "height": 800
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: I am currently a Junior at Santa Clara University majoring in Mechanical Engineering with a minor in Aerospace Engineering. My research interests are in Mechanical Design, 3D modeling, and Additive Manufacturing."
+            }
+          ]
+        },
+        {
+          "name": "Serena Thompson",
+          "id": "serena-thompson",
+          "position": "",
+          "photo": {
+            "src": "assets/images/serena-thompson.webp",
+            "alt": "Portrait of Serena Thompson",
+            "width": 400,
+            "height": 400
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: I am a junior at Santa Clara University, majoring in physics and math. My interest in these topics started in high school when I joined my school&#x27;s robotics team. In the summer of 2023, I was able to put the CAD modeling skills I learned in robotics to use at Pfizer as a manufacturing operations intern. I am interested in merging my more theoretical interests and the CAD I&#x27;ve done in the past to further explore geometric modeling methods and design optimization. During my free time, I like to crochet and play guitar."
+            }
+          ]
+        },
+        {
+          "name": "Steven Wu",
+          "id": "steven-wu",
+          "position": "",
+          "photo": {
+            "src": "assets/images/steven-wu.webp",
+            "alt": "Portrait of Steven Wu",
+            "width": 1000,
+            "height": 666
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: I am a senior at Santa Clara University majoring in Mechanical Engineering. My research interests focus on the applications of machine learning in mechanical engineering, particularly in the areas of design and manufacturing. Previously, I interned at SINBON Electronics, where I worked on product design and contributed to the development of manufacturing processes for consumer electronics. Looking ahead, I plan to pursue graduate studies in a related field to further explore advanced manufacturing methods that leverage machine learning for improved design optimization and production efficiency. Outside of school I like to read, hike and play video games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Alumni",
+      "people": [
+        {
+          "name": "Kevin Wang",
+          "id": "kevin-wang",
+          "position": "Hardware Engineer II at Google",
+          "photo": {
+            "src": "assets/images/kevin-wang.webp",
+            "alt": "Portrait of Kevin Wang",
+            "width": 749,
+            "height": 1000
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: Hello! I’m Kang Wang, a recent graduate of Santa Clara University with a background in mechanical engineering, robotics, and automation. Since my freshman year of college, I have been fascinated by machine learning and its potential to transform the way machines interact with people and the world around them."
+            },
+            {
+              "kind": "paragraph",
+              "html": "Throughout my studies, I developed a strong interest in combining mechanical engineering, embedded systems, controls, and machine learning to build intelligent and practical robotic systems. I enjoy working at the intersection of hardware and software, where mechanical design, sensors, electronics, control algorithms, and data-driven methods come together."
+            },
+            {
+              "kind": "paragraph",
+              "html": "After graduating, I joined Google as a Hardware Engineer II, where I work on embedded controls and motor systems. This opportunity allows me to apply my engineering experience to real-world hardware development while continuing to grow my knowledge of intelligent systems."
+            },
+            {
+              "kind": "paragraph",
+              "html": "In my free time, I enjoy tinkering with machines, building robotics projects, and experimenting with new ideas. I am always eager to learn, solve challenging problems, and contribute to technologies that can make a meaningful impact."
+            },
+            {
+              "kind": "paragraph",
+              "html": "<a href=\"https://kevin866.github.io/project_portfolio/\">https://kevin866.github.io/project_portfolio/</a>"
+            }
+          ]
+        },
+        {
+          "name": "Charlie Wallace",
+          "id": "charlie-wallace",
+          "position": "Propulsion Engineer at SpaceX",
+          "photo": {
+            "src": "assets/images/charlie-wallace.webp",
+            "alt": "Portrait of Charlie Wallace",
+            "width": 975,
+            "height": 1000
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About Me: I graduated from Santa Clara University in June 2025 with an M.S. in Mechanical Engineering, concentrating in Design and Manufacturing. I also earned my B.S. in Mechanical Engineering with a minor in Aerospace Engineering from SCU, where I focused on both aerospace applications and advanced manufacturing. As an undergraduate, I interned at Aquedeon Medical as a Research and Development Mechanical Engineer, contributing to the design of cardiovascular medical devices, including heart stents and their delivery systems. I also worked at Jet Parts Engineering as a Design Engineer, focusing on reverse engineering, manufacturing, and metrology of components in jet engine combustion chambers."
+            },
+            {
+              "kind": "paragraph",
+              "html": "At SCU, I completed two major projects:"
+            },
+            {
+              "kind": "item",
+              "html": "Senior Design Project: A Reverse 3D Printer that recycled failed 3D prints into reusable filament."
+            },
+            {
+              "kind": "item",
+              "html": "Master’s Research (under Dr. Wang): Development of adaptive TPU lattice midsoles, using real foot pressure data to drive simulation, optimization, and 3D printing of customized shoe soles. This project spanned concept, FEA-driven design, and full manufacturing of functional prototypes."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I am passionate about 3D printing, manufacturing, and simulation-driven design, and enjoy pushing projects from concept to real-world applications. My work blends creativity with engineering rigor, particularly in the areas of lattice structures, propulsion, and advanced manufacturing. Outside of engineering, I enjoy skiing, surfing, soccer, volleyball, basketball and 3D Printing projects and printer optimization upgrades."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I specialize in rocket propulsion manufacturing, with a focus on optimizing the production and reliability of thrust chamber and nozzle hardware. The responsibilities include:"
+            },
+            {
+              "kind": "item",
+              "html": "Owning the fabrication of parts, processes and assemblies within Raptor thrust chamber and nozzle extension manufacturing."
+            },
+            {
+              "kind": "item",
+              "html": "Resolving nonconformance and manufacturing discrepancies, interfacing with cross-functional teams."
+            },
+            {
+              "kind": "item",
+              "html": "Regularly challenging each process, part, and operation while working closely with design/development engineers to create the most manufacturable and reliable engine hardware possible."
+            },
+            {
+              "kind": "item",
+              "html": "Maintaining a sense of holistic ownership over the production line including process consistency, quality, tooling, capital equipment, ergonomics, and safety."
+            },
+            {
+              "kind": "item",
+              "html": "Interacting with a multi-disciplinary group of engineers and technicians on a daily basis in support of production, test, launch, and more."
+            },
+            {
+              "kind": "item",
+              "html": "Identifying, coordinating, and driving design changes related to department priorities such as simplification, reliability, and performance."
+            },
+            {
+              "kind": "item",
+              "html": "Developing and continually improving the manufacturing processes, process flow, tooling, test processes and procedures, including layouts of production facilities."
+            },
+            {
+              "kind": "item",
+              "html": "Working with production and supply chain teams to ensure the hardware you are responsible for is delivered on time or ahead of schedule."
+            },
+            {
+              "kind": "item",
+              "html": "Overseeing high volume of introduction and implementation of new products and product revisions."
+            },
+            {
+              "kind": "item",
+              "html": "Interfaceing with internal and external fabrication, automation and materials teams to meet production goals."
+            },
+            {
+              "kind": "paragraph",
+              "html": "My Website:<a href=\"https://charliewscu.weebly.com/\"> https://charliewscu.weebly.com/</a>"
+            }
+          ]
+        },
+        {
+          "name": "Matthew Franke",
+          "id": "matthew-franke",
+          "position": "LTD Module Engineer at Intel",
+          "photo": {
+            "src": "assets/images/matthew-franke.webp",
+            "alt": "Portrait of Matthew Franke",
+            "width": 751,
+            "height": 1000
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About Me: I was a graduate student at Santa Clara University pursuing a master’s of science in mechanical engineering. I have a bachelor of science in mechanical engineering with a minor in aerospace engineering from Santa Clara University. Throughout my time as an undergraduate student, I interned at Airbus in their robotics division. I focused on designing efficient systems for the manufacturing and maintaining passenger airplanes. I am interested in using machine learning to create more efficient designs. Also, I have previous experience working with cellular structures and am interested in exploring more applications of these types of structures. During my free time, I enjoy reading and building computers/keyboards."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I&#x27;m working in the dielectric area, focusing on process technology. The responsibilities include:"
+            },
+            {
+              "kind": "item",
+              "html": "Defining and developing procedures and equipment configuration for the module with the end goal of maximizing quality, equipment availability, and output."
+            },
+            {
+              "kind": "item",
+              "html": "Defining projects to meet quality, reliability, cost, yield, productivity, and manufacturability requirements."
+            },
+            {
+              "kind": "item",
+              "html": "Driving improvements over variables such as material, method, equipment, environment, and operating personnel."
+            },
+            {
+              "kind": "item",
+              "html": "Developing solutions to problems utilizing formal education, statistical knowledge, and problem-solving tools."
+            },
+            {
+              "kind": "item",
+              "html": "Establishing the process control systems for the processing module and sustaining the module through the volume ramp."
+            },
+            {
+              "kind": "item",
+              "html": "Develops a strategy to resolve difficult problems and establish systems to deal with these problems in the future."
+            },
+            {
+              "kind": "item",
+              "html": "In addition to these responsibilities, you will respond to production requests for material disposition and alarm response."
+            }
+          ]
+        },
+        {
+          "name": "Yunchen Li",
+          "id": "yunchen-li",
+          "position": "Commissioning Engineer at Hymson USA Inc.",
+          "photo": {
+            "src": "assets/images/yunchen-li.webp",
+            "alt": "Portrait of Yunchen Li",
+            "width": 667,
+            "height": 1000
+          },
+          "bio": [
+            {
+              "kind": "paragraph",
+              "html": "About me: I was a master&#x27;s graduate student in the Mechanical Engineering Department at Santa Clara University. I have bachelor&#x27;s degrees in both engineering and economics. I have five Chinese patents that meet different requirements with my own designed structures. I’m good at mechanical creation and analysis, 2D and 3D drafting, metalworking, and prototyping with 3D printing and laser cutting. PLC and CNC programming are my other strengths. SolidWorks and MATLAB are my preferred solutions for solving complex professional problems. I sometimes do some small work, such as bionic flapping wing aircraft and special battery cases. I can also do accounting and other economics-related work, especially about international trade. Besides, I play computer games, write, and draw when I&#x27;m out of work."
+            },
+            {
+              "kind": "paragraph",
+              "html": "I’m now working as a commissioning engineer at Hymson USA Inc., an automatic assembly line manufacturer. My current work is similar to my major: I participate in assembling machines, targeting error reasons, providing feedback to develop the department, and so on. It’s not hard work but requires attention to detail. Unlike in classrooms, problems in practice rarely occur alone. Practical problems always occur in combinations and always affect each other."
+            },
+            {
+              "kind": "paragraph",
+              "html": "My website: <a href=\"https://sites.google.com/view/yunchen0086\">https://sites.google.com/view/yunchen0086</a>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "name": "Santa Clara University, Santa Clara",
+      "roles": [
+        {
+          "label": "Instructor",
+          "courses": [
+            {
+              "course": "MECH159/259: Engineering and Design with Applied Machine Learning",
+              "terms": "Winter 2025"
+            },
+            {
+              "course": "MECH200: Advanced Engineering Mathematics I",
+              "terms": "Fall 2024"
+            },
+            {
+              "course": "MECH103: Mathematical Methods in Mechanical Engineering",
+              "terms": "Fall 2024, Fall 2026"
+            },
+            {
+              "course": "MECH325: Computational Geometry for Computer-Aided Design & Manufacture",
+              "terms": "Winter 2024"
+            },
+            {
+              "course": "MECH415: Optimization in Mechanical Design",
+              "terms": "Fall 2023"
+            },
+            {
+              "course": "MECH294: Design Project Using Machine Learning",
+              "terms": "Spring 2023"
+            },
+            {
+              "course": "MECH115: Machine Design",
+              "terms": "Spring 2023, 2024, 2025"
+            },
+            {
+              "course": "MECH171/294: Applied Machine Learning in Engineering and Design",
+              "terms": "Winter 2022"
+            },
+            {
+              "course": "MECH 102: Introduction to Mathematical Methods in Mechanical Engineering",
+              "terms": "Fall 2022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "University of Maryland, College Park",
+      "roles": [
+        {
+          "label": "Guest Lecturer",
+          "courses": [
+            {
+              "course": "Applied Machine Learning for Engineering and Design",
+              "terms": "Fall 2019, Fall 2020, Fall 2021"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "University at Buffalo - SUNY",
+      "roles": [
+        {
+          "label": "Graduate Student Instructor",
+          "courses": [
+            {
+              "course": "Optimization in Engineering Design",
+              "terms": "Fall 2017, Fall 2016, Fall 2015"
+            }
+          ]
+        },
+        {
+          "label": "Teaching Assistant",
+          "courses": [
+            {
+              "course": "Mechanical and Aerospace Engineering Lab",
+              "terms": "Spring 2018, Spring 2017, Spring 2015"
+            },
+            {
+              "course": "Design Process and Methods",
+              "terms": "Fall 2017, Fall 2016, Fall 2015"
+            },
+            {
+              "course": "Manufacturing Automation",
+              "terms": "Fall 2014"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "group": "Conference talks",
+      "event": "ASME IDETC-CIE 2025",
+      "type": "Technique Research Paper",
+      "title": "\"Inverse Inference of Aperiodic Structures: Decoding Signed Distance Fields into Learnable Parameters for 3D Reconstruction\" by Shaoliang Yang (August 2025, LA, USA)",
+      "abstract": "This work presents a learning-based framework for performing inverse inference on complex 3D aperiodic structures represented by their signed distance fields (SDFs) and an automatic dataset generation approach. Since aperiodic structures have unique physical properties and an emerging trend of inverse design, the need to analyze complex structures with machine-learning approaches cannot be ignored. To effectively understand complex 3D geometries represented by their SDFs, we propose an inverse-inference framework to decipher complex SDFs into interpretable key design parameters, notably the periodicity factor and a fill fraction scale parameter, which govern the structure's underlying periodicity properties and spatial intensity. Furthermore, our model predicts target SDFs with complex 3D functions as labels to mathematically encapsulate the input SDF's intricate geometric and topological characteristics. The dataset generation is also based on the key design parameters, enabling direct supervision of model-generated prediction parameters with ground truth key parameters. Our learning-based approach robustly recovers these governing parameters from aperiodic SDF representations. Experimental results show that our model accurately infers these key parameters and precisely reconstructs the SDF with the inferred key parameters. Our model can be used as an analytical tool for inverse engineering of aperiodic structures in fields such as materials science, computer graphics, and design optimization.",
+      "images": [
+        {
+          "src": "assets/images/aperiodic-inference-talk.webp",
+          "alt": "Shaoliang Yang presenting at ASME IDETC-CIE 2025",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "group": "Conference talks",
+      "event": "ASME IDETC-CIE 2025",
+      "type": "CIE Poster Session",
+      "title": "\"Automatic Generation of 2D NURBS-based Geometries\" by Kevin Wang (August 2025, LA, USA) - Best Poster Award with Travel Stipend!",
+      "abstract": "Isogeometric Analysis (IGA) bridges the gap between CAD and FEA by utilizing NURBS to represent complex geometries. However, converting point cloud data into NURBS remains a labor-intensive process. We propose a generative model that automatically maps 2D Cartesian point clouds to NURBS parameters—including control points and weights—to construct high-fidelity NURBS curves. These curves enable efficient and accurate IGA. Our method successfully models various 2D superformula shapes, streamlining the geometry creation pipeline for analysis and facilitating efficient analysis.",
+      "images": [
+        {
+          "src": "assets/images/kevin-wang-poster.webp",
+          "alt": "Kevin Wang with his NURBS-based geometry poster",
+          "width": 562,
+          "height": 1000
+        },
+        {
+          "src": "assets/images/cie-poster-awards.webp",
+          "alt": "Awardees at the CIE graduate poster session",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "group": "Conference talks",
+      "event": "12th International Conference on IsoGeometric Analysis (IGA 2024)",
+      "type": "Abstract Presentation",
+      "title": "Machine Learning and IGA: \"Automatic Generation of NURBS-Based Geometries For IsoGeometric Analysis\" by Kevin Wang (October 2024, Augustine, Florida, USA)",
+      "abstract": "Isogeometric analysis (IGA) combines computer-aided design (CAD) and finite element analysis (FEA) using Non-Uniform Rational B-Splines (NURBS) for both geometric representation and solution approximation. Despite its benefits like enhanced accuracy, IGA faces challenges in accurately modeling complex geometries and creating corresponding high-quality meshes. This paper introduces an advanced analytical framework designed to streamline and theoretically support the generation of curvilinear configurations. This includes a refined interpolation method for adjusting the coordinates of initial results, enhancements in NURBS surface and knot vector refinement, and a more robust material analytical solution in IGA. This framework effectively closes the gap between generated data and its physical representation. The notable advancements of this approach include the integration of curve generation and a comprehensive framework for a more precise and extensive representation of meshes and material properties.",
+      "images": []
+    },
+    {
+      "group": "Conference talks",
+      "event": "ASME IDETC-CIE 2024",
+      "type": "Technique Research Paper",
+      "title": "\"Enhancing Isogeometric Analysis with NURBS-Based Synthesis\" by Shaoliang Yang and Kevin Wang (August 2024, DC, USA)",
+      "abstract": "Isogeometric analysis (IGA) is a computational technique that integrates computer-aided design (CAD) with finite element analysis (FEA) by employing the same basis functions for both geometry representation and solution approximation. While IGA offers numerous advantages, such as improved accuracy and efficiency, it also presents several challenges related to geometric modeling. Some of these challenges include accurately representing complex geometries with NURBS (Non-Uniform Rational B-Splines) or other basis functions used in IGA and generating high-quality meshes that conform to the complex geometry represented by NURBS curves/surfaces. This paper introduces an analytical framework to provide a more efficient and theoretically grounded method for generating curvilinear configurations and its analytical solution in IGA, bridging the gap between generated data and its physical representations. This innovative approach is distinguished by integrating the NURBS parameterization in curve generation and providing a corresponding framework to achieve a broader and more accurate explanation of meshes and properties, especially constructing new coordinates and calculating the physical displacements under these conditions. Our model enables the analytical understanding of complex curves from the UIUC airfoil and superformula datasets, demonstrating a deeper dive into simulations. This study signifies a pivotal juncture wherein machine-learning-based complex geometrical formulations are synergistically combined with actual isogeometric analysis.",
+      "images": [
+        {
+          "src": "assets/images/nurbs-asme-presentation.webp",
+          "alt": "GIFTED Lab presenting NURBS-based synthesis at ASME IDETC-CIE 2024",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "group": "Invited talks",
+      "event": "ASME IDETC-CIE 2025",
+      "type": "Guest Speaker",
+      "title": "Early Career Research: Lightning Talks symposium in the 51st Design Automation Conference (DAC) \"Practical AI-Enabled Shape Parameterization for Complex Engineering Designs\" by Dr. Souma Chowdhury (Summer 2025)",
+      "abstract": "",
+      "images": [
+        {
+          "src": "assets/images/dac-invited-talk.webp",
+          "alt": "Jun Wang speaking at the Design Automation Conference",
+          "width": 750,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "group": "Invited talks",
+      "event": "Aerospace Corporation",
+      "type": "Guest Speaker",
+      "title": "\"Computational and Machine Learning-Driven Next-Generation Engineering Design Tools: Towards Advanced Manufacturing\" by Dr. Uchechukwu Agwu (Summer 2025)",
+      "abstract": "",
+      "images": []
+    },
+    {
+      "group": "Invited talks",
+      "event": "SRI International",
+      "type": "Guest Speaker",
+      "title": "\"Computational and Machine Learning-Driven Next-Generation Engineering Design Tools: Towards Advanced Manufacturing\" by Dr. Morad Behandish (Spring 2025)",
+      "abstract": "",
+      "images": []
+    },
+    {
+      "group": "Invited talks",
+      "event": "Santa Clara University",
+      "type": "Guest Speaker",
+      "title": "MECH speaker series \"Next-Generation Engineering Design Tools for Advanced Manufacturing\" by Dr. Hohyun Lee (Winter 2023)",
+      "abstract": "",
+      "images": []
+    },
+    {
+      "group": "Invited talks",
+      "event": "Huazhong University of Science and Technology",
+      "type": "Guest Speaker",
+      "title": "\"Computational and Machine Learning-Driven Methods for Next-Generation Engineering Design Tools\" by Dr. Liang Xia (Fall 2022)",
+      "abstract": "",
+      "images": []
+    },
+    {
+      "group": "Invited talks",
+      "event": "University of California, Merced",
+      "type": "Guest Speaker",
+      "title": "SPARK seminar \"Engineering Inspired by Nature\" by Dr. Sachin Goyal (Spring 2021)",
+      "abstract": "",
+      "images": []
+    }
+  ],
+  "awards": {
+    "grants": [
+      "SCU University Research Grant Title: Unified Deep Learning Approach to Integrating Bézier, B-Spline, and NURBS Curve Parameterizations for Advanced 2D Curve Reparameterization. Awarded: May 2025 ($4,991 PI: Jun Wang, 100%).",
+      "SCU SoE Kuehler Undergraduate Research Award Title: Machine Learning-Driven Topology Optimization Considering the Restrictions of Additive Manufacturing: Minimum Feature Size and Overhang Constraints. Student Awarded: Steven Wu. Awarded: April 2025 ($7,899 PI: Jun Wang, 100%).",
+      "SCU University Research Grant Title: Innovative Strategies in Design Synthesis: Merging Advanced Computing and Geometric Modeling for Future Aerodynamics and Hydrodynamics. Awarded: July 2024 ($2,500 PI: Jun Wang, 100%).",
+      "SCU SoE Kuehler Undergraduate Research Award Title: Enhancing Athletic Shoe Performance: 3D Printed Organic Cellular Structures with Flexible Material. Student Awarded: Charlie Wallace. Awarded: April 2024 ($8,475 PI: Jun Wang, 100%).",
+      "SCUSPUR Undergraduate Research Grant Title: Enhancing Athletic Shoe Performance: 3D Printed Organic Cellular Structures with Flexible Material. Student Awarded: Charlie Wallace. Awarded: April 2024 ($5,000 student wages + $1,000 conference expenses PI: Jun Wang, 100%).",
+      "SCU 2FURS Undergraduate Research Grant Title: IGA-GAN: Automatic Generation of Volumetric Splines for Iso-Geometric Analysis using Generative Adversarial Networks. Student Awarded: Kevin Wang. Awarded: November 2023 ($2,000 research grant PI: Jun Wang, 100%).",
+      "SCU University Research Grant Title: A Deep Generative Modeling Enabled Inverse Design Framework for Analyzable Cellular Metamaterial Systems. Awarded: July 2023 ($5,000 research grant PI: Jun Wang, 100%).",
+      "NSF-CDS&amp;E-2245299 Title: Collaborative Research: Data-Driven Inverse Design of Additively Manufacturable Aperiodic Architected Cellular Materials. Awarded: June 2023 ($249,829 PI: Jun Wang, 100%).",
+      "SCU Pandemic-era Research Reboot Award. Title: Integrating machine learning-driven methods into the design of cellular metamaterial systems to enable the efficient and accurate design of ready-to-use metamaterials. Awarded: April 2023 ($2,000 supplemental pay PI: Jun Wang, 100%).",
+      "SCU SAURO Undergraduate Research Grant Title: A Deep Generative Modeling Enabled Inverse Design Framework for Analyzable Cellular Metamaterial Systems. Student Awarded: Kevin Wang. Awarded: April 2023 ($5,000 student wages + $1,000 conference expenses PI: Jun Wang, 100%).",
+      "SCU Summer Stipend Title: Research on A Deep Generative Modeling Enabled Inverse Design Framework for Analyzable Cellular Metamaterial Systems. Awarded: March 2023 ($6,000 stipend + $2,000 research grant PI: Jun Wang, 100%)."
+    ],
+    "service": [
+      "2025 ASME CIE CAPPD (Computer-Aided Product and Process Development) technical committee chair and service award recipient."
+    ],
+    "photo": {
+      "src": "assets/images/asme-service-award.webp",
+      "alt": "ASME CIE technical committee service award recipients in 2025",
+      "width": 1334,
+      "height": 1000
+    }
+  },
+  "resources": [
+    {
+      "name": "Machine Learning",
+      "links": [
+        "<a href=\"https://github.com/deepmind/graph_nets\">Graph Nets</a> (Graph Neural Networks)",
+        "<a href=\"http://gym.openai.com/\">Gym</a> (Reinforcement Learning Algorithms)"
+      ]
+    },
+    {
+      "name": "Geometry Modeling",
+      "links": [
+        "<a href=\"https://www.cgal.org/\">The Computational Geometry Algorithms Library (CGAL)</a>",
+        "<a href=\"http://facstaff.susqu.edu/brakke/evolver/examples/periodic/periodic.html\">Triply Periodic Minimal Surfaces (TPMS)</a>",
+        "<a href=\"https://www.gibboncode.org/\">GIBBON</a>"
+      ]
+    },
+    {
+      "name": "Mesh Generator",
+      "links": [
+        "<a href=\"http://iso2mesh.sourceforge.net/cgi-bin/index.cgi\">iso2mesh</a>"
+      ]
+    },
+    {
+      "name": "Multi-Physics Solver",
+      "links": [
+        "<a href=\"https://su2code.github.io/\">SU2</a>",
+        "<a href=\"http://www.dolfin-adjoint.org/en/latest/\">Dolfin-Adjoint</a>",
+        "<a href=\"https://fenicsproject.org/\">FEniCS</a>",
+        "<a href=\"https://www.openfoam.com/\">OpenFOAM</a>"
+      ]
+    },
+    {
+      "name": "Topology Optimization",
+      "links": [
+        "<a href=\"https://www.top3d.app/\">top3d</a>"
+      ]
+    },
+    {
+      "name": "Labs and colleagues",
+      "links": [
+        "<a href=\"https://ideal.umd.edu/\">IDEAL lab</a>",
+        "<a href=\"https://cecas.clemson.edu/grail/\">GRAIL lab</a>",
+        "<a href=\"https://ideal.umd.edu/team/mark-fuge\">Dr. Mark Fuge</a>",
+        "<a href=\"https://www.clemson.edu/cecas/departments/automotive-engineering/people/rahul-rai.html\">Dr. Rahul Rai</a>",
+        "<a href=\"http://engineering.buffalo.edu/industrial-systems/people/faculty-directory/zhou-chi.html\">Dr. Chi Zhou</a>"
+      ]
+    }
+  ],
+  "university": {
+    "scu-mark": {
+      "src": "assets/images/scu-mark.webp",
+      "alt": "Santa Clara University shield",
+      "width": 360,
+      "height": 360
+    },
+    "scu-wordmark": {
+      "src": "assets/images/scu-wordmark.webp",
+      "alt": "Santa Clara University",
+      "width": 475,
+      "height": 360
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta property="og:site_name" content="GIFTED Lab">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:image" content="https://giftedlab.github.io/assets/images/architected-cellular-cube.webp">
+  $canonical
+  <title>$title</title>
+  <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${root}assets/site.css">
+  <script src="${root}assets/site.js" defer></script>
+</head>
+<body class="$page_class">
+  <a class="skip-link" href="#main">Skip to content</a>
+  $header
+  <main id="main">
+    $content
+  </main>
+  $footer
+  <dialog class="image-viewer" aria-label="Research figure">
+    <form method="dialog"><button class="button button-light">Close figure</button></form>
+    <img alt="">
+    <p class="image-caption"></p>
+    <p class="image-credit" hidden><a href="#">Original figure</a></p>
+  </dialog>
+</body>
+</html>

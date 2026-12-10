@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conference presentations, posters, and invited talks by the GIFTED Lab.">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta property="og:site_name" content="GIFTED Lab">
+  <meta property="og:title" content="Talks | GIFTED Lab">
+  <meta property="og:description" content="Conference presentations, posters, and invited talks by the GIFTED Lab.">
+  <meta property="og:image" content="https://giftedlab.github.io/assets/images/architected-cellular-cube.webp">
+  <link rel="canonical" href="https://giftedlab.github.io/talk/">
+  <title>Talks | GIFTED Lab</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="talk">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="GIFTED Lab home"><img src="../assets/favicon.svg" width="39" height="39" alt=""><span><span class="brand-name">GIFTED Lab</span><span class="brand-institution">Santa Clara University</span></span></a>
+        <button type="button" class="button nav-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a class="nav-link" href="../research/">Research</a><a class="nav-link" href="../publications/">Publications</a><a class="nav-link" href="../team/">Team</a><a class="nav-link" href="../news/">News</a><a class="nav-link" href="../teaching/">Teaching</a>
+          <details class="nav-more">
+            <summary>More <span class="chevron" aria-hidden="true"></span></summary>
+            <div class="more-links"><a class="nav-link" href="../talk/" aria-current="page">Talks</a><a class="nav-link" href="../software-and-code/">Software &amp; code</a><a class="nav-link" href="../others/">Resources</a><a class="nav-link" href="../awards/">Awards &amp; grants</a></div>
+          </details>
+          <a class="button button-primary" href="../join/">Join the lab</a>
+        </nav>
+      </div>
+      <noscript><nav class="wrap site-nav no-script-nav" aria-label="Site links"><a class="nav-link" href="../research/">Research</a><a class="nav-link" href="../publications/">Publications</a><a class="nav-link" href="../team/">Team</a><a class="nav-link" href="../news/">News</a><a class="nav-link" href="../teaching/">Teaching</a><a class="nav-link" href="../talk/" aria-current="page">Talks</a><a class="nav-link" href="../software-and-code/">Software &amp; code</a><a class="nav-link" href="../others/">Resources</a><a class="nav-link" href="../awards/">Awards &amp; grants</a><a class="button button-primary" href="../join/">Join the lab</a></nav></noscript>
+    </header>
+  <main id="main">
+    <header class="page-heading"><div class="wrap">
+      <h1>Talks</h1>
+
+
+    </div></header><div class="section wrap section-stack"><section><h2>Conference talks</h2><div class="talks-grid"><article class="talk">
+          <p class="meta">Technique Research Paper</p>
+          <h3>ASME IDETC-CIE 2025</h3><p>&quot;Inverse Inference of Aperiodic Structures: Decoding Signed Distance Fields into Learnable Parameters for 3D Reconstruction&quot; by Shaoliang Yang (August 2025, LA, USA)</p>
+          <div class="image-grid"><a class="figure-link " href="../assets/images/aperiodic-inference-talk.webp" data-zoom data-caption="Shaoliang Yang presenting at ASME IDETC-CIE 2025"><img src="../assets/images/aperiodic-inference-talk.webp" alt="Shaoliang Yang presenting at ASME IDETC-CIE 2025" width="1600" height="900" decoding="async" loading="lazy"></a></div><details class="drawer"><summary class="">Abstract<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text"><p>This work presents a learning-based framework for performing inverse inference on complex 3D aperiodic structures represented by their signed distance fields (SDFs) and an automatic dataset generation approach. Since aperiodic structures have unique physical properties and an emerging trend of inverse design, the need to analyze complex structures with machine-learning approaches cannot be ignored. To effectively understand complex 3D geometries represented by their SDFs, we propose an inverse-inference framework to decipher complex SDFs into interpretable key design parameters, notably the periodicity factor and a fill fraction scale parameter, which govern the structure&#x27;s underlying periodicity properties and spatial intensity. Furthermore, our model predicts target SDFs with complex 3D functions as labels to mathematically encapsulate the input SDF&#x27;s intricate geometric and topological characteristics. The dataset generation is also based on the key design parameters, enabling direct supervision of model-generated prediction parameters with ground truth key parameters. Our learning-based approach robustly recovers these governing parameters from aperiodic SDF representations. Experimental results show that our model accurately infers these key parameters and precisely reconstructs the SDF with the inferred key parameters. Our model can be used as an analytical tool for inverse engineering of aperiodic structures in fields such as materials science, computer graphics, and design optimization.</p></div></details>
+        </article><article class="talk">
+          <p class="meta">CIE Poster Session</p>
+          <h3>ASME IDETC-CIE 2025</h3><p>&quot;Automatic Generation of 2D NURBS-based Geometries&quot; by Kevin Wang (August 2025, LA, USA) - Best Poster Award with Travel Stipend!</p>
+          <div class="image-grid"><a class="figure-link " href="../assets/images/kevin-wang-poster.webp" data-zoom data-caption="Kevin Wang with his NURBS-based geometry poster"><img src="../assets/images/kevin-wang-poster.webp" alt="Kevin Wang with his NURBS-based geometry poster" width="562" height="1000" decoding="async" loading="lazy"></a><a class="figure-link " href="../assets/images/cie-poster-awards.webp" data-zoom data-caption="Awardees at the CIE graduate poster session"><img src="../assets/images/cie-poster-awards.webp" alt="Awardees at the CIE graduate poster session" width="1600" height="900" decoding="async" loading="lazy"></a></div><details class="drawer"><summary class="">Abstract<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text"><p>Isogeometric Analysis (IGA) bridges the gap between CAD and FEA by utilizing NURBS to represent complex geometries. However, converting point cloud data into NURBS remains a labor-intensive process. We propose a generative model that automatically maps 2D Cartesian point clouds to NURBS parameters—including control points and weights—to construct high-fidelity NURBS curves. These curves enable efficient and accurate IGA. Our method successfully models various 2D superformula shapes, streamlining the geometry creation pipeline for analysis and facilitating efficient analysis.</p></div></details>
+        </article><article class="talk">
+          <p class="meta">Abstract Presentation</p>
+          <h3>12th International Conference on IsoGeometric Analysis (IGA 2024)</h3><p>Machine Learning and IGA: &quot;Automatic Generation of NURBS-Based Geometries For IsoGeometric Analysis&quot; by Kevin Wang (October 2024, Augustine, Florida, USA)</p>
+          <details class="drawer"><summary class="">Abstract<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text"><p>Isogeometric analysis (IGA) combines computer-aided design (CAD) and finite element analysis (FEA) using Non-Uniform Rational B-Splines (NURBS) for both geometric representation and solution approximation. Despite its benefits like enhanced accuracy, IGA faces challenges in accurately modeling complex geometries and creating corresponding high-quality meshes. This paper introduces an advanced analytical framework designed to streamline and theoretically support the generation of curvilinear configurations. This includes a refined interpolation method for adjusting the coordinates of initial results, enhancements in NURBS surface and knot vector refinement, and a more robust material analytical solution in IGA. This framework effectively closes the gap between generated data and its physical representation. The notable advancements of this approach include the integration of curve generation and a comprehensive framework for a more precise and extensive representation of meshes and material properties.</p></div></details>
+        </article><article class="talk">
+          <p class="meta">Technique Research Paper</p>
+          <h3>ASME IDETC-CIE 2024</h3><p>&quot;Enhancing Isogeometric Analysis with NURBS-Based Synthesis&quot; by Shaoliang Yang and Kevin Wang (August 2024, DC, USA)</p>
+          <div class="image-grid"><a class="figure-link " href="../assets/images/nurbs-asme-presentation.webp" data-zoom data-caption="GIFTED Lab presenting NURBS-based synthesis at ASME IDETC-CIE 2024"><img src="../assets/images/nurbs-asme-presentation.webp" alt="GIFTED Lab presenting NURBS-based synthesis at ASME IDETC-CIE 2024" width="1600" height="900" decoding="async" loading="lazy"></a></div><details class="drawer"><summary class="">Abstract<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text"><p>Isogeometric analysis (IGA) is a computational technique that integrates computer-aided design (CAD) with finite element analysis (FEA) by employing the same basis functions for both geometry representation and solution approximation. While IGA offers numerous advantages, such as improved accuracy and efficiency, it also presents several challenges related to geometric modeling. Some of these challenges include accurately representing complex geometries with NURBS (Non-Uniform Rational B-Splines) or other basis functions used in IGA and generating high-quality meshes that conform to the complex geometry represented by NURBS curves/surfaces. This paper introduces an analytical framework to provide a more efficient and theoretically grounded method for generating curvilinear configurations and its analytical solution in IGA, bridging the gap between generated data and its physical representations. This innovative approach is distinguished by integrating the NURBS parameterization in curve generation and providing a corresponding framework to achieve a broader and more accurate explanation of meshes and properties, especially constructing new coordinates and calculating the physical displacements under these conditions. Our model enables the analytical understanding of complex curves from the UIUC airfoil and superformula datasets, demonstrating a deeper dive into simulations. This study signifies a pivotal juncture wherein machine-learning-based complex geometrical formulations are synergistically combined with actual isogeometric analysis.</p></div></details>
+        </article></div></section><section><h2>Invited talks</h2><div class="talks-grid"><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>ASME IDETC-CIE 2025</h3><p>Early Career Research: Lightning Talks symposium in the 51st Design Automation Conference (DAC) &quot;Practical AI-Enabled Shape Parameterization for Complex Engineering Designs&quot; by Dr. Souma Chowdhury (Summer 2025)</p>
+          <div class="image-grid"><a class="figure-link " href="../assets/images/dac-invited-talk.webp" data-zoom data-caption="Jun Wang speaking at the Design Automation Conference"><img src="../assets/images/dac-invited-talk.webp" alt="Jun Wang speaking at the Design Automation Conference" width="750" height="1000" decoding="async" loading="lazy"></a></div>
+        </article><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>Aerospace Corporation</h3><p>&quot;Computational and Machine Learning-Driven Next-Generation Engineering Design Tools: Towards Advanced Manufacturing&quot; by Dr. Uchechukwu Agwu (Summer 2025)</p>
+
+        </article><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>SRI International</h3><p>&quot;Computational and Machine Learning-Driven Next-Generation Engineering Design Tools: Towards Advanced Manufacturing&quot; by Dr. Morad Behandish (Spring 2025)</p>
+
+        </article><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>Santa Clara University</h3><p>MECH speaker series &quot;Next-Generation Engineering Design Tools for Advanced Manufacturing&quot; by Dr. Hohyun Lee (Winter 2023)</p>
+
+        </article><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>Huazhong University of Science and Technology</h3><p>&quot;Computational and Machine Learning-Driven Methods for Next-Generation Engineering Design Tools&quot; by Dr. Liang Xia (Fall 2022)</p>
+
+        </article><article class="talk">
+          <p class="meta">Guest Speaker</p>
+          <h3>University of California, Merced</h3><p>SPARK seminar &quot;Engineering Inspired by Nature&quot; by Dr. Sachin Goyal (Spring 2021)</p>
+
+        </article></div></section></div>
+  </main>
+  <footer class="site-footer" id="contact">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="../" aria-label="GIFTED Lab home"><img src="../assets/favicon.svg" width="39" height="39" alt=""><span><span class="brand-name">GIFTED Lab</span><span class="brand-institution">Santa Clara University</span></span></a>
+          <p>Department of Mechanical Engineering</p>
+          <address><a href="https://www.google.com/maps/search/?api=1&amp;query=500+El+Camino+Real+Santa+Clara+CA+95053">500 El Camino Real, Santa Clara, CA 95053</a><br><a href="mailto:jwang22@scu.edu">jwang22@scu.edu</a></address>
+          <div class="action-set"><a class="text-link" href="https://github.com/GIFTEDLab">GitHub</a><a class="text-link" href="https://scholar.google.com/citations?user=hnPB1o8AAAAJ&amp;hl=en&amp;authuser=1">Google Scholar</a><a class="text-link" href="https://www.linkedin.com/in/mejunwang/">LinkedIn</a></div>
+        </div>
+        <nav class="footer-nav" aria-label="Explore"><h2>Explore</h2><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../team/">Team</a><a href="../news/">News</a><a href="../teaching/">Teaching</a></nav><nav class="footer-nav" aria-label="Lab resources"><h2>Lab resources</h2><a href="../talk/">Talks</a><a href="../software-and-code/">Software &amp; code</a><a href="../others/">Resources</a><a href="../awards/">Awards &amp; grants</a><a href="../join/">Openings</a></nav>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>Geometric Informatics For Technology, Engineering, and Design</span>
+        <a href="https://www.scu.edu/">Santa Clara University</a>
+      </div>
+    </footer>
+  <dialog class="image-viewer" aria-label="Research figure">
+    <form method="dialog"><button class="button button-light">Close figure</button></form>
+    <img alt="">
+    <p class="image-caption"></p>
+    <p class="image-credit" hidden><a href="#">Original figure</a></p>
+  </dialog>
+</body>
+</html>

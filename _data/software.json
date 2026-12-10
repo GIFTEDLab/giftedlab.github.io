@@ -1,0 +1,56 @@
+[
+  {
+    "name": "IH-GAN",
+    "description": "Implicit surface-based inverse design of cellular structures.",
+    "url": "https://github.com/GIFTEDLab/IH-GAN_CMAME_2022",
+    "paper": "ih-gan"
+  },
+  {
+    "name": "TPDLF",
+    "description": "An autoencoder for Bézier, B-spline, and NURBS parameterizations of 2D curves.",
+    "url": "https://github.com/GIFTEDLab/TPDLF_CAD_2025",
+    "paper": "triple-parametric"
+  },
+  {
+    "name": "Fused Gather-GEMM-Scatter",
+    "description": "GPU kernels for matrix-free 3D topology optimization.",
+    "url": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels",
+    "paper": "fused-kernels"
+  },
+  {
+    "name": "CEBGAN",
+    "description": "Conditional generative design of airfoil shapes.",
+    "url": "https://github.com/GIFTEDLab/CEBGAN_JMD_2021",
+    "paper": "conditional-airfoils"
+  },
+  {
+    "name": "Inverse design for heat conduction",
+    "description": "Experiments and data for evaluating topology optimization warm starts.",
+    "url": "https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022",
+    "paper": "mse-conference"
+  },
+  {
+    "name": "Learn to compose",
+    "description": "Modeling the behavior of fluid components and combining them into devices.",
+    "url": "https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020",
+    "paper": "mechanical-device-composition"
+  },
+  {
+    "name": "SLA print stress prediction",
+    "description": "Surrogate simulation of the pull-up process in bottom-up stereolithography.",
+    "url": "https://github.com/GIFTEDLab/SLAPred_CAD_2018",
+    "paper": "sla-journal"
+  },
+  {
+    "name": "3D Slicer Inventor add-in",
+    "description": "CAD slicing tools for the published SLA stress-prediction workflow.",
+    "url": "https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019",
+    "paper": "sla-stress"
+  },
+  {
+    "name": "HexGen and Hex2Spline",
+    "description": "Hexahedral mesh generation and volumetric spline construction.",
+    "url": "https://github.com/GIFTEDLab/HexGen_Hex2Spline",
+    "paper": ""
+  }
+]
