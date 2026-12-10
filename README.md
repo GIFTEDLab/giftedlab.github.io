@@ -1,6 +1,6 @@
 # GIFTED Lab website
 
-The GIFTED Lab website at Santa Clara University. The repository contains the static site served at [giftedlab.github.io](https://giftedlab.github.io/).
+The GIFTED Lab website at Santa Clara University is published through GitHub Pages at [giftedlab.scu.edu](https://giftedlab.scu.edu/).
 
 ## Preview and edit
 

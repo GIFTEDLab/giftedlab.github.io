@@ -10,7 +10,7 @@ import json
 
 REPO = Path(__file__).resolve().parents[1]
 ROOT = "{{root}}"
-SITE_URL = "https://giftedlab.github.io/"
+SITE_URL = "https://giftedlab.scu.edu/"
 EMAIL = "jwang22@scu.edu"
 SCU = "https://www.scu.edu/"
 SCHOLAR = "https://scholar.google.com/citations?user=hnPB1o8AAAAJ&hl=en"
@@ -589,7 +589,7 @@ def write_page(slug, title, description, content):
     rel = "/" if status_page else "../" if slug else "./"
     canonical = "" if status_page else f'<link rel="canonical" href="{SITE_URL}{slug + "/" if slug else ""}">'
     html = BASE.substitute(
-        root=ROOT, title=escape(title), description=escape(description),
+        root=ROOT, site_url=SITE_URL, title=escape(title), description=escape(description),
         style_version=STYLE_VERSION, script_version=SCRIPT_VERSION,
         page_class=slug or "home", canonical=canonical,
         header=header(slug), content=content, footer=footer(),
