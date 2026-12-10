@@ -17,6 +17,12 @@ SCHOLAR = "https://scholar.google.com/citations?user=hnPB1o8AAAAJ&hl=en"
 EXPANSION = "Geometric Informatics For Technology, Engineering, and Design"
 ADDRESS = "500 El Camino Real, Santa Clara, CA 95053"
 MAP = "https://www.google.com/maps/search/?api=1&query=500+El+Camino+Real+Santa+Clara+CA+95053"
+SCU_LOGO = {
+    "src": "assets/images/scu-horizontal-logo.jpg",
+    "alt": "Santa Clara University",
+    "width": 1801,
+    "height": 646,
+}
 
 NAV = [
     ("research", "Research"),
@@ -68,10 +74,8 @@ def nav_link(route, label, active, css="nav-link"):
 
 def brand():
     return (
-        f'<a class="brand" href="{url()}" aria-label="GIFTED Lab home">'
-        f'<img src="{ROOT}assets/favicon.svg" width="39" height="39" alt="">'
-        '<span><span class="brand-name">GIFTED Lab</span>'
-        '<span class="brand-institution">Santa Clara University</span></span></a>'
+        f'<a class="brand" href="{url()}" aria-label="GIFTED Lab at Santa Clara University home">'
+        f'{img(SCU_LOGO, eager=True)}<span class="brand-name">GIFTED Lab</span></a>'
     )
 
 
@@ -229,7 +233,6 @@ def home_page():
     )
     about_first, about_second = HOME["about"].split(" Specifically, ", 1)
     about_first = about_first.replace("Dr. Jun Wang", link(url("team") + "#jun-wang", "Dr. Jun Wang"), 1)
-    scu_shield = img(LAB["university"]["scu-mark"], css="scu-shield")
     return f"""<section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
@@ -246,7 +249,7 @@ def home_page():
     </section>
     <section class="section" aria-labelledby="about">
       <div class="wrap about-layout">
-        <div><h2 id="about">About the lab</h2><a href="{SCU}" class="scu-affiliation">{scu_shield}<span>Santa Clara University</span></a></div>
+        <div><h2 id="about">About the lab</h2>{link(SCU, "Santa Clara University", "scu-affiliation")}</div>
         <div class="about-text prose">
           <p>{about_first}</p><p>Specifically, {about_second}</p>
           <div class="action-set">{profile_links()}</div>
@@ -255,20 +258,20 @@ def home_page():
     </section>
     <section class="section section-tint">
       <div class="wrap">
-        {section_head("Research", url("research"), "All research areas")}
-        <div class="areas-grid">{selected}</div>
+        {section_head("Lab news", url("news"), "News archive")}
+        <div class="news-grid">{news}</div>
       </div>
     </section>
     <section class="section">
       <div class="wrap">
-        {section_head("Selected publications", url("publications"), "All publications")}
-        <div class="paper-list">{featured}</div>
+        {section_head("Research", url("research"), "All research areas")}
+        <div class="areas-grid">{selected}</div>
       </div>
     </section>
     <section class="section section-tint">
       <div class="wrap">
-        {section_head("Lab news", url("news"), "News archive")}
-        <div class="news-grid">{news}</div>
+        {section_head("Selected publications", url("publications"), "All publications")}
+        <div class="paper-list">{featured}</div>
       </div>
     </section>
     <section class="join-band">
@@ -362,11 +365,13 @@ def team_page():
             role = f'<p class="meta">{escape(person["position"])}</p>' if person["position"] else ""
             featured = group["title"] == "Principal Investigator"
             css = "person person-feature" if featured else "person"
-            if not featured:
-                bio = drawer("Read biography", bio)
+            heading = f'<h3>{title}</h3>{role}'
+            if featured:
+                content = f'<div class="person-body">{heading}{bio}</div>'
+            else:
+                content = f'<div class="person-body">{heading}</div>{drawer("Read biography", bio)}'
             cards.append(
-                f'<article class="{css}" id="{person["id"]}">{photo}<div class="person-body">'
-                f'<h3>{title}</h3>{role}{bio}</div></article>'
+                f'<article class="{css}" id="{person["id"]}">{photo}{content}</article>'
             )
         cards_html = cards[0] if len(cards) == 1 else f'<div class="people-grid">{"".join(cards)}</div>'
         rows.append(f'<section><h2>{escape(group["title"])}</h2>{cards_html}</section>')
@@ -480,10 +485,7 @@ def join_page():
     </div>
     <div class="wrap">
       <figure class="campus-banner">{img(HOME["banner"])}</figure>
-      <div class="campus-marks">
-        {img(HOME["wordmark"], css="original-mark")}
-        {img(LAB["university"]["scu-wordmark"], css="scu-wordmark")}
-      </div>
+      {img(SCU_LOGO, css="campus-mark")}
     </div>
     </section>"""
 
