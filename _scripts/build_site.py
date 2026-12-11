@@ -329,24 +329,30 @@ def selected_publications():
 
 
 def publication_banner(papers):
-    first = HOME["selection"]["first_slide"]
-    ordered = sorted(papers, key=lambda p: p["id"] != first)
+    first_paper = HOME["selection"]["first_slide"]
+    ordered = sorted(papers, key=lambda paper: paper["id"] != first_paper)
+    items = []
+    overview = HOME.get("research_overview")
+    if overview:
+        items.append((url("research"), overview, overview["caption"]))
+    for paper in ordered:
+        items.append((f'#{paper["id"]}', paper["image"], paper.get("short_title", paper["title"])))
+
     slides = []
-    for index, paper in enumerate(ordered):
+    for index, (href, image, caption) in enumerate(items):
         hidden = " hidden" if index else ""
-        title = escape(paper.get("short_title", paper["title"]))
-        slides.append(f"""<a class="banner-slide" href="#{paper["id"]}"{hidden}>
-          {img(paper["image"], eager=index == 0)}
-          <span class="banner-caption">{title} <span aria-hidden="true">→</span></span>
+        slides.append(f"""<a class="banner-slide" href="{escape(href)}"{hidden}>
+          {img(image, eager=index == 0)}
+          <span class="banner-caption">{escape(caption)} <span aria-hidden="true">→</span></span>
         </a>""")
-    return f"""<section class="publication-banner" aria-roledescription="carousel" aria-label="Selected publications">
+    return f"""<section class="publication-banner" aria-roledescription="carousel" aria-label="Featured research">
       <div class="banner-bar">
         <span class="eyebrow">Featured research</span>
         <div class="banner-controls" hidden>
           <span class="banner-counter">1 / {len(slides)}</span>
-          <button type="button" data-step="-1" aria-label="Previous publication"><span class="chevron"></span></button>
+          <button type="button" data-step="-1" aria-label="Previous slide"><span class="chevron"></span></button>
           <button type="button" class="banner-toggle" aria-label="Pause slideshow"><span></span></button>
-          <button type="button" data-step="1" aria-label="Next publication"><span class="chevron"></span></button>
+          <button type="button" data-step="1" aria-label="Next slide"><span class="chevron"></span></button>
         </div>
       </div>
       <div class="banner-slides" aria-live="off">{"".join(slides)}</div>

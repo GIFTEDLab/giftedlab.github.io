@@ -437,6 +437,13 @@
       "width": 1150,
       "height": 767
     },
+    "research_overview": {
+      "src": "assets/images/gifted-research-overview.webp",
+      "width": 1800,
+      "height": 900,
+      "alt": "An LLM agent asks whether a load acts at the tip of a beam. An engineer checks the location, surrounded by illustrations of inverse design, topology optimization, architected materials and GPU acceleration.",
+      "caption": "GIFTED Lab research overview"
+    },
     "selection": {
       "scholar_as_of": "2026-12-10",
       "scholar_citations": {
