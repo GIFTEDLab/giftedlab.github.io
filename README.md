@@ -24,6 +24,8 @@ Open [localhost:8000](http://localhost:8000/).
 
 For Software & code, add one record per public [GIFTEDLab research repository](https://github.com/orgs/GIFTEDLab/repositories). The page groups projects by `topic` in file order and builds filters from the topic and resource `type`. Use `Project overview` for a README-only repository. Set `paper` to the matching publication ID, or use `arxiv` and `arxiv_title` for a preprint missing from the publication list. The site repository has a separate link below the catalog.
 
+Each software record has a `demo`. Save its illustration under `assets/images/software/` or reuse an existing site figure. Set `src`, `width`, `height`, and a descriptive `alt` sentence. The enlarged view uses that sentence as its caption and links to the original figure, paper or data through `source` and `source_label`. Include `credit`, `license` and `license_url` where applicable. Identify schematics and distinguish them from measured results.
+
 Add a new publication by copying a record in `_data/publications.json`. Use a unique `id`, add the reference and image, and include public PDF and code links when available. Give a research summary an `abstract_source` link. Rebuild and commit the source and generated HTML together. The Pages workflow verifies that the checked-in pages match their sources.
 
 The Publications page groups all works by `year`, newest first. Include `published` as `YYYY-MM-DD` or `YYYY-MM` when available to sort within that year. Use the online publication date or first preprint submission, or the issue month when only that is known. Year-only entries follow the dated ones. The optional type filter uses `group`.

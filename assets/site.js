@@ -153,11 +153,17 @@ if (typeof viewer?.showModal === "function") {
   const credit = viewer.querySelector(".image-credit");
   const source = credit.querySelector("a");
   const license = credit.querySelector(".image-license");
+  const fullSize = document.createElement("a");
+  if (document.querySelector(".software-demo")) {
+    fullSize.textContent = "Full-size image";
+    credit.append(" · ", fullSize);
+  }
   for (const link of document.querySelectorAll("[data-zoom]")) {
     link.addEventListener("click", (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       image.src = link.href;
+      fullSize.href = link.href;
       const thumbnail = link.querySelector("img") || link.closest(".topic-card")?.querySelector("img");
       image.alt = thumbnail?.alt || link.dataset.caption || "";
       caption.textContent = link.dataset.caption || "";

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Mechanical feasibility benchmark</title>
+  <desc id="desc">Models receive beam loads or disk speeds on either side of a known failure limit.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#183449;font-size:25px}.strong{font-weight:700;font-size:30px}.small{font-size:22px;fill:#4b6476}.red{fill:#a32035}.teal{fill:#007578}.label{font-weight:700}</style>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="205" y="48" text-anchor="middle" class="strong">Beam collapse</text>
+  <text x="602" y="48" text-anchor="middle" class="strong">Disk burst</text>
+  <path d="M400 15 L400 269" stroke="#d2dfe5" stroke-width="2" />
+  <rect x="38" y="160" width="334" height="21" rx="4" fill="#183449"/>
+  <path d="M62 180 l-24 34 h48 Z M346 180 l-24 34 h48 Z" fill="#7b98a9"/>
+  <path d="M28 227 L96 227" stroke="#183449" stroke-width="4" />
+  <path d="M310 227 L378 227" stroke="#183449" stroke-width="4" />
+  <circle cx="335" cy="220" r="6" fill="#183449"/>
+  <circle cx="357" cy="220" r="6" fill="#183449"/>
+  <path d="M135 84 L135 134" stroke="#a32035" stroke-width="7" />
+  <path d="M122 128 h26 l-13 25 Z" fill="#a32035"/>
+  <path d="M273 84 L273 134" stroke="#a32035" stroke-width="7" />
+  <path d="M260 128 h26 l-13 25 Z" fill="#a32035"/>
+  <path d="M62 170 Q199 252 346 170" fill="none" stroke="#007578" stroke-dasharray="8 6" stroke-width="4"/>
+  <circle cx="602" cy="164" r="88" fill="#c2d9e4"/>
+  <circle cx="602" cy="164" r="69" fill="#6d9bb2"/>
+  <circle cx="602" cy="164" r="42" fill="#abcad7"/>
+  <circle cx="602" cy="164" r="23" fill="white"/>
+  <path d="M672 164 L689 164" stroke="#62869b" stroke-width="3" />
+  <path d="M663 199 L677 208" stroke="#62869b" stroke-width="3" />
+  <path d="M637 225 L646 239" stroke="#62869b" stroke-width="3" />
+  <path d="M602 234 L602 251" stroke="#62869b" stroke-width="3" />
+  <path d="M567 225 L558 239" stroke="#62869b" stroke-width="3" />
+  <path d="M541 199 L527 208" stroke="#62869b" stroke-width="3" />
+  <path d="M532 164 L515 164" stroke="#62869b" stroke-width="3" />
+  <path d="M541 129 L527 121" stroke="#62869b" stroke-width="3" />
+  <path d="M567 103 L558 89" stroke="#62869b" stroke-width="3" />
+  <path d="M602 94 L602 77" stroke="#62869b" stroke-width="3" />
+  <path d="M637 103 L646 89" stroke="#62869b" stroke-width="3" />
+  <path d="M663 129 L677 120" stroke="#62869b" stroke-width="3" />
+  <path d="M492 183 A112 112 0 0 1 543 69 M712 145 A112 112 0 0 1 661 259" fill="none" stroke="#a32035" stroke-width="7" stroke-linecap="round"/>
+  <path d="M529 61l33 -3 -17 29Z M675 267l-33 3 17-29Z" fill="#a32035"/>
+  <text x="400" y="311" text-anchor="middle" class="label">Certified limit</text>
+  <rect x="50" y="337" width="350" height="14" rx="3" fill="#007578"/>
+  <rect x="400" y="337" width="350" height="14" rx="3" fill="#a32035"/>
+  <path d="M400 320 L400 367" stroke="#183449" stroke-width="5" />
+  <text x="214" y="392" text-anchor="middle" class="teal label">Below the limit</text>
+  <text x="584" y="392" text-anchor="middle" class="red label">Above the limit</text>
+</svg>

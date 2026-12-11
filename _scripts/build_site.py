@@ -249,6 +249,18 @@ def paper_card(paper):
     </article>"""
 
 
+def zoom_icon():
+    return """<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/>
+        </svg>"""
+
+
+def license_attributes(asset):
+    if not asset.get("license"):
+        return ""
+    return f' data-license="{escape(asset["license"])}" data-license-url="{escape(asset["license_url"])}"'
+
+
 def topic_card(area, count):
     key = area["id"]
     paper = next((p for p in BY_AREA[key] if p["id"] == area["cover_paper"]), None)
@@ -260,9 +272,6 @@ def topic_card(area, count):
     if asset.get("credit"):
         caption += " · " + asset["credit"]
     source = asset.get("figure_url", paper["primary"])
-    license_attrs = ""
-    if asset.get("license"):
-        license_attrs = f' data-license="{escape(asset["license"])}" data-license-url="{escape(asset["license_url"])}"'
     return f"""<div class="topic-card">
       <a class="topic-link" href="{url("research")}#{key}" aria-label="{label}, {count} publications">
         {img(asset)}
@@ -271,10 +280,8 @@ def topic_card(area, count):
       </a>
       <a class="topic-zoom" href="{ROOT}{escape(asset["src"])}" data-zoom
         aria-label="Enlarge figure for {label}" title="Enlarge figure"
-        data-caption="{escape(caption)}" data-source="{escape(source)}" data-source-label="View publication"{license_attrs}>
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/>
-        </svg>
+        data-caption="{escape(caption)}" data-source="{escape(source)}" data-source-label="View publication"{license_attributes(asset)}>
+        {zoom_icon()}
       </a>
     </div>"""
 
@@ -528,6 +535,20 @@ def resources_page():
     return f'{page_heading("Resources")}<div class="section wrap"><div class="link-grid">{"".join(sections)}</div></div>'
 
 
+def software_demo(project, eager=False):
+    demo = project["demo"]
+    if not (REPO / demo["src"]).is_file() or not demo["alt"].strip():
+        raise ValueError(f'Missing demonstration image or description for {project["name"]}')
+    caption = " · ".join(filter(None, (project["name"], demo["alt"], demo.get("credit"))))
+    return f"""<a class="software-demo" href="{ROOT}{escape(demo["src"])}" data-zoom
+            aria-label="Enlarge demonstration for {escape(project["name"])}"
+            data-caption="{escape(caption)}" data-source="{escape(demo["source"])}"
+            data-source-label="{escape(demo["source_label"])}"{license_attributes(demo)}>
+            {img(demo, eager=eager)}
+            {zoom_icon()}
+          </a>"""
+
+
 def software_page():
     github = "https://github.com/GIFTEDLab"
     icon = f'<img src="{ROOT}assets/images/github.svg" width="16" height="16" alt="">'
@@ -557,6 +578,7 @@ def software_page():
             links += button(project["archive"], "Zenodo")
         topics[topic].append(f"""<article class="link-card software-card" id="{escape(slug)}"
             data-topic="{escape(topic)}" data-type="{kind}" data-keywords="{escape(" ".join(keywords))}">
+          {software_demo(project, eager=len(seen) <= 3)}
           <p class="eyebrow">{kind}</p>
           <h3>{name}</h3>
           <p class="paper-venue">{escape(project["description"])}</p>
@@ -572,7 +594,7 @@ def software_page():
     type_options = "".join(f"<option>{escape(kind)}</option>" for kind in types)
     header_html = page_heading(
         "Software & code",
-        ["Explore the lab’s software, benchmarks and data alongside the papers that describe them."],
+        ["Explore the lab’s software, benchmarks and data. Select an image for a closer look and its source."],
         actions=f'<a class="button" href="{github}">{icon}GIFTED Lab on GitHub</a>',
     )
     return f"""{header_html}<div class="section wrap">

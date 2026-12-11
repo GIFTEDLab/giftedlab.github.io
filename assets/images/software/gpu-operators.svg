@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Single-precision operator times</title>
+  <desc id="desc">Comparison of median execution times for three implementations on the same one-million-element mesh.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#183449;font-size:25px}.strong{font-weight:700;font-size:30px}.small{font-size:22px;fill:#4b6476}.red{fill:#a32035}.teal{fill:#007578}.label{font-weight:700}</style>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="20" y="44" text-anchor="start" class="strong">Time per operator application</text>
+  <text x="20" y="86" text-anchor="start" class="small">1 million elements  ·  FP32  ·  median time</text>
+  <text x="20" y="167" text-anchor="start" class="label">Three-stage</text>
+  <rect x="205" y="134" width="556" height="49" rx="6" fill="#edf2f5"/>
+  <rect x="205" y="134" width="421.26335730919465" height="49" rx="5" fill="#567b96"/>
+  <text x="640" y="167" text-anchor="start" class="label">1,170.2 µs</text>
+  <text x="20" y="259" text-anchor="start" class="label">Fused</text>
+  <rect x="205" y="226" width="556" height="49" rx="6" fill="#edf2f5"/>
+  <rect x="205" y="226" width="111.22995485295903" height="49" rx="5" fill="#007578"/>
+  <text x="330" y="259" text-anchor="start" class="label">309.0 µs</text>
+  <text x="20" y="351" text-anchor="start" class="label">Node-owned</text>
+  <rect x="205" y="318" width="556" height="49" rx="6" fill="#edf2f5"/>
+  <rect x="205" y="318" width="33.871582180601926" height="49" rx="5" fill="#a32035"/>
+  <text x="253" y="351" text-anchor="start" class="label">94.1 µs</text>
+</svg>

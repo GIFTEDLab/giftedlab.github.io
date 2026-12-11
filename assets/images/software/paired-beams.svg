@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Paired engineering problems</title>
+  <desc id="desc">Only the gauge reading changes between the consistent and flawed versions of the same loaded beam.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#183449;font-size:25px}.strong{font-weight:700;font-size:30px}.small{font-size:22px;fill:#4b6476}.red{fill:#a32035}.teal{fill:#007578}.label{font-weight:700}</style>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="400" y="44" text-anchor="middle" class="strong">One beam, two gauge readings</text>
+  <text x="400" y="83" text-anchor="middle" class="small">Identical loads and support conditions</text>
+  <path d="M82 162 C162 206 219 211 291 211 H734" stroke="#183449" fill="none" stroke-width="13" stroke-linecap="round"/>
+  <path d="M289 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M325 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M361 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M397 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M433 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M469 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M505 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M541 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M577 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M613 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M649 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M685 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M721 218 v6 l-7 5 14 7 -14 7 7 5 v8" stroke="#6c8796" stroke-width="2.6" fill="none"/>
+  <path d="M78 257 L741 257" stroke="#567b96" stroke-width="5" />
+  <path d="M82 211 L277 211" stroke="#567b96" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <path d="M394 132 L394 184" stroke="#183449" stroke-width="5" />
+  <path d="M382 178h24l-12 23Z" fill="#183449"/>
+  <text x="416" y="149" text-anchor="start" class="label">130 kN</text>
+  <path d="M600 132 L600 184" stroke="#183449" stroke-width="5" />
+  <path d="M588 178h24l-12 23Z" fill="#183449"/>
+  <text x="622" y="149" text-anchor="start" class="label">510 kN</text>
+  <path d="M82 113 L82 161" stroke="#183449" stroke-width="4" />
+  <circle cx="82" cy="133" r="28" fill="#183449"/>
+  <circle cx="82" cy="133" r="23" fill="white"/>
+  <path d="M82 133 L96 119" stroke="#007578" stroke-width="4" />
+  <circle cx="82" cy="133" r="4" fill="#183449"/>
+  <text x="129" y="136" text-anchor="start" class="small">Gauge</text>
+  <rect x="22" y="289" width="365" height="116" rx="12" fill="#e4f4f1"/>
+  <rect x="413" y="289" width="365" height="116" rx="12" fill="#fbedee"/>
+  <text x="204" y="330" text-anchor="middle" class="label teal">Consistent</text>
+  <text x="204" y="377" text-anchor="middle" class="strong">3.49 mm up</text>
+  <text x="596" y="330" text-anchor="middle" class="label red">Flawed twin</text>
+  <text x="596" y="377" text-anchor="middle" class="strong">2.84 mm down</text>
+</svg>

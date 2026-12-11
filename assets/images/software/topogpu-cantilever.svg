@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">TopoGPU cantilever input</title>
+  <desc id="desc">A structured voxel grid is fixed on its left face with a downward point load at the center of the right face.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#183449;font-size:25px}.strong{font-weight:700;font-size:30px}.small{font-size:22px;fill:#4b6476}.red{fill:#a32035}.teal{fill:#007578}.label{font-weight:700}</style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path d="M116 104 L200 56" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 125 L200 77" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 146 L200 98" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 167 L200 119" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 188 L200 140" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 209 L200 161" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 230 L200 182" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 251 L200 203" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 272 L200 224" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 293 L200 245" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 314 L200 266" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 335 L200 287" stroke="#6d919d" stroke-width="1.45" />
+  <path d="M116 356 L200 308" stroke="#6d919d" stroke-width="1.45" />
+  <polygon points="116,104 620,104 704,56 200,56" fill="#ebf4f6" stroke="#547a8e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="620,104 620,356 704,308 704,56" fill="#99c3cf" stroke="#547a8e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="116,104 620,104 620,356 116,356" fill="#d6e7ef" stroke="#547a8e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M137 104 L137 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M137 104 L221 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M158 104 L158 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M158 104 L242 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M179 104 L179 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M179 104 L263 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M200 104 L200 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M200 104 L284 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M221 104 L221 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M221 104 L305 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M242 104 L242 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M242 104 L326 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M263 104 L263 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M263 104 L347 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M284 104 L284 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M284 104 L368 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M305 104 L305 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M305 104 L389 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M326 104 L326 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M326 104 L410 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M347 104 L347 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M347 104 L431 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M368 104 L368 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M368 104 L452 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M389 104 L389 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M389 104 L473 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M410 104 L410 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M410 104 L494 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M431 104 L431 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M431 104 L515 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M452 104 L452 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M452 104 L536 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M473 104 L473 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M473 104 L557 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M494 104 L494 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M494 104 L578 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M515 104 L515 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M515 104 L599 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M536 104 L536 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M536 104 L620 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M557 104 L557 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M557 104 L641 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M578 104 L578 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M578 104 L662 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M599 104 L599 356" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M599 104 L683 56" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M130 96 L634 96" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M634 96 L634 348" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M144 88 L648 88" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M648 88 L648 340" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M158 80 L662 80" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M662 80 L662 332" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M172 72 L676 72" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M676 72 L676 324" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M186 64 L690 64" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M690 64 L690 316" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 125 L620 125" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 125 L704 77" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 146 L620 146" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 146 L704 98" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 167 L620 167" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 167 L704 119" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 188 L620 188" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 188 L704 140" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 209 L620 209" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 209 L704 161" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 230 L620 230" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 230 L704 182" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 251 L620 251" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 251 L704 203" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 272 L620 272" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 272 L704 224" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 293 L620 293" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 293 L704 245" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 314 L620 314" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 314 L704 266" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M116 335 L620 335" stroke="#7896a6" stroke-width="1.45" />
+  <path d="M620 335 L704 287" stroke="#7896a6" stroke-width="1.45" />
+  <polygon points="116,104 200,56 200,308 116,356" fill="#00757851" stroke="#007578" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M116 104 L116 356" stroke="#007578" stroke-width="7" />
+  <path d="M91 121 L112 103" stroke="#007578" stroke-width="3" />
+  <path d="M91 142 L112 124" stroke="#007578" stroke-width="3" />
+  <path d="M91 163 L112 145" stroke="#007578" stroke-width="3" />
+  <path d="M91 184 L112 166" stroke="#007578" stroke-width="3" />
+  <path d="M91 205 L112 187" stroke="#007578" stroke-width="3" />
+  <path d="M91 226 L112 208" stroke="#007578" stroke-width="3" />
+  <path d="M91 247 L112 229" stroke="#007578" stroke-width="3" />
+  <path d="M91 268 L112 250" stroke="#007578" stroke-width="3" />
+  <path d="M91 289 L112 271" stroke="#007578" stroke-width="3" />
+  <path d="M91 310 L112 292" stroke="#007578" stroke-width="3" />
+  <path d="M91 331 L112 313" stroke="#007578" stroke-width="3" />
+  <path d="M91 352 L112 334" stroke="#007578" stroke-width="3" />
+  <text class="label teal" transform="translate(65 230) rotate(-90)" text-anchor="middle">Fixed face</text>
+  <circle cx="662" cy="206" r="8" fill="#a32035"/>
+  <path d="M662 206 L662 329" stroke="#a32035" stroke-width="9" />
+  <path d="M644 319 h36 l-18 33 Z" fill="#a32035"/>
+  <text x="748" y="191" text-anchor="middle" class="label red">Load</text>
+  <path d="M673 206 L774 206" stroke="#a32035" stroke-width="2" />
+  <text x="366" y="403" text-anchor="middle" class="label">24 × 12 × 6 elements   ·   30% material limit</text>
+</svg>

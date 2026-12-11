@@ -5,7 +5,15 @@
     "url": "https://github.com/GIFTEDLab/AutoSiMP",
     "topic": "LLMs in engineering design",
     "type": "Software",
-    "paper": "autosimp"
+    "paper": "autosimp",
+    "demo": {
+      "src": "assets/images/software/autosimp-interface.jpg",
+      "width": 520,
+      "height": 700,
+      "alt": "The AutoSiMP interface shows an optimized bracket and the checks performed on the design.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/autosimp.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "AgenticTO",
@@ -13,7 +21,15 @@
     "url": "https://github.com/GIFTEDLab/From-brief-design-to-verified-release",
     "topic": "LLMs in engineering design",
     "type": "Software",
-    "paper": "agenticto-solver-checked-release"
+    "paper": "agenticto-solver-checked-release",
+    "demo": {
+      "src": "assets/images/software/agenticto-design.png",
+      "width": 1551,
+      "height": 974,
+      "alt": "An optimized 3D structure connects a fixed face to the loaded region and leaves clearance around a cylindrical obstacle.",
+      "source": "https://github.com/GIFTEDLab/From-brief-design-to-verified-release/blob/main/docs/user_guide/img/00_cover.png",
+      "source_label": "AgenticTO user guide"
+    }
   },
   {
     "name": "LLM optimization controllers",
@@ -21,7 +37,16 @@
     "url": "https://github.com/GIFTEDLab/Large-Language-Models-as-Optimization-Controllers",
     "topic": "LLMs in engineering design",
     "type": "Software",
-    "paper": "llm-optimization"
+    "paper": "llm-optimization",
+    "demo": {
+      "src": "assets/images/software/llm-controller-comparison.jpg",
+      "width": 798,
+      "height": 700,
+      "alt": "Three design problems show how the final layout changes with the choice of optimization controller.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/llmctrl.jpg",
+      "source_label": "Original figure",
+      "credit": "© 2026 Elsevier Ltd."
+    }
   },
   {
     "name": "IterSIMP-σ",
@@ -29,7 +54,16 @@
     "url": "https://github.com/GIFTEDLab/IterSIMP-sigma-LLM-Public-release",
     "topic": "LLMs in engineering design",
     "type": "Software",
-    "paper": "itersimp"
+    "paper": "itersimp",
+    "demo": {
+      "src": "assets/images/topic-itersimp.png",
+      "width": 2213,
+      "height": 1324,
+      "alt": "The Michell truss example compares the optimized layout and stress field under rule-based and LLM-guided control.",
+      "source": "https://arxiv.org/html/2605.19110v1#S5.F13",
+      "source_label": "Original figure",
+      "credit": "Figure 13"
+    }
   },
   {
     "name": "Consequence-guided clarification",
@@ -37,7 +71,15 @@
     "url": "https://github.com/GIFTEDLab/consequence-guided-clarification",
     "topic": "LLMs in engineering design",
     "type": "Software",
-    "paper": "consequence-guided-clarification"
+    "paper": "consequence-guided-clarification",
+    "demo": {
+      "src": "assets/images/software/clarification-load-cases.jpg",
+      "width": 1433,
+      "height": 315,
+      "alt": "Three designs assume different load positions. The fourth design accounts for all five possible positions.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/cgc.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Forward diagnostics for inverse design",
@@ -46,7 +88,15 @@
     "topic": "LLMs in engineering design",
     "type": "Software",
     "arxiv": "2612.08265",
-    "arxiv_title": "Forward diagnostics in agent-guided inverse design under matched end-to-end time caps"
+    "arxiv_title": "Forward diagnostics in agent-guided inverse design under matched end-to-end time caps",
+    "demo": {
+      "src": "assets/images/software/forward-diagnostics.png",
+      "width": 1300,
+      "height": 556,
+      "alt": "Airfoil, truss and linkage tasks illustrate how solver diagnostics and an independent check affect the number of verified designs.",
+      "source": "https://github.com/GIFTEDLab/Forward-diagnostics/blob/main/figures/Graphical_abstract.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Equivalent structural problems",
@@ -55,7 +105,15 @@
     "topic": "AI evaluation and reliability",
     "type": "Benchmark",
     "arxiv": "2612.08264",
-    "arxiv_title": "Evaluating language agents on exact restatements of structural optimization benchmarks"
+    "arxiv_title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
+    "demo": {
+      "src": "assets/images/software/equivalent-cantilevers.png",
+      "width": 1300,
+      "height": 520,
+      "alt": "A cantilever is rotated and restated. The benchmark tests whether an agent solves both versions of the same problem.",
+      "source": "https://github.com/GIFTEDLab/Evaluating-language-agents-on-exact-restatements-of-structural-optimization-benchmarks/blob/main/paper_figures/graphical_abstract.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Certified feasibility margins",
@@ -64,7 +122,16 @@
     "topic": "AI evaluation and reliability",
     "type": "Benchmark",
     "arxiv": "2610.38096",
-    "arxiv_title": "Calculation and rejection diverge in language models tested at known mechanical limits"
+    "arxiv_title": "Calculation and rejection diverge in language models tested at known mechanical limits",
+    "demo": {
+      "src": "assets/images/software/mechanical-limits.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "The benchmark places beam loads and disk speeds just below or above independently calculated failure limits.",
+      "source": "https://github.com/GIFTEDLab/Certified-feasibility-margins",
+      "source_label": "Benchmark description",
+      "credit": "Schematic"
+    }
   },
   {
     "name": "Paired engineering problems",
@@ -72,7 +139,16 @@
     "url": "https://github.com/GIFTEDLab/Paired-flawed-engineering-problems",
     "topic": "AI evaluation and reliability",
     "type": "Benchmark",
-    "paper": "impossible-engineering-problems"
+    "paper": "impossible-engineering-problems",
+    "demo": {
+      "src": "assets/images/software/paired-beams.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "The same loads lift the left end of a beam by 3.49 mm. The flawed problem reports a downward displacement of 2.84 mm instead.",
+      "source": "https://arxiv.org/abs/2610.06668",
+      "source_label": "View paper",
+      "credit": "Illustration based on Figure 1"
+    }
   },
   {
     "name": "LLM review of structural calculations",
@@ -81,7 +157,15 @@
     "topic": "AI evaluation and reliability",
     "type": "Software",
     "arxiv": "2612.06170",
-    "arxiv_title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports"
+    "arxiv_title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+    "demo": {
+      "src": "assets/images/software/calculation-review.png",
+      "width": 1300,
+      "height": 632,
+      "alt": "Review decisions for faulty and clean reports show when a numerical check catches a calculation error or lets it pass.",
+      "source": "https://github.com/GIFTEDLab/LLM-counsel/blob/main/figures/fig_receipt_trace.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Paper rankings and paragraph edits",
@@ -90,14 +174,31 @@
     "topic": "AI evaluation and reliability",
     "type": "Software",
     "arxiv": "2611.06789",
-    "arxiv_title": "Ranking Agreement Does Not Reveal Paragraph-Edit Agreement in Two Released Paper Acceptance Predictors"
+    "arxiv_title": "Ranking Agreement Does Not Reveal Paragraph-Edit Agreement in Two Released Paper Acceptance Predictors",
+    "demo": {
+      "src": "assets/images/software/paragraph-edits.png",
+      "width": 1300,
+      "height": 598,
+      "alt": "Each point represents a paragraph edit. The plots compare changes in the scores assigned by different paper acceptance predictors.",
+      "source": "https://github.com/GIFTEDLab/Ranking-Agreements/blob/main/paper/figures/fig2_edit_fidelity.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Small-model J-space",
     "description": "Study whether a small language model’s internal representation of engineering roles drives its next decision. Only the project description is available.",
     "url": "https://github.com/GIFTEDLab/SMALL-MODEL-J-SPACE",
     "topic": "AI evaluation and reliability",
-    "type": "Project overview"
+    "type": "Project overview",
+    "demo": {
+      "src": "assets/images/software/role-binding.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "In the Qwen3.5-4B experiment, replacing the earlier state changed the model’s preference far more often than replacing the late state.",
+      "source": "https://github.com/GIFTEDLab/SMALL-MODEL-J-SPACE",
+      "source_label": "Reported results",
+      "credit": "Chart from the project overview"
+    }
   },
   {
     "name": "TopoGPU",
@@ -105,7 +206,16 @@
     "url": "https://github.com/GIFTEDLab/TopoGPU",
     "topic": "GPU solvers and topology optimization",
     "type": "Software",
-    "archive": "https://doi.org/10.5281/zenodo.20100693"
+    "archive": "https://doi.org/10.5281/zenodo.20100693",
+    "demo": {
+      "src": "assets/images/software/topogpu-cantilever.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "The example uses a 24 × 12 × 6 grid, a fixed left face and a downward load at the center of the right face.",
+      "source": "https://github.com/GIFTEDLab/TopoGPU/blob/main/cases/cantilever_3d.yaml",
+      "source_label": "Example input",
+      "credit": "Schematic of the TopoGPU cantilever case"
+    }
   },
   {
     "name": "Fused Gather-GEMM-Scatter",
@@ -113,14 +223,31 @@
     "url": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels",
     "topic": "GPU solvers and topology optimization",
     "type": "Software",
-    "paper": "fused-kernels"
+    "paper": "fused-kernels",
+    "demo": {
+      "src": "assets/images/topic-fused-kernels.jpg",
+      "width": 769,
+      "height": 395,
+      "alt": "A smooth 3D structure produced by topology optimization with fused GPU kernels.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/fusedggs.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Fused and node-owned GPU kernels",
     "description": "Compare two ways of computing finite-element forces on a single GPU with the revised SIMP kernels and performance measurements.",
     "url": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels-SMO",
     "topic": "GPU solvers and topology optimization",
-    "type": "Benchmark"
+    "type": "Benchmark",
+    "demo": {
+      "src": "assets/images/software/gpu-operators.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "For one million elements, the three-stage, fused and node-owned FP32 operators took 1,170.2, 309.0 and 94.1 microseconds per application, respectively.",
+      "source": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels-SMO/blob/main/results/G3/operator_benchmark.csv",
+      "source_label": "Benchmark data",
+      "credit": "Median times from the repository"
+    }
   },
   {
     "name": "Mixed-precision Galerkin multigrid",
@@ -128,7 +255,15 @@
     "url": "https://github.com/GIFTEDLab/Mixed-Precision-GMG-SIMP",
     "topic": "GPU solvers and topology optimization",
     "type": "Software",
-    "paper": "galerkin-multigrid"
+    "paper": "galerkin-multigrid",
+    "demo": {
+      "src": "assets/images/software/galerkin-multigrid.jpg",
+      "width": 677,
+      "height": 375,
+      "alt": "A three-dimensional optimized structure illustrates the thin load paths that the multigrid solver must resolve.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/gmg.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "SIMP density floor selection",
@@ -136,14 +271,31 @@
     "url": "https://github.com/GIFTEDLab/solver-admissibility-and-guarded-floor-selection",
     "topic": "GPU solvers and topology optimization",
     "type": "Software",
-    "paper": "simp-density-floor"
+    "paper": "simp-density-floor",
+    "demo": {
+      "src": "assets/images/software/density-floor.jpg",
+      "width": 585,
+      "height": 280,
+      "alt": "The optimized 3D geometry shows how material is distributed along the length of a supported structure.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/floor.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Multigrid preconditioner checks",
     "description": "Check whether a matrix-free multigrid preconditioner is suitable for conjugate gradients on GPU-optimized structures.",
     "url": "https://github.com/GIFTEDLab/An-admissibility-verified-matrix-free-multigrid-workflow",
     "topic": "GPU solvers and topology optimization",
-    "type": "Software"
+    "type": "Software",
+    "demo": {
+      "src": "assets/images/software/multigrid-residuals.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "The true relative residual reached the target of 10⁻⁶ in 106 iterations with the FP64 smoother and 177 with the FP32 smoother.",
+      "source": "https://github.com/GIFTEDLab/An-admissibility-verified-matrix-free-multigrid-workflow/blob/main/data/s0_real_design_residuals.csv",
+      "source_label": "Residual measurements",
+      "credit": "216,000-element cantilever"
+    }
   },
   {
     "name": "Topology optimization speed comparisons",
@@ -151,21 +303,47 @@
     "url": "https://github.com/GIFTEDLab/ml-to-baseline-audit",
     "topic": "GPU solvers and topology optimization",
     "type": "Benchmark",
-    "paper": "classical-baselines-topology-speed"
+    "paper": "classical-baselines-topology-speed",
+    "demo": {
+      "src": "assets/images/classical-baselines-topology-speed-paper-figure.webp",
+      "width": 1432,
+      "height": 757,
+      "alt": "Reported speedups change as the hardware, implementation and stopping conditions of the baseline are matched.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/mlbaseline.jpg",
+      "source_label": "Original figure",
+      "credit": "Figure 3"
+    }
   },
   {
     "name": "GPU voxel elasticity measurements",
     "description": "Explore timing, memory use and accuracy for eight GPU implementations of voxel elasticity. Includes run logs and readers for the data.",
     "url": "https://github.com/GIFTEDLab/voxel-elasticity-gpu-records",
     "topic": "GPU solvers and topology optimization",
-    "type": "Data"
+    "type": "Data",
+    "demo": {
+      "src": "assets/images/software/voxel-bracket.png",
+      "width": 1300,
+      "height": 542,
+      "alt": "The bracket’s loads and protected regions appear beside the material distribution when the solver reached its iteration limit. The design had not converged.",
+      "source": "https://github.com/GIFTEDLab/voxel-elasticity-gpu-records/blob/main/revision_records/revision_round1/work/tasks/T37/fig_bracket.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Verification of two-scale designs",
     "description": "Compare checks made during the design search with the final evaluation of the realized structure. Only the project description is available.",
     "url": "https://github.com/GIFTEDLab/SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS",
     "topic": "GPU solvers and topology optimization",
-    "type": "Project overview"
+    "type": "Project overview",
+    "demo": {
+      "src": "assets/images/software/two-scale-design.svg",
+      "width": 800,
+      "height": 420,
+      "alt": "A schematic compares a part modeled with effective material properties during design search with a lattice resolved for the final check.",
+      "source": "https://github.com/GIFTEDLab/SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS",
+      "source_label": "Project description",
+      "credit": "Illustrative geometry"
+    }
   },
   {
     "name": "AgenticMetamaterials (AMM)",
@@ -173,7 +351,15 @@
     "url": "https://github.com/GIFTEDLab/Designing-Periodic-Cell",
     "topic": "Inverse design and materials",
     "type": "Software",
-    "paper": "periodic-cell-band-gaps"
+    "paper": "periodic-cell-band-gaps",
+    "demo": {
+      "src": "assets/images/software/amm-verification.png",
+      "width": 1665,
+      "height": 1503,
+      "alt": "The AgenticMetamaterials interface displays a candidate cell, its dispersion curves and the results of the engineering checks.",
+      "source": "https://github.com/GIFTEDLab/Designing-Periodic-Cell/blob/main/paper/figures/gui_live_certified.png",
+      "source_label": "Interface screenshot"
+    }
   },
   {
     "name": "Thermal–mechanical lattice search",
@@ -181,7 +367,15 @@
     "url": "https://github.com/GIFTEDLab/A-PROPERTY-REGISTRY-CONTRACT-FOR-RETRIEVE-OR-REFUSE-THERMAL-MECHANICAL-LATTICE-SEARCH",
     "topic": "Inverse design and materials",
     "type": "Software",
-    "paper": "lattice-registry"
+    "paper": "lattice-registry",
+    "demo": {
+      "src": "assets/images/software/lattice-families.jpg",
+      "width": 1200,
+      "height": 298,
+      "alt": "Four searchable geometries illustrate how the unit cell changes across gyroid, diamond, Schwarz P and IWP lattice families.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/registry.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Inverse design of periodic cells",
@@ -190,7 +384,16 @@
     "topic": "Inverse design and materials",
     "type": "Benchmark",
     "arxiv": "2611.20480",
-    "arxiv_title": "Separating learning from search and feedback in budgeted inverse design of periodic unit cells"
+    "arxiv_title": "Separating learning from search and feedback in budgeted inverse design of periodic unit cells",
+    "demo": {
+      "src": "assets/images/software/inverse-unit-cells.png",
+      "width": 1239,
+      "height": 885,
+      "alt": "Seven candidate cell geometries and their property distributions show why some thermal and stiffness targets are harder to reach.",
+      "source": "https://arxiv.org/abs/2611.20480",
+      "source_label": "View paper",
+      "credit": "Figure 1"
+    }
   },
   {
     "name": "IH-GAN",
@@ -198,7 +401,15 @@
     "url": "https://github.com/GIFTEDLab/IH-GAN_CMAME_2022",
     "topic": "Inverse design and materials",
     "type": "Software",
-    "paper": "ih-gan"
+    "paper": "ih-gan",
+    "demo": {
+      "src": "assets/images/software/ih-gan-cells.png",
+      "width": 1568,
+      "height": 600,
+      "alt": "Examples of implicit cellular structures are paired with their effective material properties.",
+      "source": "https://raw.githubusercontent.com/GIFTEDLab/IH-GAN_CMAME_2022/main/data.png",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "CEBGAN",
@@ -206,7 +417,15 @@
     "url": "https://github.com/GIFTEDLab/CEBGAN_JMD_2021",
     "topic": "Inverse design and materials",
     "type": "Software",
-    "paper": "conditional-airfoils"
+    "paper": "conditional-airfoils",
+    "demo": {
+      "src": "assets/images/airfoil-samples.webp",
+      "width": 960,
+      "height": 384,
+      "alt": "Generated airfoils vary in thickness, camber and angle of attack.",
+      "source": "https://drive.google.com/file/d/1hi-Kwrh2H4KcY9vTGMASUT8m1zsqYXoS/view?usp=sharing",
+      "source_label": "View paper PDF"
+    }
   },
   {
     "name": "Airfoil parameterization benchmark",
@@ -215,7 +434,15 @@
     "topic": "Inverse design and materials",
     "type": "Benchmark",
     "arxiv": "2612.05269",
-    "arxiv_title": "A matched-budget benchmark of airfoil parameterizations with XFOIL verification and a database-lookup baseline"
+    "arxiv_title": "A matched-budget benchmark of airfoil parameterizations with XFOIL verification and a database-lookup baseline",
+    "demo": {
+      "src": "assets/images/software/airfoil-benchmark.png",
+      "width": 1300,
+      "height": 964,
+      "alt": "Airfoils returned by different parameterizations are compared with database shapes for two aerodynamic objectives.",
+      "source": "https://github.com/GIFTEDLab/airfoil-param-benchmark/blob/main/figures/fig_returned_shapes.pdf",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "TPDLF",
@@ -223,14 +450,34 @@
     "url": "https://github.com/GIFTEDLab/TPDLF_CAD_2025",
     "topic": "Geometry and manufacturing",
     "type": "Software",
-    "paper": "triple-parametric"
+    "paper": "triple-parametric",
+    "demo": {
+      "src": "assets/images/topic-triple-parametric.jpg",
+      "width": 990,
+      "height": 700,
+      "alt": "Bézier, B-spline and NURBS reconstructions follow the same airfoil and two closed curves.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/tpae.jpg",
+      "source_label": "Original figure",
+      "credit": "© 2025 The Authors, published by Elsevier Ltd.",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
   },
   {
     "name": "HexGen and Hex2Spline",
     "description": "Generate hexahedral meshes and volumetric splines for isogeometric analysis with tools from Yongjie Jessica Zhang’s group at Carnegie Mellon.",
     "url": "https://github.com/GIFTEDLab/HexGen_Hex2Spline",
     "topic": "Geometry and manufacturing",
-    "type": "Software"
+    "type": "Software",
+    "demo": {
+      "src": "assets/images/software/hexgen-mount.svg",
+      "width": 1274,
+      "height": 815,
+      "alt": "The hexahedral mesh follows the circular recess and four mounting holes in the example part.",
+      "source": "https://github.com/GIFTEDLab/HexGen_Hex2Spline/blob/master/example/mount2/mount2_hex_paper.vtk",
+      "source_label": "Source mesh",
+      "credit": "Rendered from the HexGen mount2 example by Yongjie Jessica Zhang’s group at Carnegie Mellon"
+    }
   },
   {
     "name": "Learn to compose",
@@ -238,7 +485,16 @@
     "url": "https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020",
     "topic": "Geometry and manufacturing",
     "type": "Software",
-    "paper": "mechanical-device-composition"
+    "paper": "mechanical-device-composition",
+    "demo": {
+      "src": "assets/images/software/pipe-flow.png",
+      "width": 1069,
+      "height": 869,
+      "alt": "Five combinations of straight pipes and elbows show how the flow field changes when components are joined.",
+      "source": "https://drive.google.com/file/d/13wQZ23ZyKH_1LU8xxLD5xla4pWAA_jOE/view?usp=sharing",
+      "source_label": "View paper PDF",
+      "credit": "Figure 3"
+    }
   },
   {
     "name": "3D Slicer Inventor add-in",
@@ -246,7 +502,16 @@
     "url": "https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019",
     "topic": "Geometry and manufacturing",
     "type": "Software",
-    "paper": "sla-stress"
+    "paper": "sla-stress",
+    "demo": {
+      "src": "assets/images/software/inventor-slices.png",
+      "width": 1160,
+      "height": 936,
+      "alt": "The Inventor add-in cuts one CAD model at ten heights to obtain the geometry for each layer.",
+      "source": "https://doi.org/10.1007/s00170-019-03363-4",
+      "source_label": "View paper",
+      "credit": "Figure 7"
+    }
   },
   {
     "name": "SLA print stress prediction",
@@ -254,7 +519,16 @@
     "url": "https://github.com/GIFTEDLab/SLAPred_CAD_2018",
     "topic": "Geometry and manufacturing",
     "type": "Software",
-    "paper": "sla-journal"
+    "paper": "sla-journal",
+    "demo": {
+      "src": "assets/images/software/sla-stress-error.png",
+      "width": 1050,
+      "height": 709,
+      "alt": "A map of a six-lobed layer shows the relative error between predicted separation stress and a finite-element simulation.",
+      "source": "https://doi.org/10.1016/j.cad.2018.02.002",
+      "source_label": "View paper",
+      "credit": "Figure 11"
+    }
   },
   {
     "name": "Inverse design for heat conduction",
@@ -262,7 +536,15 @@
     "url": "https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022",
     "topic": "Geometry and manufacturing",
     "type": "Software",
-    "paper": "mse-conference"
+    "paper": "mse-conference",
+    "demo": {
+      "src": "assets/images/software/heat-sink.png",
+      "width": 818,
+      "height": 802,
+      "alt": "Heat sink layouts along two optimization paths show how a learned starting design changes convergence.",
+      "source": "https://raw.githubusercontent.com/GIFTEDLab/ID_Conduction_IDETC_2022/main/ID_conduction.PNG",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "SafeRestore",
@@ -270,7 +552,16 @@
     "url": "https://github.com/GIFTEDLab/SafeRestore",
     "topic": "Inspection and reliability",
     "type": "Software",
-    "paper": "saferestore"
+    "paper": "saferestore",
+    "demo": {
+      "src": "assets/images/topic-saferestore.png",
+      "width": 842,
+      "height": 504,
+      "alt": "Reference and degraded inspection images show which surface pits and ridges remain visible under a change in imaging conditions.",
+      "source": "https://arxiv.org/html/2609.03475v1#S6.F3",
+      "source_label": "Original figure",
+      "credit": "Figure 3"
+    }
   },
   {
     "name": "WaferInspectSR-Bench",
@@ -278,7 +569,15 @@
     "url": "https://github.com/GIFTEDLab/WAFERINSPECTSR-BENCH",
     "topic": "Inspection and reliability",
     "type": "Benchmark",
-    "paper": "inspection-super-resolution"
+    "paper": "inspection-super-resolution",
+    "demo": {
+      "src": "assets/images/software/wafer-comparison.jpg",
+      "width": 965,
+      "height": 700,
+      "alt": "Synthetic wafer patterns compare fine lines and dot arrays across different image reconstruction methods.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/waferinspectsr.jpg",
+      "source_label": "Original figure"
+    }
   },
   {
     "name": "Bearing life prediction",
@@ -286,6 +585,14 @@
     "url": "https://github.com/GIFTEDLab/Empirical-Calibration-and-Conditional-Reliability-Diagnostics",
     "topic": "Inspection and reliability",
     "type": "Software",
-    "paper": "bearing-reliability"
+    "paper": "bearing-reliability",
+    "demo": {
+      "src": "assets/images/software/bearing-load-speed.jpg",
+      "width": 835,
+      "height": 432,
+      "alt": "A heat map groups the bearing data by load and speed, showing the number of bearings in each operating regime.",
+      "source": "https://nbbllxx0.github.io/assets/pubs/bearingrul.jpg",
+      "source_label": "Original figure"
+    }
   }
 ]
