@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Deep learning in design synthesis</title>
+  <desc id="d">A design example illustrates how a representation is generated, evaluated and revised with feedback.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#18364b;font-size:28px} .big{font-size:34px;font-weight:bold} .label{font-weight:bold} .minor{font-size:24px;fill:#4d6f85} .red{fill:#a32035} .teal{fill:#087e80} .white{fill:white}</style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#4d6f85"/></marker>
+    <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#087e80"/></marker>
+  </defs>
+  <rect width="960" height="520" fill="white"/>
+  <defs><linearGradient id="score"><stop stop-color="#275493"/><stop offset=".32" stop-color="#309ab9"/><stop offset=".66" stop-color="#c2db6b"/><stop offset=".87" stop-color="#f2bb46"/><stop offset="1" stop-color="#b63f31"/></linearGradient></defs>
+  <rect x="31" y="67" width="201" height="266" rx="17" fill="#f0f6f8"/>
+  <text x="132" y="382" class="label" text-anchor="middle">Representation</text>
+  <path d="M235 203 h25" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="263" y="67" width="201" height="266" rx="17" fill="#f0f6f8"/>
+  <text x="364" y="382" class="label" text-anchor="middle">Generation</text>
+  <path d="M467 203 h25" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="495" y="67" width="201" height="266" rx="17" fill="#f0f6f8"/>
+  <text x="596" y="382" class="label" text-anchor="middle">Evaluation</text>
+  <path d="M699 203 h25" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="727" y="67" width="201" height="266" rx="17" fill="#f0f6f8"/>
+  <text x="828" y="382" class="label" text-anchor="middle">Guidance</text>
+  <rect x="53" y="135" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="113" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="153" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="135" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="155" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="155" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="113" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="153" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="155" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="175" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="113" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="175" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="153" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="175" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="195" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="113" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="153" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="195" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="193" y="195" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="215" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="113" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="215" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="153" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="215" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="235" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="235" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="113" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="153" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="235" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="53" y="255" width="17" height="17" rx="2" fill="#2d7194"/>
+  <rect x="73" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="93" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="113" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="133" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="153" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="173" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <rect x="193" y="255" width="17" height="17" rx="2" fill="#d0dfe6"/>
+  <path d="M299 104 H394 L430 127 L394 150 H299 L334 127 Z M334 127 H428" stroke="#087e80" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M299 174 H394 L430 197 L394 220 H299 L363 197 Z M363 197 H428" stroke="#18364b" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M299 244 H394 L430 267 L394 290 H299 L388 267 Z M388 267 H428" stroke="#087e80" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M534 136 H626 L674 200 L626 264 H534 L611 200 Z M611 200 H674" stroke="url(#score)" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="539" y="298" width="127" height="7" rx="3" fill="url(#score)"/>
+  <path d="M772 262 H894 M774 262 V131" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M775 244 Q811 238 826 199 Q843 141 894 149" stroke="#087e80" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="852" cy="161" r="13" fill="white"/>
+  <circle cx="852" cy="161" r="10" fill="#a32035"/>
+  <path d="M828 409 V443 Q828 461 810 461 H386 Q366 461 366 441 V411" stroke="#4d6f85" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="600" y="499" class="minor" text-anchor="middle">Feedback guides the next design</text>
+</svg>

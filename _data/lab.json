@@ -78,41 +78,336 @@
       }
     ],
     "news": [
-      "Our journal paper, &quot;Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization,&quot; has been accepted and is available online in Advances in Engineering Software (2026). <a href=\"https://doi.org/10.1016/j.advengsoft.2026.104304\">10.1016/j.advengsoft.2026.104304</a>",
-      "Our journal paper, &quot;<a href=\"https://link.springer.com/article/10.1007/s00366-026-02393-3\">Style-IH-GAN: diverse inverse homogenization and continuous graded synthesis of cellular metamaterials</a> .&quot; has been published and is available online in Engineering with Computers (2026). <a href=\"https://doi.org/10.1007/s00366-026-02393-3\">https://doi.org/10.1007/s00366-026-02393-3</a>",
-      "Check out our latest works on LLM agents for SIMP Topology Optimization: &quot;Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.25099\">https://doi.org/10.48550/arXiv.2603.25099</a> and &quot;AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.27000\">https://doi.org/10.48550/arXiv.2603.27000</a>",
-      "Our journal paper, &quot;<a href=\"https://asmedigitalcollection.asme.org/mechanicaldesign/article/doi/10.1115/1.4071593/1232303\">CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields</a>,&quot; has been accepted and is available online in the Journal of Mechanical Design (2026). <a href=\"https://doi.org/10.1115/1.4071593\">https://doi.org/10.1115/1.4071593</a>",
-      "Our journal paper, &quot;Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures,&quot; has been accepted and is available online in Computer-Aided Design (2026). <a href=\"https://doi.org/10.1016/j.cad.2026.104064\">https://doi.org/10.1016/j.cad.2026.104064</a>",
-      "I am excited to have my Ph.D. researcher, <a href=\"{{root}}team/\">Yunsheng Wang</a>, join our GIFTED Lab this fall. Welcome to SCU!",
-      "Our journal paper, &quot;High-Performance Aerospace Components Design with Architected Cellular Materials,&quot; has been accepted and is available online in Integrating Materials and Manufacturing Innovation (2025). <a href=\"https://doi.org/10.1007/s40192-025-00424-3\">https://doi.org/10.1007/s40192-025-00424-3</a>",
-      "Congratulations to our GIFTED lab member, <a href=\"{{root}}team/\">Charlie Wallace</a>, on securing a Propulsion Engineering position at SpaceX, Hawthome, CA. He will be working on the Raptor rocket engine manufacturing team on the Starship rocket.",
-      "Congratulations to Kevin Wang on receiving the Best Poster Award with a travel stipend in the 2025 CIE Graduate Award Poster Session at the ASME CIE-IDETC conferences in Anaheim.",
-      "I was grateful for the opportunity to serve as the 2025 CIE CAPPD (Computer-Aided Product and Process Development) technical committee chair this year and receive the service award.",
-      "Our journal paper, &quot;Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations,&quot; has been accepted and is available online in Computer-Aided Design (2025). <a href=\"https://doi.org/10.1016/j.cad.2025.103936\">https://doi.org/10.1016/j.cad.2025.103936</a>",
-      "Congratulations to my undergraduate researcher, <a href=\"{{root}}team/\">Steven Wu</a>, on receiving the SCU SoE Kuehler Undergraduate Research Award for $7,899.",
-      "Our journal paper, &quot;NURBS-OT: An Advanced Model for Generative Curve Modeling,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). <a href=\"https://doi.org/10.1115/1.4066549\"> https://doi.org/10.1115/1.4066549</a>",
-      "Congratulations to our GIFTED labbers, <a href=\"{{root}}team/\">Shaoliang Yang and Kevin Wang</a>, for their first talk, &quot;Enhancing Isogeometric Analysis with NURBS-Based Synthesis,&quot; at ASME IDETC-CIE 2024 in DC. Nice presentation! (<a href=\"{{root}}talk/\">pics</a>)",
-      "Our journal paper, &quot;Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). https://doi.org/10.1115/1.4066102",
-      "Congratulations to my graduate researcher, Matthew Franke, on securing an LTD Module Engineer position at Intel, Oregon. He will be working in the dielectric area, focusing on process technology.",
-      "Congratulations to my undergraduate researcher, Charlie Wallace, on receiving the SoE Kuehler Undergraduate Research Award for $8,475 and the SCUSPUR (De Novo Fellowship Award) Undergraduate Research Award for $6,000. Additionally, Charlie has secured a 2024 Summer Internship at Jet Parts Engineering.",
-      "Our journal paper, &quot;Deep Learning in Computational Design Synthesis: A Comprehensive Review,&quot; has been accepted and is available online in the Journal of Computing and Information Science in Engineering (2024). https://doi.org/10.1115/1.4064215",
-      "I am excited to have my Ph.D. researcher, Shaoliang Yang, join our GIFTED Lab this fall. Welcome to SCU!",
-      "I am glad to announce that I received a $249,829 award from NSF. These funds will support our project &quot;Collaborative Research: Data-Driven Inverse Design of Additively Manufacturable Aperiodic Architected Cellular Materials.&quot; Our GIFTED Lab is seeking a motivated Ph.D. student to join the team.",
-      "Our journal paper, &quot;Implicitly Represented Architected Materials for Multi-Scale Design and High-Resolution Additive Manufacturing,&quot; has been accepted and is available online in Advanced Materials Technologies (2023). IF: 8.856. <a href=\"https://doi.org/10.1002/admt.202300274\">https://doi.org/10.1002/admt.202300274</a>",
-      "Congratulations to my undergraduate researcher, Tomas Ronderos, on securing his internship at Armada Aeronautics!",
-      "Congratulations to my undergraduate researcher, Kevin Wang, on the Award under SAURO (Single Application for Undergraduate Research Opportunities)! Kevin has been awarded a De Novo Fellowship of $5,000 for student wages and up to $1,000 for conference expenses.",
-      "Please encourage your graduate students to submit posters to the ASME-CIE Graduate Research Poster Session at the ASME IDTEC-CIE conferences, which will take place August 20-23, 2023, in Boston, Massachusetts, USA.",
-      "Our journal paper, &quot;Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites,&quot; has been accepted and is available online in Composite Structures (2023). Acceptance Rate: 23%. <a href=\"https://doi.org/10.1016/j.compstruct.2023.116783\">10.1016/j.compstruct.2023.116783 </a>",
-      "Our journal paper, &quot;Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures,&quot; published in the Journal of Mechanical Design (2022), is now available online at https://www.novatechsetproofs.com/authors/ASME/MD-22-1154.pdf.",
-      "Our journal paper, &quot;Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures,&quot; published in Designs, is now available online at <a href=\"https://www.mdpi.com/2411-9660/6/5/73\">https://www.mdpi.com/2411-9660/6/5/73</a>.",
-      "I will join the Department of Mechanical Engineering at Santa Clara University as an Assistant Professor in Fall 2022.",
-      "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; published in Computer Methods in Applied Mechanics and Engineering (2022), has been available online with the following personalized free-access share link: <a href=\"https://authors.elsevier.com/a/1f7TmAQEIzVqB\">https://authors.elsevier.com/a/1f7TmAQEIzVqB </a>",
-      "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; has been accepted for publication in Computer Methods in Applied Mechanics and Engineering (2022). Acceptance Rate: 23.7%.",
-      "Our pre-print, &quot;<a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997650\">Study the Effect of Microstructures with Anisotropic Mechanical Properties in Two-Scale Topology Optimization,</a>&quot; is available online in the SSRN electronic journal (2021).",
-      "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4053039\">Functionally Graded Non-Periodic Cellular Structure Design and Optimization</a>,&quot; has been published online in the Journal of Computing and Information Science in Engineering (2021).",
-      "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4052846\">Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods</a>,&quot; has been published online in the Journal of Mechanical Design (2021).",
-      "Our peer-reviewed conference publication, &quot;<a href=\"https://doi.org/10.1115/DETC2021-71678\">Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme</a>,&quot; has won the Best Paper Award for ASME International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference (IDETC-CIE) 2021 awarded by CIE Division.",
-      "Our periodic cellular structural design methods, &quot;Periodic Cellular Structure-Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts,&quot; have been published as a <a href=\"https://patents.google.com/patent/US20210216683A1/en\">US patent</a> (2021)."
+      {
+        "id": "news-1",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization,&quot; has been accepted and is available online in Advances in Engineering Software (2026). <a href=\"https://doi.org/10.1016/j.advengsoft.2026.104304\">10.1016/j.advengsoft.2026.104304</a>",
+        "image": {
+          "src": "assets/images/software/llm-controller-comparison.jpg",
+          "width": 798,
+          "height": 700,
+          "alt": "Three design problems show how the final layout changes with the choice of optimization controller.",
+          "source": "https://nbbllxx0.github.io/assets/pubs/llmctrl.jpg",
+          "source_label": "Original figure",
+          "credit": "© 2026 Elsevier Ltd."
+        },
+        "featured": {
+          "title": "LLMs as optimization controllers",
+          "venue": "Published in Advances in Engineering Software",
+          "year": 2026
+        }
+      },
+      {
+        "id": "news-2",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;<a href=\"https://link.springer.com/article/10.1007/s00366-026-02393-3\">Style-IH-GAN: diverse inverse homogenization and continuous graded synthesis of cellular metamaterials</a> .&quot; has been published and is available online in Engineering with Computers (2026). <a href=\"https://doi.org/10.1007/s00366-026-02393-3\">https://doi.org/10.1007/s00366-026-02393-3</a>",
+        "image": {
+          "src": "assets/images/topic-style-ih-gan.jpg",
+          "alt": "Fifteen examples of cellular geometries generated by Style-IH-GAN.",
+          "width": 1000,
+          "height": 618,
+          "source": "https://nbbllxx0.github.io/assets/pubs/styleihgan.jpg",
+          "credit": "© The Authors 2026",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_label": "Original figure"
+        },
+        "featured": {
+          "title": "Style-IH-GAN published",
+          "venue": "Published in Engineering with Computers",
+          "year": 2026
+        }
+      },
+      {
+        "id": "news-3",
+        "kind": "Preprints",
+        "html": "Check out our latest works on LLM agents for SIMP Topology Optimization: &quot;Large Language Models as Optimization Controllers: Adaptive Continuation for SIMP Topology Optimization&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.25099\">https://doi.org/10.48550/arXiv.2603.25099</a> and &quot;AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control&quot; arXiv (2026) <a href=\"https://doi.org/10.48550/arXiv.2603.27000\">https://doi.org/10.48550/arXiv.2603.27000</a>",
+        "image": {
+          "src": "assets/images/software/autosimp-interface.jpg",
+          "width": 520,
+          "height": 700,
+          "alt": "The AutoSiMP interface shows an optimized bracket and the checks performed on the design.",
+          "source": "https://nbbllxx0.github.io/assets/pubs/autosimp.jpg",
+          "source_label": "Original figure"
+        }
+      },
+      {
+        "id": "news-4",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;<a href=\"https://asmedigitalcollection.asme.org/mechanicaldesign/article/doi/10.1115/1.4071593/1232303\">CH-WGAN: Uncertainty-Aware Generative Design of 3D Aperiodic Architected Cellular Materials via Signed Distance Fields</a>,&quot; has been accepted and is available online in the Journal of Mechanical Design (2026). <a href=\"https://doi.org/10.1115/1.4071593\">https://doi.org/10.1115/1.4071593</a>",
+        "image": {
+          "src": "assets/images/news/chwgan.jpg",
+          "alt": "A periodic unit cell and an aperiodic design illustrate the change in cellular geometry.",
+          "width": 900,
+          "height": 492,
+          "source": "https://nbbllxx0.github.io/assets/pubs/chwgan.jpg",
+          "source_label": "Original figure"
+        },
+        "featured": {
+          "title": "CH-WGAN published",
+          "venue": "Published in the Journal of Mechanical Design",
+          "year": 2026
+        }
+      },
+      {
+        "id": "news-5",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Interpretable neural basis approximation for periodic cellular surfaces through analytic primitive mixtures,&quot; has been accepted and is available online in Computer-Aided Design (2026). <a href=\"https://doi.org/10.1016/j.cad.2026.104064\">https://doi.org/10.1016/j.cad.2026.104064</a>",
+        "image": {
+          "src": "assets/images/news/neuralbasis.jpg",
+          "alt": "An out-of-library cellular surface is compared with its neural approximation.",
+          "width": 1076,
+          "height": 543,
+          "source": "https://nbbllxx0.github.io/assets/pubs/neuralbasis.jpg",
+          "source_label": "Original figure"
+        }
+      },
+      {
+        "id": "news-6",
+        "kind": "Welcome to the lab",
+        "html": "I am excited to have my Ph.D. researcher, <a href=\"{{root}}team/\">Yunsheng Wang</a>, join our GIFTED Lab this fall. Welcome to SCU!",
+        "person": "yunsheng-wang"
+      },
+      {
+        "id": "news-7",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;High-Performance Aerospace Components Design with Architected Cellular Materials,&quot; has been accepted and is available online in Integrating Materials and Manufacturing Innovation (2025). <a href=\"https://doi.org/10.1007/s40192-025-00424-3\">https://doi.org/10.1007/s40192-025-00424-3</a>",
+        "paper": "aerospace-cellular"
+      },
+      {
+        "id": "news-8",
+        "kind": "Career news",
+        "html": "Congratulations to our GIFTED lab member, <a href=\"{{root}}team/\">Charlie Wallace</a>, on securing a Propulsion Engineering position at SpaceX, Hawthome, CA. He will be working on the Raptor rocket engine manufacturing team on the Starship rocket.",
+        "person": "charlie-wallace"
+      },
+      {
+        "id": "news-9",
+        "kind": "Best poster award",
+        "html": "Congratulations to Kevin Wang on receiving the Best Poster Award with a travel stipend in the 2025 CIE Graduate Award Poster Session at the ASME CIE-IDETC conferences in Anaheim.",
+        "image": {
+          "src": "assets/images/kevin-wang-poster.webp",
+          "alt": "Kevin Wang with his NURBS-based geometry poster",
+          "width": 562,
+          "height": 1000
+        }
+      },
+      {
+        "id": "news-10",
+        "kind": "Service award",
+        "html": "I was grateful for the opportunity to serve as the 2025 CIE CAPPD (Computer-Aided Product and Process Development) technical committee chair this year and receive the service award.",
+        "image": {
+          "src": "assets/images/asme-service-award.webp",
+          "alt": "ASME CIE technical committee service award recipients in 2025",
+          "width": 1334,
+          "height": 1000
+        }
+      },
+      {
+        "id": "news-11",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations,&quot; has been accepted and is available online in Computer-Aided Design (2025). <a href=\"https://doi.org/10.1016/j.cad.2025.103936\">https://doi.org/10.1016/j.cad.2025.103936</a>",
+        "image": {
+          "src": "assets/images/topic-triple-parametric.jpg",
+          "width": 990,
+          "height": 700,
+          "alt": "Bézier, B-spline and NURBS reconstructions follow the same airfoil and two closed curves.",
+          "source": "https://nbbllxx0.github.io/assets/pubs/tpae.jpg",
+          "source_label": "Original figure",
+          "credit": "© 2025 The Authors, published by Elsevier Ltd.",
+          "license": "CC BY-NC 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      },
+      {
+        "id": "news-12",
+        "kind": "Research award",
+        "html": "Congratulations to my undergraduate researcher, <a href=\"{{root}}team/\">Steven Wu</a>, on receiving the SCU SoE Kuehler Undergraduate Research Award for $7,899.",
+        "person": "steven-wu"
+      },
+      {
+        "id": "news-13",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;NURBS-OT: An Advanced Model for Generative Curve Modeling,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). <a href=\"https://doi.org/10.1115/1.4066549\"> https://doi.org/10.1115/1.4066549</a>",
+        "image": {
+          "src": "assets/images/news/nurbsot.jpg",
+          "alt": "The NURBS-OT and BézierGAN models generate different curve profiles as training progresses.",
+          "width": 1000,
+          "height": 552,
+          "source": "https://nbbllxx0.github.io/assets/pubs/nurbsot.jpg",
+          "source_label": "Original figure"
+        }
+      },
+      {
+        "id": "news-14",
+        "kind": "Conference presentation",
+        "html": "Congratulations to our GIFTED labbers, <a href=\"{{root}}team/\">Shaoliang Yang and Kevin Wang</a>, for their first talk, &quot;Enhancing Isogeometric Analysis with NURBS-Based Synthesis,&quot; at ASME IDETC-CIE 2024 in DC. Nice presentation! (<a href=\"{{root}}talk/\">pics</a>)",
+        "image": {
+          "src": "assets/images/nurbs-asme-presentation.webp",
+          "alt": "GIFTED Lab presenting NURBS-based synthesis at ASME IDETC-CIE 2024",
+          "width": 1600,
+          "height": 900
+        }
+      },
+      {
+        "id": "news-15",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods,&quot; has been accepted and is available online in the Journal of Mechanical Design (2024). https://doi.org/10.1115/1.4066102",
+        "paper": "mse-inverse-design"
+      },
+      {
+        "id": "news-16",
+        "kind": "Career news",
+        "html": "Congratulations to my graduate researcher, Matthew Franke, on securing an LTD Module Engineer position at Intel, Oregon. He will be working in the dielectric area, focusing on process technology.",
+        "person": "matthew-franke"
+      },
+      {
+        "id": "news-17",
+        "kind": "Student awards",
+        "html": "Congratulations to my undergraduate researcher, Charlie Wallace, on receiving the SoE Kuehler Undergraduate Research Award for $8,475 and the SCUSPUR (De Novo Fellowship Award) Undergraduate Research Award for $6,000. Additionally, Charlie has secured a 2024 Summer Internship at Jet Parts Engineering.",
+        "image": {
+          "src": "assets/images/news/wallace-awards.svg",
+          "alt": "Charlie Wallace received $8,475 from the Kuehler Undergraduate Research Award and $6,000 from the De Novo Fellowship.",
+          "width": 960,
+          "height": 520
+        }
+      },
+      {
+        "id": "news-18",
+        "kind": "Review article",
+        "html": "Our journal paper, &quot;Deep Learning in Computational Design Synthesis: A Comprehensive Review,&quot; has been accepted and is available online in the Journal of Computing and Information Science in Engineering (2024). https://doi.org/10.1115/1.4064215",
+        "paper": "deep-learning-review"
+      },
+      {
+        "id": "news-19",
+        "kind": "Welcome to the lab",
+        "html": "I am excited to have my Ph.D. researcher, Shaoliang Yang, join our GIFTED Lab this fall. Welcome to SCU!",
+        "person": "shaoliang-yang"
+      },
+      {
+        "id": "news-20",
+        "kind": "NSF grant",
+        "html": "I am glad to announce that I received a $249,829 award from NSF. These funds will support our project &quot;Collaborative Research: Data-Driven Inverse Design of Additively Manufacturable Aperiodic Architected Cellular Materials.&quot; Our GIFTED Lab is seeking a motivated Ph.D. student to join the team.",
+        "image": {
+          "src": "assets/images/news/invinf.jpg",
+          "alt": "An example of the lab’s work on aperiodic materials compares target and reconstructed cellular structures.",
+          "width": 1000,
+          "height": 609,
+          "source": "https://nbbllxx0.github.io/assets/pubs/invinf.jpg",
+          "source_label": "Original figure"
+        }
+      },
+      {
+        "id": "news-21",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Implicitly Represented Architected Materials for Multi-Scale Design and High-Resolution Additive Manufacturing,&quot; has been accepted and is available online in Advanced Materials Technologies (2023). IF: 8.856. <a href=\"https://doi.org/10.1002/admt.202300274\">https://doi.org/10.1002/admt.202300274</a>",
+        "paper": "implicit-architected-materials"
+      },
+      {
+        "id": "news-22",
+        "kind": "Internship",
+        "html": "Congratulations to my undergraduate researcher, Tomas Ronderos, on securing his internship at Armada Aeronautics!",
+        "person": "tomas-ronderos"
+      },
+      {
+        "id": "news-23",
+        "kind": "Undergraduate fellowship",
+        "html": "Congratulations to my undergraduate researcher, Kevin Wang, on the Award under SAURO (Single Application for Undergraduate Research Opportunities)! Kevin has been awarded a De Novo Fellowship of $5,000 for student wages and up to $1,000 for conference expenses.",
+        "person": "kevin-wang"
+      },
+      {
+        "id": "news-24",
+        "kind": "Call for posters",
+        "html": "Please encourage your graduate students to submit posters to the ASME-CIE Graduate Research Poster Session at the ASME IDTEC-CIE conferences, which will take place August 20-23, 2023, in Boston, Massachusetts, USA.",
+        "image": {
+          "src": "assets/images/news/poster-session.svg",
+          "alt": "Conference announcement for the ASME CIE Graduate Research Poster Session in Boston, August 20–23, 2023.",
+          "width": 960,
+          "height": 520
+        }
+      },
+      {
+        "id": "news-25",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Deep learning-based inverse design framework for property targeted novel architectured interpenetrating phase composites,&quot; has been accepted and is available online in Composite Structures (2023). Acceptance Rate: 23%. <a href=\"https://doi.org/10.1016/j.compstruct.2023.116783\">10.1016/j.compstruct.2023.116783 </a>",
+        "paper": "composites"
+      },
+      {
+        "id": "news-26",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Neural Network-Assisted Design: A Study of Multiscale Topology Optimization With Smoothly Graded Cellular Structures,&quot; published in the Journal of Mechanical Design (2022), is now available online at https://www.novatechsetproofs.com/authors/ASME/MD-22-1154.pdf.",
+        "paper": "neural-topology"
+      },
+      {
+        "id": "news-27",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;Two-Scale Topology Optimization with Isotropic and Orthotropic Microstructures,&quot; published in Designs, is now available online at <a href=\"https://www.mdpi.com/2411-9660/6/5/73\">https://www.mdpi.com/2411-9660/6/5/73</a>.",
+        "paper": "isotropic-orthotropic"
+      },
+      {
+        "id": "news-28",
+        "kind": "Faculty appointment",
+        "html": "I will join the Department of Mechanical Engineering at Santa Clara University as an Assistant Professor in Fall 2022.",
+        "image": {
+          "src": "assets/images/santa-clara-campus.webp",
+          "alt": "Mission Santa Clara de Asís on the Santa Clara University campus",
+          "width": 1150,
+          "height": 767
+        }
+      },
+      {
+        "id": "news-29",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; published in Computer Methods in Applied Mechanics and Engineering (2022), has been available online with the following personalized free-access share link: <a href=\"https://authors.elsevier.com/a/1f7TmAQEIzVqB\">https://authors.elsevier.com/a/1f7TmAQEIzVqB </a>",
+        "image": {
+          "src": "assets/images/software/ih-gan-cells.png",
+          "width": 1568,
+          "height": 600,
+          "alt": "Examples of implicit cellular structures are paired with their effective material properties.",
+          "source": "https://raw.githubusercontent.com/GIFTEDLab/IH-GAN_CMAME_2022/main/data.png",
+          "source_label": "Original figure"
+        }
+      },
+      {
+        "id": "news-30",
+        "kind": "Paper accepted",
+        "html": "Our journal paper, &quot;IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures,&quot; has been accepted for publication in Computer Methods in Applied Mechanics and Engineering (2022). Acceptance Rate: 23.7%.",
+        "paper": "ih-gan"
+      },
+      {
+        "id": "news-31",
+        "kind": "Preprint",
+        "html": "Our pre-print, &quot;<a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997650\">Study the Effect of Microstructures with Anisotropic Mechanical Properties in Two-Scale Topology Optimization,</a>&quot; is available online in the SSRN electronic journal (2021).",
+        "paper": "anisotropic-microstructures"
+      },
+      {
+        "id": "news-32",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4053039\">Functionally Graded Non-Periodic Cellular Structure Design and Optimization</a>,&quot; has been published online in the Journal of Computing and Information Science in Engineering (2021).",
+        "paper": "graded-nonperiodic"
+      },
+      {
+        "id": "news-33",
+        "kind": "Journal article",
+        "html": "Our journal paper, &quot;<a href=\"https://doi.org/10.1115/1.4052846\">Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods</a>,&quot; has been published online in the Journal of Mechanical Design (2021).",
+        "paper": "conditional-airfoils"
+      },
+      {
+        "id": "news-34",
+        "kind": "Best paper award",
+        "html": "Our peer-reviewed conference publication, &quot;<a href=\"https://doi.org/10.1115/DETC2021-71678\">Functionally Graded Non-Periodic Cellular Structure Design Using a Surrogate Model-Based Optimization Scheme</a>,&quot; has won the Best Paper Award for ASME International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference (IDETC-CIE) 2021 awarded by CIE Division.",
+        "image": {
+          "src": "assets/images/news/best-paper-award.svg",
+          "width": 960,
+          "height": 520,
+          "alt": "A medal with a cellular lattice marks the 2021 ASME CIE Division Best Paper Award for the study of functionally graded cellular structures."
+        }
+      },
+      {
+        "id": "news-35",
+        "kind": "Patent application",
+        "html": "Our periodic cellular structural design methods, &quot;Periodic Cellular Structure-Based Design for Additive Manufacturing Approach for Light Weighting and Optimizing Strong Functional Parts,&quot; have been published as a <a href=\"https://patents.google.com/patent/US20210216683A1/en\">US patent</a> (2021).",
+        "paper": "periodic-cell-patent"
+      }
     ],
     "contact": [
       "Address: 500 El Camino Real, Santa Clara, CA 95053",

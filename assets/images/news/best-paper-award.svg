@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">ASME IDETC-CIE 2021 Best Paper Award</title>
+  <desc id="desc">A gold medal bearing an open cellular lattice symbolizes the award from the CIE Division.</desc>
+  <rect width="960" height="520" fill="#fff"/>
+  <g transform="translate(199 211)">
+    <path d="M-86 60 -147 263 -83 241 -50 295 18 78Z" fill="#b11b38"/>
+    <path d="M86 60 147 263 83 241 50 295 -18 78Z" fill="#8e1831"/>
+    <path d="M-68 67 -119 234 M68 67 119 234" stroke="#e57c80" stroke-width="7"/>
+    <circle r="145" fill="#b78330"/>
+    <circle r="137" fill="#efc66c"/>
+    <circle r="117" fill="#fff6d9" stroke="#b78330" stroke-width="4"/>
+    <g fill="none" stroke="#97611e" stroke-width="8" stroke-linejoin="round">
+      <path d="M0-92 80-46V46L0 92 -80 46V-46Z M-80-46 0 0 80-46 M0 0V92"/>
+      <path d="M-40-69 40-23V69 M40-69 -40-23V69 M-80 0 0 46 80 0"/>
+    </g>
+  </g>
+  <g font-family="Aptos, Arial, sans-serif" fill="#18364b">
+    <text x="405" y="160" font-size="40" font-weight="bold" fill="#a32035">ASME IDETC-CIE</text>
+    <text x="402" y="253" font-size="60" font-weight="bold">Best Paper Award</text>
+    <path d="M406 297H906" stroke="#c49849" stroke-width="5"/>
+    <text x="405" y="369" font-size="47">CIE Division · 2021</text>
+  </g>
+</svg>

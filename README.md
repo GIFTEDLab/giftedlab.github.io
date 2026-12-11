@@ -22,6 +22,10 @@ Open [localhost:8000](http://localhost:8000/).
 | Typography, layout, and interactions | `assets/site.css` and `assets/site.js` |
 | Site images | `assets/images/` |
 
+Edit `home.news` in `_data/lab.json` in newest-first order. Keep each story’s `id` stable so existing links keep working. Give it a category in `kind`, the original announcement in `html`, and one visual. Use `paper` for a publication ID, `person` for a team member ID, or `image` for a specific photograph or illustration. Add a `featured` object with `title`, `year` and `venue` to show the same story and image on Home.
+
+For a publication or news `image`, supply a local `src`, its actual `width` and `height`, and descriptive `alt` text. Prefer a figure that shows the method or result. For papers, identify it in `figure_label` and link to the original in `figure_source`. For a standalone news image, use `image.source`. Include `source_label`, `credit`, `license` and `license_url` on the image as applicable. Clearly label original schematics and illustrations of a design concept.
+
 For Software & code, add one record per public [GIFTEDLab research repository](https://github.com/orgs/GIFTEDLab/repositories). The page groups projects by `topic` in file order and builds filters from the topic and resource `type`. Use `Project overview` for a README-only repository. Set `paper` to the matching publication ID, or use `arxiv` and `arxiv_title` for a preprint missing from the publication list. The site repository has a separate link below the catalog.
 
 Each software record has a `demo`. Save its illustration under `assets/images/software/` or reuse an existing site figure. Set `src`, `width`, `height`, and a descriptive `alt` sentence. The enlarged view uses that sentence as its caption and links to the original figure, paper or data through `source` and `source_label`. Include `credit`, `license` and `license_url` where applicable. Identify schematics and distinguish them from measured results.
@@ -38,7 +42,7 @@ Home uses `home.selection` in `_data/lab.json` for both Selected publications an
 
 ## Sources
 
-The [original Google Site](https://sites.google.com/site/junwang2020umd/) supplies the lab content and legacy citations. Publication resources also draw on the [Jun Wang Google Scholar profile](https://scholar.google.com/citations?user=hnPB1o8AAAAJ), DOI and preprint records, the [lab’s GitHub organization](https://github.com/GIFTEDLab), and [Shaoliang Yang’s publication figures and code links](https://nbbllxx0.github.io/). Newly drawn publication visuals are marked “Visual summary.” Article figures and institutional marks retain their respective rights. The repository license applies to the website code.
+The [original Google Site](https://sites.google.com/site/junwang2020umd/) supplies the lab content and legacy citations. Publication resources also draw on the [Jun Wang Google Scholar profile](https://scholar.google.com/citations?user=hnPB1o8AAAAJ), DOI and preprint records, the [lab’s GitHub organization](https://github.com/GIFTEDLab), [Shaoliang Yang’s publication figures and code links](https://nbbllxx0.github.io/), and the [MTO-2D dataset](https://huggingface.co/datasets/IDEALLab/MTO-2D). Article figures and institutional marks retain their respective rights. The repository license applies to the website code.
 
 The site uses the official [Santa Clara University logo](https://www.scu.edu/umc/brand/university-logos/) and [primary palette](https://www.scu.edu/umc/brand/colors/). Aptos and Aptos Light load from the visitor’s device when installed. The CSS font stack supplies fallbacks.
 

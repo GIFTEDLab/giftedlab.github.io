@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Air shield for a turbofan intake</title>
+  <desc id="d">Conceptual airflow paths show bypass air redirected toward the intake to form a protective air curtain.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#18364b;font-size:28px} .big{font-size:34px;font-weight:bold} .label{font-weight:bold} .minor{font-size:24px;fill:#4d6f85} .red{fill:#a32035} .teal{fill:#087e80} .white{fill:white}</style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#4d6f85"/></marker>
+    <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#087e80"/></marker>
+  </defs>
+  <rect width="960" height="520" fill="white"/>
+  <defs><linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7595ae"/><stop offset=".5" stop-color="#c6dbe5"/><stop offset="1" stop-color="#65829a"/></linearGradient></defs>
+  <path d="M439 90 C585 74 780 108 895 148 V371 Q724 440 438 429 Z" stroke="#18364b" stroke-width="4" fill="url(#shell)" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="438" cy="260" rx="122" ry="170" fill="#b2c9d7" stroke="#18364b" stroke-width="4"/><ellipse cx="438" cy="260" rx="100" ry="149" fill="#18364b"/>
+  <g transform="translate(438 260) scale(.66 1)">
+  <path transform="rotate(0.00)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(18.95)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(37.89)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(56.84)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(75.79)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(94.74)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(113.68)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(132.63)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(151.58)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(170.53)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(189.47)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(208.42)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(227.37)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(246.32)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(265.26)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(284.21)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(303.16)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(322.11)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  <path transform="rotate(341.05)" d="M0 -21 Q-8 -79 -44 -132 L-14 -142 Q21 -92 12 -22Z" fill="#91b3c7"/>
+  </g>
+  <ellipse cx="431" cy="260" rx="24" ry="32" fill="#d4e3e8"/>
+  <path d="M429 237 Q350 259 429 283" stroke="#18364b" stroke-width="3" fill="#eef4f8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M881 198 H664 Q616 198 584 161 H482" stroke="#087e80" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <path d="M879 322 H664 Q616 322 584 359 H482" stroke="#087e80" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <text x="717" y="273" class="big" text-anchor="middle">Bypass flow</text>
+  <text x="134" y="111" class="big teal" text-anchor="middle">Air curtain</text>
+  <text x="455" y="487" class="label" text-anchor="middle">Engine intake</text>
+  <path d="M374 135 Q236 182 165 385" stroke="#087e80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <path d="M391 128 Q250 175 178 376" stroke="#087e80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <path d="M408 121 Q264 168 191 367" stroke="#087e80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <path d="M425 114 Q278 161 204 358" stroke="#087e80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)"/>
+  <path d="M32 245 C106 237 151 239 201 259 Q236 287 176 352" stroke="#4d6f85" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9" marker-end="url(#arrow)"/>
+  <path d="M180 126 L269 174" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

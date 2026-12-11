@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Cost of learning inverse design</title>
+  <desc id="d">Schematic comparison of up-front training costs with lower per-design optimization costs. No measurements are plotted.</desc>
+  <style>text{font-family:Aptos,Arial,sans-serif;fill:#18364b;font-size:28px} .big{font-size:34px;font-weight:bold} .label{font-weight:bold} .minor{font-size:24px;fill:#4d6f85} .red{fill:#a32035} .teal{fill:#087e80} .white{fill:white}</style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#4d6f85"/></marker>
+    <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#087e80"/></marker>
+  </defs>
+  <rect width="960" height="520" fill="white"/>
+  <text x="480" y="50" class="big" text-anchor="middle">When does training pay off?</text>
+  <path d="M120 78 V431 H905" stroke="#4d6f85" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="523" y="500" class="label" text-anchor="middle">Number of new designs</text>
+  <text class="label" transform="translate(54 266) rotate(-90)" text-anchor="middle">Total cost</text>
+  <path d="M120 431 L875 89" stroke="#2d7194" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 267 L875 193" stroke="#087e80" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M582 222 V431" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 10"/>
+  <circle cx="582" cy="222" r="14" fill="white"/>
+  <circle cx="582" cy="222" r="10" fill="#a32035"/>
+  <text x="545" y="161" class="label red" text-anchor="middle">Break-even point</text>
+  <path d="M552 175 L577 204" stroke="#a32035" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="861" y="76" class="label" text-anchor="end">Standard optimization</text>
+  <text x="898" y="253" class="label teal" text-anchor="end">Learned warm starts</text>
+  <path d="M155 281 V418" stroke="#4d6f85" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="180" y="322" class="minor" text-anchor="start">Data and</text>
+  <text x="180" y="350" class="minor" text-anchor="start">training cost</text>
+</svg>

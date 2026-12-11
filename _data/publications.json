@@ -151,12 +151,17 @@
     "abstract": "The authors compare continuous and quantized latent representations for generative topology optimization. An autoregressive model trained on a quantized codebook generates heat sink designs and helps preserve connectivity under compression.",
     "abstract_source": "https://doi.org/10.1115/1.4071440",
     "image": {
-      "src": "assets/images/quantized-topology-visual-summary.webp",
-      "alt": "Visual summary: Optimized heat sinks → Quantized geometry codebook → Generative heat sink design",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/quantized-topology.png",
+      "alt": "Four optimized heat sink layouts from the training dataset show the branching channels that a compressed representation needs to preserve.",
+      "width": 1088,
+      "height": 580,
+      "license": "MIT license",
+      "license_url": "https://huggingface.co/datasets/IDEALLab/MTO-2D/blob/main/README.md",
+      "credit": "Rendered from the IDEAL Lab MTO-2D dataset",
+      "source_label": "Source data"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Training examples",
+    "figure_source": "https://huggingface.co/datasets/IDEALLab/MTO-2D"
   },
   {
     "id": "inverse-design-economics",
@@ -183,12 +188,14 @@
     "abstract": "This study measures the cost of generating training data and fitting models against the savings from faster topology optimization. Nearest-neighbor and random-forest models are useful with limited data, while deconvolutional models benefit from larger training sets.",
     "abstract_source": "https://doi.org/10.1115/1.4070621",
     "image": {
-      "src": "assets/images/inverse-design-economics-visual-summary.webp",
-      "alt": "Visual summary: Design budget → Training and warm starts → Convergence cost",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/inverse-design-economics.png",
+      "alt": "A triangle shows the relative costs of training, data collection and optimization. The charts compare cost and performance across models.",
+      "width": 1140,
+      "height": 449,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 7",
+    "figure_source": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6dcc4b50-68cb-424d-9cb1-bf568fb78258/content"
   },
   {
     "id": "aerospace-cellular",
@@ -211,12 +218,12 @@
     "abstract": "An implicit representation enables joint optimization of the thermal and structural behavior of aerospace sandwich cores. The paper validates the approach on two aerospace design cases and slices the resulting geometry directly for manufacturing.",
     "abstract_source": "https://doi.org/10.1007/s40192-025-00424-3",
     "image": {
-      "src": "assets/images/aerospace-cellular-visual-summary.webp",
-      "alt": "Visual summary: Aerospace sandwich core → Thermal and structural co-design → Direct slicing",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/aerospace-cellular.png",
+      "alt": "A cutaway of a wing section shows how a curved outer skin can enclose a lightweight cellular core.",
+      "width": 1120,
+      "height": 596
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab illustration of the design concept"
   },
   {
     "id": "triple-parametric",
@@ -311,12 +318,14 @@
     "abstract": "In heat-conduction topology optimization, models tuned for the engineering objective produced better warm starts than those tuned for mean squared error. The study tracks the effects on convergence and the final design.",
     "abstract_source": "https://doi.org/10.1115/1.4066102",
     "image": {
-      "src": "assets/images/mse-inverse-design-visual-summary.webp",
-      "alt": "Visual summary: Predicted topology → Pixel loss versus objective → Warm-start performance",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/software/heat-sink.png",
+      "width": 818,
+      "height": 802,
+      "alt": "The heat sink layouts and objective values show how different starting designs affect the optimization path.",
+      "source_label": "Source example"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Companion code example",
+    "figure_source": "https://raw.githubusercontent.com/GIFTEDLab/ID_Conduction_IDETC_2022/main/ID_conduction.PNG"
   },
   {
     "id": "deep-learning-review",
@@ -338,12 +347,12 @@
     "abstract": "The review organizes work on deep learning in design synthesis around representation, generation, evaluation, and guidance. It uses this framework to identify gaps and formulate research questions.",
     "abstract_source": "https://doi.org/10.1115/1.4064215",
     "image": {
-      "src": "assets/images/deep-learning-review-visual-summary.webp",
-      "alt": "Visual summary: Design representations → Generation and evaluation → Search guidance",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/deep-learning-review.svg",
+      "alt": "A pixel grid represents a design. A generator proposes alternatives, an evaluation scores them and feedback guides the next design.",
+      "width": 960,
+      "height": 520
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab schematic"
   },
   {
     "id": "implicit-architected-materials",
@@ -439,12 +448,13 @@
     "abstract": "A neural network learns spatially varying level-surface parameters during multiscale topology optimization. The continuous representation can be evaluated at finer resolution to smooth transitions between cells.",
     "abstract_source": "https://doi.org/10.1115/1.4055505",
     "image": {
-      "src": "assets/images/neural-topology-visual-summary.webp",
-      "alt": "Visual summary: Spatial coordinates → Neural level-surface field → Smooth graded structure",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/neural-topology.png",
+      "alt": "The cell surface becomes smoother as the number of spatial subdivisions increases. The lower row shows the corresponding front views.",
+      "width": 1160,
+      "height": 643,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary",
+    "figure_label": "Figure 13",
     "related_figures": [
       {
         "src": "assets/images/graded-topology-workflow.webp",
@@ -454,7 +464,8 @@
         "src": "assets/images/lattice-benchmarks.webp",
         "title": "Armadillo and rabbit geometries with optimized lattices"
       }
-    ]
+    ],
+    "figure_source": "https://drive.google.com/file/d/11Wh7BeS7nGIj-iaiXbQ5MReygD96HOlp/view?usp=share_link"
   },
   {
     "id": "isotropic-orthotropic",
@@ -477,12 +488,17 @@
     "abstract": "The study compares isotropic and orthotropic microstructures in two-scale topology optimization. Numerical homogenization supplies the material tensors for simultaneous optimization of part-scale properties and cell-scale geometry.",
     "abstract_source": "https://doi.org/10.3390/designs6050073",
     "image": {
-      "src": "assets/images/isotropic-orthotropic-visual-summary.webp",
-      "alt": "Visual summary: Isotropic and orthotropic cells → Numerical homogenization → Two-scale optimization",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/isotropic-orthotropic.png",
+      "alt": "Cell geometries, structural layouts and directional stiffness plots compare orthotropic and isotropic materials.",
+      "width": 1139,
+      "height": 714,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "S. Rastegarzadeh, J. Wang and J. Huang, Designs (2022)",
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 9",
+    "figure_source": "https://doi.org/10.3390/designs6050073"
   },
   {
     "id": "ih-gan",
@@ -796,12 +812,14 @@
     "abstract": "The patent application describes defining loads and boundary conditions, predicting the response of periodic cell structures, and optimizing their orientation before additive manufacturing.",
     "abstract_source": "https://patents.google.com/patent/US20210216683A1/en",
     "image": {
-      "src": "assets/images/periodic-cell-patent-visual-summary.webp",
-      "alt": "Visual summary: Load and boundary conditions → Surrogate and cell orientation → Additively manufactured part",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/periodic-cell-patent.png",
+      "alt": "Two views show a lightweight structural bracket with a periodic cellular interior.",
+      "width": 1540,
+      "height": 782,
+      "source_label": "Patent application"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Patent drawings 11A and 11B",
+    "figure_source": "https://patentimages.storage.googleapis.com/ae/e3/76/096d2ef2d78d3d/US20210216683A1.pdf"
   },
   {
     "id": "aperiodic-inference",
@@ -853,12 +871,17 @@
     "abstract": "The conference paper compares a vector-quantized codebook with a continuous autoencoder for 2D heat sink topologies. Tokens from the codebook train a small transformer that generates connected candidate designs.",
     "abstract_source": "https://doi.org/10.1115/DETC2024-142052",
     "image": {
-      "src": "assets/images/quantized-heat-sinks-visual-summary.webp",
-      "alt": "Visual summary: 2D heat sink topologies → Vector quantization → Transformer proposals",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/quantized-heat-sinks.png",
+      "alt": "Two training examples show heat sink geometries, volume fractions and corresponding mean temperatures under their own operating conditions.",
+      "width": 1100,
+      "height": 448,
+      "license": "MIT license",
+      "license_url": "https://huggingface.co/datasets/IDEALLab/MTO-2D/blob/main/README.md",
+      "credit": "Rendered from the IDEAL Lab MTO-2D dataset",
+      "source_label": "Source data"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Heat sink design examples",
+    "figure_source": "https://huggingface.co/datasets/IDEALLab/MTO-2D"
   },
   {
     "id": "isogeometric-synthesis",
@@ -910,12 +933,12 @@
     "abstract": "Active learning chooses which airfoil samples to evaluate next when building a training set for inverse design. The paper compares these selections with random sampling to estimate gains in training-data efficiency.",
     "abstract_source": "https://doi.org/10.2514/6.2024-1229",
     "image": {
-      "src": "assets/images/active-airfoil-learning-visual-summary.webp",
-      "alt": "Visual summary: Candidate airfoils → Informative sample selection → Inverse design training",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/active-airfoil-learning.svg",
+      "alt": "An active learner chooses one candidate airfoil for aerodynamic analysis and adds the result to its training set.",
+      "width": 960,
+      "height": 520
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab schematic"
   },
   {
     "id": "inverse-design-cost-conference",
@@ -938,12 +961,12 @@
     "abstract": "The conference study compares topology optimization warm starts under different data and training budgets. It examines when simple learners are preferable and when the added cost of a larger neural model pays off.",
     "abstract_source": "https://doi.org/10.1115/DETC2023-116678",
     "image": {
-      "src": "assets/images/inverse-design-cost-conference-visual-summary.webp",
-      "alt": "Visual summary: Available training data → Model and data cost → Optimizer convergence",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/inverse-design-cost-conference.svg",
+      "alt": "A conceptual break-even comparison shows when repeated savings from a learned starting point can offset data and training costs.",
+      "width": 960,
+      "height": 520
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab schematic"
   },
   {
     "id": "quasi-periodic-microstructures",
@@ -966,12 +989,12 @@
     "abstract": "Aperiodic tiling and implicit functions create quasi-periodic materials with local variability and long-range order. The authors combine this representation with surrogate optimization to design lightweight parts.",
     "abstract_source": "https://doi.org/10.1115/DETC2023-116668",
     "image": {
-      "src": "assets/images/quasi-periodic-microstructures-visual-summary.webp",
-      "alt": "Visual summary: Aperiodic tiling → Implicit volumetric cells → Lightweight part design",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/quasi-periodic-microstructures.png",
+      "alt": "A quasi-periodic implicit structure combines local changes in pore shape with long-range order.",
+      "width": 1120,
+      "height": 596
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab illustration of the design concept"
   },
   {
     "id": "air-shield",
@@ -994,12 +1017,12 @@
     "abstract": "The study proposes a protective airflow barrier for passenger jet turbofan intakes. It uses CAD, kinematic analysis, and computational airflow simulations to assess the concept under landing conditions.",
     "abstract_source": "https://doi.org/10.1115/DETC2023-116881",
     "image": {
-      "src": "assets/images/air-shield-visual-summary.webp",
-      "alt": "Visual summary: Turbofan intake → Protective airflow concept → Simulation and assessment",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/air-shield.svg",
+      "alt": "A schematic shows air from the bypass duct redirected to form a protective curtain ahead of a turbofan intake.",
+      "width": 960,
+      "height": 520
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab schematic"
   },
   {
     "id": "aerospace-cellular-conference",
@@ -1022,12 +1045,12 @@
     "abstract": "Implicit unit cells form a core for lightweight sandwich components. The authors optimize compliance and thermal conductivity and convert the result directly to digital slices for additive manufacturing.",
     "abstract_source": "https://doi.org/10.1115/SSDM2023-107329",
     "image": {
-      "src": "assets/images/aerospace-cellular-conference-visual-summary.webp",
-      "alt": "Visual summary: Implicit cellular core → Compliance and conductivity → Digital manufacturing slices",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/aerospace-cellular-conference.png",
+      "alt": "An exploded sandwich panel shows a lightweight cellular core between two face sheets.",
+      "width": 1120,
+      "height": 596
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab illustration of the design concept"
   },
   {
     "id": "mse-conference",
@@ -1054,12 +1077,14 @@
     "abstract": "The conference study compares pixel error and objective-based evaluation for learned heat conduction designs. It tracks how each warm-start policy affects convergence time and the optimized geometry.",
     "abstract_source": "https://doi.org/10.1115/DETC2022-90065",
     "image": {
-      "src": "assets/images/mse-conference-visual-summary.webp",
-      "alt": "Visual summary: Inverse design predictions → MSE and direct objectives → Heat conduction optimization",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/mse-conference.png",
+      "alt": "A heat conduction design problem shows the optimized branching paths, heat-generating region and boundary conditions.",
+      "width": 961,
+      "height": 862,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 1",
+    "figure_source": "https://ideal.umd.edu/assets/pdfs/2022_shai_inverse_heat_conduction_IDTEC.pdf"
   },
   {
     "id": "neural-topology-conference",
@@ -1082,12 +1107,12 @@
     "abstract": "This work encodes the design domain in a continuous neural network whose response is a cellular-material parameter. The optimizer tunes the network so that the resulting high-resolution material varies smoothly across neighboring cells.",
     "abstract_source": "https://doi.org/10.1115/DETC2022-89538",
     "image": {
-      "src": "assets/images/neural-topology-conference-visual-summary.webp",
-      "alt": "Visual summary: Structural domain → Neural material optimizer → Continuous cellular layout",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/neural-topology-conference.png",
+      "alt": "A spatially varying parameter changes the thickness of smoothly connected cells across a beam.",
+      "width": 1120,
+      "height": 596
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab illustration of the design concept"
   },
   {
     "id": "graded-nonperiodic-conference",
@@ -1138,12 +1163,12 @@
     "abstract": "The two-scale optimizer uses implicit microstructure level parameters directly as design variables. Homogenization and an interface constraint connect cell-scale choices to the stiffness of the entire structure.",
     "abstract_source": "https://doi.org/10.1115/DETC2021-71980",
     "image": {
-      "src": "assets/images/parameterized-cellular-structures-visual-summary.webp",
-      "alt": "Visual summary: Implicit cell parameters → Homogenization and interfaces → Concurrent structural design",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/parameterized-cellular-structures.png",
+      "alt": "Three values of the level parameter change the openings and solid fraction of a periodic cell.",
+      "width": 1120,
+      "height": 596
     },
-    "figure_label": "Visual summary"
+    "figure_label": "GIFTED Lab illustration of the design concept"
   },
   {
     "id": "mechanical-device-composition",
@@ -1206,12 +1231,14 @@
     "abstract": "The authors outline a hierarchical search over generating functions for quasi-periodic materials. Genetic search and constrained optimization balance total strain, weight, and part size in a finite-element design problem.",
     "abstract_source": "https://doi.org/10.1115/DETC2018-85914",
     "image": {
-      "src": "assets/images/quasi-periodic-conference-visual-summary.webp",
-      "alt": "Visual summary: Quasi-periodic geometry → Hierarchical search and FEA → Constrained structure",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/quasi-periodic-conference.png",
+      "alt": "The optimized architecture of a quasi-periodic material is shown as a three-dimensional isosurface.",
+      "width": 960,
+      "height": 901,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 12",
+    "figure_source": "https://drive.google.com/file/d/1moa06Z87hk44r75jcLEW7TSl--8lHX5G/view?usp=sharing"
   },
   {
     "id": "cellular-classification",
@@ -1238,12 +1265,14 @@
     "abstract": "Standardized compression tests and simulations compare the deformation of bio-inspired cubic lattices. The method clusters response curves to find different unit cells with similar mechanical behavior.",
     "abstract_source": "https://doi.org/10.1115/DETC2016-59729",
     "image": {
-      "src": "assets/images/cellular-classification-visual-summary.webp",
-      "alt": "Visual summary: Printed and simulated cells → Compression response curves → Behavioral classification",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/cellular-classification.png",
+      "alt": "Eight cubic cellular structures are paired with the natural geometries that inspired them.",
+      "width": 1140,
+      "height": 1096,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 4",
+    "figure_source": "https://drive.google.com/file/d/1b9l2RxoZ_yWcKZby1LcMoohe0lkg0L7e/view?usp=sharing"
   },
   {
     "id": "sla-conference",
@@ -1270,12 +1299,14 @@
     "abstract": "The method represents 2D cross-sections as binary grids and trains a neural network on cohesive finite-element simulations. The network rapidly estimates the separation stress distribution for a new stereolithography layer.",
     "abstract_source": "https://doi.org/10.1115/DETC2016-59723",
     "image": {
-      "src": "assets/images/sla-conference-visual-summary.webp",
-      "alt": "Visual summary: Gridded layer geometry → Cohesive FE training data → Separation stress prediction",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/sla-conference.png",
+      "alt": "Finite-element stress contours show a printed layer separating from the vat during the pull-up step.",
+      "width": 961,
+      "height": 428,
+      "source_label": "View paper"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 6",
+    "figure_source": "https://drive.google.com/file/d/1qNJMW52MPNmA7MBFHRH6vfEsdXRaHwiw/view?usp=sharing"
   },
   {
     "id": "ih-gan-workshop",
@@ -1984,11 +2015,16 @@
     "abstract": "The preprint studies how directional properties of cellular microstructures affect two-scale topology optimization and the resulting component designs.",
     "abstract_source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997650",
     "image": {
-      "src": "assets/images/anisotropic-microstructures-visual-summary.webp",
-      "alt": "Visual summary: Directional cell properties → Multiscale optimization → High-resolution structure",
-      "width": 900,
-      "height": 480
+      "src": "assets/images/publications/anisotropic-microstructures.png",
+      "alt": "A comparison of optimized components shows how the choice of microstructure changes the resulting material layout.",
+      "width": 1158,
+      "height": 804,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "S. Rastegarzadeh, J. Wang and J. Huang, Designs (2022)",
+      "source_label": "Related journal article"
     },
-    "figure_label": "Visual summary"
+    "figure_label": "Figure 11 from the related journal article",
+    "figure_source": "https://doi.org/10.3390/designs6050073"
   }
 ]

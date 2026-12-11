@@ -60,8 +60,12 @@ HOME = LAB["home"]
 BY_AREA = {area["id"]: [] for area in LAB["research"]}
 for paper in PUBLICATIONS:
     BY_AREA[paper["area"]].append(paper)
-if len({paper["id"] for paper in PUBLICATIONS}) != len(PUBLICATIONS):
+PAPERS_BY_ID = {paper["id"]: paper for paper in PUBLICATIONS}
+PEOPLE_BY_ID = {person["id"]: person for group in LAB["team"] for person in group["people"]}
+if len(PAPERS_BY_ID) != len(PUBLICATIONS):
     raise ValueError("Publication IDs must be unique.")
+if len({item["id"] for item in HOME["news"]}) != len(HOME["news"]):
+    raise ValueError("News IDs must be unique.")
 BASE = Template((REPO / "_templates" / "base.html").read_text(encoding="utf-8"))
 
 
@@ -168,11 +172,19 @@ def img(asset, eager=False, css=""):
 
 
 def figure(asset, css="", caption="", source="", eager=False):
+    if not (REPO / asset["src"]).is_file() or not asset["alt"].strip():
+        raise ValueError(f'Missing figure or alternative text: {asset["src"]}')
     label = caption or asset["alt"]
+    if asset.get("credit"):
+        label += " · " + asset["credit"]
+    source = source or asset.get("source", "")
     source_attr = f' data-source="{escape(source)}"' if source else ""
+    if asset.get("source_label"):
+        source_attr += f' data-source-label="{escape(asset["source_label"])}"'
     return (
         f'<a class="figure-link {css}" href="{ROOT}{escape(asset["src"])}"'
-        f' data-zoom data-caption="{escape(label)}"{source_attr}>{img(asset, eager=eager)}</a>'
+        f' data-zoom data-caption="{escape(label)}"{source_attr}{license_attributes(asset)}>'
+        f'{img(asset, eager=eager)}</a>'
     )
 
 
@@ -341,18 +353,33 @@ def publication_banner(papers):
     </section>"""
 
 
+def news_figure(item, eager=False):
+    if len({"paper", "person", "image"}.intersection(item)) != 1:
+        raise ValueError(f'News item {item["id"]} must specify one paper, person or image.')
+    if "paper" in item:
+        paper = PAPERS_BY_ID[item["paper"]]
+        asset = paper["image"]
+        caption = paper["figure_label"] + " · " + asset["alt"]
+        return figure(asset, "news-figure", caption, paper.get("figure_source", ""), eager)
+    if "person" in item:
+        return figure(PEOPLE_BY_ID[item["person"]]["photo"], "news-figure news-portrait", eager=eager)
+    return figure(item["image"], "news-figure", eager=eager)
+
+
+def headline_card(item):
+    headline = item["featured"]
+    return f"""<article class="news-card">
+      {news_figure(item)}
+      <span class="eyebrow">{headline["year"]}</span>
+      <h3>{link(url("news") + "#" + item["id"], headline["title"])}</h3>
+      <p>{escape(headline["venue"])}</p>
+    </article>"""
+
+
 def home_page():
     selected = selected_publications()
     featured = "".join(paper_card(paper) for paper in selected)
-    headline_news = [
-        ("LLMs as optimization controllers", "Published in Advances in Engineering Software", "news-1"),
-        ("Style-IH-GAN published", "Published in Engineering with Computers", "news-2"),
-        ("CH-WGAN published", "Published in the Journal of Mechanical Design", "news-4"),
-    ]
-    news = "".join(
-        f'<article class="news-card"><span class="eyebrow">2026</span><h3>{link(url("news") + "#" + anchor, title)}</h3><p>{venue}</p></article>'
-        for title, venue, anchor in headline_news
-    )
+    news = "".join(headline_card(item) for item in HOME["news"] if item.get("featured"))
     return f"""<section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
@@ -373,7 +400,7 @@ def home_page():
         </div>
       </div>
     </section>
-    <section class="section section-tint">
+    <section class="section section-tint" id="lab-news">
       <div class="wrap">
         {section_head("Lab news", url("news"), "News archive")}
         <div class="news-grid">{news}</div>
@@ -552,7 +579,6 @@ def software_demo(project, eager=False):
 def software_page():
     github = "https://github.com/GIFTEDLab"
     icon = f'<img src="{ROOT}assets/images/github.svg" width="16" height="16" alt="">'
-    papers = {p["id"]: p for p in PUBLICATIONS}
     topics = defaultdict(list)
     seen = set()
     for project in SOFTWARE:
@@ -568,7 +594,7 @@ def software_page():
                  f'<span class="sr-only"> repository for {name}</span></a>')
         keywords = [slug, topic]
         if project.get("paper"):
-            paper = papers[project["paper"]]
+            paper = PAPERS_BY_ID[project["paper"]]
             keywords.extend([paper["title"], paper["authors"]])
             links += button(url("publications") + "#" + paper["id"], "Publication")
         elif project.get("arxiv"):
@@ -614,7 +640,16 @@ def software_page():
 
 
 def news_page():
-    rows = "".join(f'<li class="news-entry" id="news-{i}">{item}</li>' for i, item in enumerate(HOME["news"], 1))
+    rows = "".join(
+        f"""<li class="news-entry" id="{escape(item["id"])}">
+          {news_figure(item, eager=i < 3)}
+          <div class="news-text">
+            <span class="eyebrow">{escape(item["kind"])}</span>
+            <p>{item["html"]}</p>
+          </div>
+        </li>"""
+        for i, item in enumerate(HOME["news"])
+    )
     return f'{page_heading("Lab news")}<div class="section wrap"><ul class="news-list">{rows}</ul></div>'
 
 
