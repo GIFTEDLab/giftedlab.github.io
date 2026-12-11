@@ -444,6 +444,15 @@
       "alt": "An LLM agent asks whether a load acts at the tip of a beam. An engineer checks the location, surrounded by illustrations of inverse design, topology optimization, architected materials and GPU acceleration.",
       "caption": "GIFTED Lab research overview"
     },
+    "research_areas_figure": {
+      "src": "assets/images/gifted-research-areas.webp",
+      "full_size": "assets/images/gifted-research-areas-full.webp",
+      "width": 1680,
+      "height": 870,
+      "alt": "Eight illustrations show human–AI design, GPU solver verification, inverse and generative design, multiscale topology optimization, geometric modeling, architected materials, manufacturing simulation, and industrial inspection and reliability.",
+      "caption": "Eight research areas at the GIFTED Lab",
+      "source_label": "Explore the research topics"
+    },
     "selection": {
       "scholar_as_of": "2026-12-10",
       "scholar_citations": {

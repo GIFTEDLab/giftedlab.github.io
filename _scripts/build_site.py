@@ -335,15 +335,28 @@ def publication_banner(papers):
     overview = HOME.get("research_overview")
     if overview:
         items.append((url("research"), overview, overview["caption"]))
+    areas_figure = HOME.get("research_areas_figure")
+    if areas_figure:
+        items.append((url("research") + "#topics", areas_figure, areas_figure["caption"]))
     for paper in ordered:
         items.append((f'#{paper["id"]}', paper["image"], paper.get("short_title", paper["title"])))
 
     slides = []
     for index, (href, image, caption) in enumerate(items):
         hidden = " hidden" if index else ""
-        slides.append(f"""<a class="banner-slide" href="{escape(href)}"{hidden}>
+        action = "→"
+        zoom_attrs = ""
+        if image.get("full_size"):
+            zoom_attrs = (
+                f' data-zoom aria-haspopup="dialog" aria-label="{escape(caption)}. Enlarge illustration."'
+                f' data-caption="{escape(caption)}" data-source="{escape(href)}"'
+                f' data-source-label="{escape(image["source_label"])}"'
+            )
+            href = ROOT + image["full_size"]
+            action = zoom_icon()
+        slides.append(f"""<a class="banner-slide" href="{escape(href)}"{zoom_attrs}{hidden}>
           {img(image, eager=index == 0)}
-          <span class="banner-caption">{escape(caption)} <span aria-hidden="true">→</span></span>
+          <span class="banner-caption">{escape(caption)} <span aria-hidden="true">{action}</span></span>
         </a>""")
     return f"""<section class="publication-banner" aria-roledescription="carousel" aria-label="Featured research">
       <div class="banner-bar">
