@@ -102,41 +102,48 @@ if (banner) {
   }
 }
 
-const search = document.querySelector(".paper-controls");
+const search = document.querySelector(".paper-controls, .software-controls");
 if (search) {
   const form = search.querySelector("form");
   const results = search.querySelector("[role=status]");
-  const groups = [...document.querySelectorAll(".paper-group")];
-  const papers = [...document.querySelectorAll(".paper-group .paper")];
+  const software = search.classList.contains("software-controls");
+  const groups = document.querySelectorAll(software ? ".software-group" : ".paper-group");
+  const itemSelector = software ? ".software-card" : ".paper";
+  const items = [...document.querySelectorAll(software ? ".software-card" : ".paper-group .paper")];
+  const filters = [...form.querySelectorAll("select")];
   const empty = document.querySelector(".no-results");
-  const searchText = new Map(papers.map((paper) => [paper, normalize(paper.querySelector(".paper-content").textContent)]));
+  const searchText = new Map(items.map((item) => {
+    const text = software
+      ? item.dataset.keywords + " " + item.textContent
+      : item.querySelector(".paper-content").textContent;
+    return [item, normalize(text)];
+  }));
 
   function normalize(value) {
-    return value.toLocaleLowerCase().normalize("NFD").replace(/\p{Mark}/gu, "");
+    const lower = value.toLocaleLowerCase().normalize("NFD").replace(/\p{Mark}/gu, "");
+    return software ? lower.replace(/[-_–—]/g, " ").replace(/σ/g, "sigma") : lower;
   }
 
-  function filterPapers() {
-    const fields = new FormData(form);
-    const query = normalize(fields.get("query")).trim().split(/\s+/).filter(Boolean);
+  function filterItems() {
+    const query = normalize(form.elements.query.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
-    for (const paper of papers) {
-      const matchesText = query.every((word) => searchText.get(paper).includes(word));
-      const matchesYear = !fields.get("year") || fields.get("year") === paper.dataset.year;
-      const matchesType = !fields.get("type") || fields.get("type") === paper.dataset.type;
-      paper.hidden = !(matchesText && matchesYear && matchesType);
-      if (!paper.hidden) count++;
+    for (const item of items) {
+      const matchesText = query.every((word) => searchText.get(item).includes(word));
+      const matchesFilters = filters.every((field) => !field.value || field.value === item.dataset[field.name]);
+      item.hidden = !(matchesText && matchesFilters);
+      if (!item.hidden) count++;
     }
-    for (const group of groups) group.hidden = !group.querySelector(".paper:not([hidden])");
-    results.textContent = `${count} of ${papers.length} works`;
+    for (const group of groups) group.hidden = !group.querySelector(itemSelector + ":not([hidden])");
+    results.textContent = `${count} of ${items.length} ${software ? "projects" : "works"}`;
     empty.hidden = count > 0;
   }
 
-  form.addEventListener("input", filterPapers);
-  form.addEventListener("change", filterPapers);
+  form.addEventListener("input", filterItems);
+  form.addEventListener("change", filterItems);
   form.addEventListener("submit", (event) => event.preventDefault());
-  form.addEventListener("reset", () => window.requestAnimationFrame(filterPapers));
+  form.addEventListener("reset", () => window.requestAnimationFrame(filterItems));
   search.hidden = false;
-  filterPapers();
+  filterItems();
 }
 
 const viewer = document.querySelector(".image-viewer");

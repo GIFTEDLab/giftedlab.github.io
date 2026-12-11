@@ -529,18 +529,66 @@ def resources_page():
 
 
 def software_page():
-    cards = []
-    for software in SOFTWARE:
-        links = button(software["url"], "Code")
-        if software.get("paper"):
-            links += button(url("publications") + "#" + software["paper"], "Publication")
-        cards.append(f"""<article class="link-card">
-          <h2>{escape(software["name"])}</h2>
-          <p class="paper-venue">{escape(software["description"])}</p>
-          <div class="action-set" style="margin-top:.65rem">{links}</div>
+    github = "https://github.com/GIFTEDLab"
+    icon = f'<img src="{ROOT}assets/images/github.svg" width="16" height="16" alt="">'
+    papers = {p["id"]: p for p in PUBLICATIONS}
+    topics = defaultdict(list)
+    seen = set()
+    for project in SOFTWARE:
+        repo = project["url"]
+        slug = repo.removeprefix(github + "/")
+        if not slug or "/" in slug or slug.lower() in seen:
+            raise ValueError(f"Invalid or duplicate GIFTEDLab repository: {repo}")
+        seen.add(slug.lower())
+        name = escape(project["name"])
+        topic = project["topic"]
+        kind = escape(project["type"])
+        links = (f'<a class="button" href="{escape(repo)}">{icon}GitHub'
+                 f'<span class="sr-only"> repository for {name}</span></a>')
+        keywords = [slug, topic]
+        if project.get("paper"):
+            paper = papers[project["paper"]]
+            keywords.extend([paper["title"], paper["authors"]])
+            links += button(url("publications") + "#" + paper["id"], "Publication")
+        elif project.get("arxiv"):
+            keywords.extend([project["arxiv"], project["arxiv_title"]])
+            links += button("https://arxiv.org/abs/" + project["arxiv"], "arXiv")
+        if project.get("archive"):
+            links += button(project["archive"], "Zenodo")
+        topics[topic].append(f"""<article class="link-card software-card" id="{escape(slug)}"
+            data-topic="{escape(topic)}" data-type="{kind}" data-keywords="{escape(" ".join(keywords))}">
+          <p class="eyebrow">{kind}</p>
+          <h3>{name}</h3>
+          <p class="paper-venue">{escape(project["description"])}</p>
+          <div class="paper-actions">{links}</div>
         </article>""")
-    header_html = page_heading("Software & code", actions=button("https://github.com/GIFTEDLab", "GIFTED Lab on GitHub"))
-    return f'{header_html}<div class="section wrap"><div class="link-grid">{"".join(cards)}</div></div>'
+
+    groups = "".join(
+        f'<section class="software-group"><h2>{escape(topic)}</h2><div class="link-grid">{"".join(cards)}</div></section>'
+        for topic, cards in topics.items()
+    )
+    topic_options = "".join(f"<option>{escape(topic)}</option>" for topic in topics)
+    types = dict.fromkeys(project["type"] for project in SOFTWARE)
+    type_options = "".join(f"<option>{escape(kind)}</option>" for kind in types)
+    header_html = page_heading(
+        "Software & code",
+        ["Explore the lab’s software, benchmarks and data alongside the papers that describe them."],
+        actions=f'<a class="button" href="{github}">{icon}GIFTED Lab on GitHub</a>',
+    )
+    return f"""{header_html}<div class="section wrap">
+      <div class="software-controls" hidden>
+        <form class="filter-fields" role="search" aria-label="Filter projects">
+          <label>Search projects<input name="query" type="search" placeholder="Project, paper or keyword"></label>
+          <label>Research topic<select name="topic"><option value="">All topics</option>{topic_options}</select></label>
+          <label>Resource type<select name="type"><option value="">All types</option>{type_options}</select></label>
+          <button class="button" type="reset">Clear</button>
+          <p class="meta filter-status" role="status"></p>
+        </form>
+      </div>
+      <p class="no-results" hidden>No projects match your search. Try a different keyword or clear the filters.</p>
+      {groups}
+      <p class="software-source meta">{link(github + "/giftedlab.github.io", "Website source on GitHub")}</p>
+    </div>"""
 
 
 def news_page():
@@ -607,7 +655,7 @@ def main():
         ("teaching", "Teaching", "Courses taught by Jun Wang at Santa Clara University, University of Maryland, and University at Buffalo.", teaching_page),
         ("news", "Lab news", "Research, awards, and milestones from the GIFTED Lab.", news_page),
         ("talk", "Talks", "Conference presentations, posters, and invited talks by the GIFTED Lab.", talks_page),
-        ("software-and-code", "Software & code", "Open research code and software from the GIFTED Lab.", software_page),
+        ("software-and-code", "Software & code", "Find GIFTED Lab software, benchmarks, data and papers on AI in engineering design, GPU solvers, materials and manufacturing.", software_page),
         ("others", "Resources", "Engineering design, machine learning, and geometry resources from the GIFTED Lab.", resources_page),
         ("awards", "Awards & grants", "Research grants, student awards, and service recognition for the GIFTED Lab.", awards_page),
         ("join", "Join the GIFTED Lab", "Graduate and undergraduate research opportunities at the GIFTED Lab.", join_page),

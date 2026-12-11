@@ -1,56 +1,291 @@
 [
   {
-    "name": "IH-GAN",
-    "description": "Implicit surface-based inverse design of cellular structures.",
-    "url": "https://github.com/GIFTEDLab/IH-GAN_CMAME_2022",
-    "paper": "ih-gan"
+    "name": "AutoSiMP",
+    "description": "Turn a written design brief into an editable topology optimization problem with loads, supports, passive regions and solver settings.",
+    "url": "https://github.com/GIFTEDLab/AutoSiMP",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "paper": "autosimp"
   },
   {
-    "name": "TPDLF",
-    "description": "An autoencoder for Bézier, B-spline, and NURBS parameterizations of 2D curves.",
-    "url": "https://github.com/GIFTEDLab/TPDLF_CAD_2025",
-    "paper": "triple-parametric"
+    "name": "AgenticTO",
+    "description": "Run a design brief through a GPU optimizer and check whether the result meets the engineer’s intent and performance requirements.",
+    "url": "https://github.com/GIFTEDLab/From-brief-design-to-verified-release",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "paper": "agenticto-solver-checked-release"
+  },
+  {
+    "name": "LLM optimization controllers",
+    "description": "Use solver feedback to let a large language model adjust the continuation schedule during SIMP topology optimization.",
+    "url": "https://github.com/GIFTEDLab/Large-Language-Models-as-Optimization-Controllers",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "paper": "llm-optimization"
+  },
+  {
+    "name": "IterSIMP-σ",
+    "description": "Test how local changes suggested by a language model affect stress and material distribution during topology optimization.",
+    "url": "https://github.com/GIFTEDLab/IterSIMP-sigma-LLM-Public-release",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "paper": "itersimp"
+  },
+  {
+    "name": "Consequence-guided clarification",
+    "description": "Identify which missing design requirements could change the optimized structure and need clarification before release.",
+    "url": "https://github.com/GIFTEDLab/consequence-guided-clarification",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "paper": "consequence-guided-clarification"
+  },
+  {
+    "name": "Forward diagnostics for inverse design",
+    "description": "Test when feedback from a physics solver helps a language agent deliver a verified design within a time limit.",
+    "url": "https://github.com/GIFTEDLab/Forward-diagnostics",
+    "topic": "LLMs in engineering design",
+    "type": "Software",
+    "arxiv": "2612.08265",
+    "arxiv_title": "Forward diagnostics in agent-guided inverse design under matched end-to-end time caps"
+  },
+  {
+    "name": "Equivalent structural problems",
+    "description": "Test whether changing units, orientation or variable names alters an agent’s solution to the same structural optimization problem.",
+    "url": "https://github.com/GIFTEDLab/Evaluating-language-agents-on-exact-restatements-of-structural-optimization-benchmarks",
+    "topic": "AI evaluation and reliability",
+    "type": "Benchmark",
+    "arxiv": "2612.08264",
+    "arxiv_title": "Evaluating language agents on exact restatements of structural optimization benchmarks"
+  },
+  {
+    "name": "Certified feasibility margins",
+    "description": "Measure how well language models recognize impossible loads and speeds near the limits of beams and rotating disks.",
+    "url": "https://github.com/GIFTEDLab/Certified-feasibility-margins",
+    "topic": "AI evaluation and reliability",
+    "type": "Benchmark",
+    "arxiv": "2610.38096",
+    "arxiv_title": "Calculation and rejection diverge in language models tested at known mechanical limits"
+  },
+  {
+    "name": "Paired engineering problems",
+    "description": "Compare language model responses to valid problems and subtly flawed versions with incompatible requirements.",
+    "url": "https://github.com/GIFTEDLab/Paired-flawed-engineering-problems",
+    "topic": "AI evaluation and reliability",
+    "type": "Benchmark",
+    "paper": "impossible-engineering-problems"
+  },
+  {
+    "name": "LLM review of structural calculations",
+    "description": "Compare numerical replay and majority voting when language models review structural calculation reports for errors.",
+    "url": "https://github.com/GIFTEDLab/LLM-counsel",
+    "topic": "AI evaluation and reliability",
+    "type": "Software",
+    "arxiv": "2612.06170",
+    "arxiv_title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports"
+  },
+  {
+    "name": "Paper rankings and paragraph edits",
+    "description": "Check whether two models that rank papers similarly also agree on which paragraph edits improve a paper’s score.",
+    "url": "https://github.com/GIFTEDLab/Ranking-Agreements",
+    "topic": "AI evaluation and reliability",
+    "type": "Software",
+    "arxiv": "2611.06789",
+    "arxiv_title": "Ranking Agreement Does Not Reveal Paragraph-Edit Agreement in Two Released Paper Acceptance Predictors"
+  },
+  {
+    "name": "Small-model J-space",
+    "description": "Study whether a small language model’s internal representation of engineering roles drives its next decision. Only the project description is available.",
+    "url": "https://github.com/GIFTEDLab/SMALL-MODEL-J-SPACE",
+    "topic": "AI evaluation and reliability",
+    "type": "Project overview"
+  },
+  {
+    "name": "TopoGPU",
+    "description": "Run 3D SIMP topology optimization on a GPU using a Python package, command-line tools and example problems with numerical checks.",
+    "url": "https://github.com/GIFTEDLab/TopoGPU",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Software",
+    "archive": "https://doi.org/10.5281/zenodo.20100693"
   },
   {
     "name": "Fused Gather-GEMM-Scatter",
-    "description": "GPU kernels for matrix-free 3D topology optimization.",
+    "description": "Use fused CUDA kernels to solve 3D topology optimization problems without assembling a global stiffness matrix.",
     "url": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Software",
     "paper": "fused-kernels"
   },
   {
+    "name": "Fused and node-owned GPU kernels",
+    "description": "Compare two ways of computing finite-element forces on a single GPU with the revised SIMP kernels and performance measurements.",
+    "url": "https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels-SMO",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Benchmark"
+  },
+  {
+    "name": "Mixed-precision Galerkin multigrid",
+    "description": "Solve 3D SIMP linear systems on one GPU and check for failures in the matrix-free multigrid solver.",
+    "url": "https://github.com/GIFTEDLab/Mixed-Precision-GMG-SIMP",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Software",
+    "paper": "galerkin-multigrid"
+  },
+  {
+    "name": "SIMP density floor selection",
+    "description": "Recompute residuals to detect false convergence and select a minimum material density for GPU multigrid solves.",
+    "url": "https://github.com/GIFTEDLab/solver-admissibility-and-guarded-floor-selection",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Software",
+    "paper": "simp-density-floor"
+  },
+  {
+    "name": "Multigrid preconditioner checks",
+    "description": "Check whether a matrix-free multigrid preconditioner is suitable for conjugate gradients on GPU-optimized structures.",
+    "url": "https://github.com/GIFTEDLab/An-admissibility-verified-matrix-free-multigrid-workflow",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Software"
+  },
+  {
+    "name": "Topology optimization speed comparisons",
+    "description": "Compare eight machine learning methods with classical solvers to see how the choice of baseline affects reported speedups.",
+    "url": "https://github.com/GIFTEDLab/ml-to-baseline-audit",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Benchmark",
+    "paper": "classical-baselines-topology-speed"
+  },
+  {
+    "name": "GPU voxel elasticity measurements",
+    "description": "Explore timing, memory use and accuracy for eight GPU implementations of voxel elasticity. Includes run logs and readers for the data.",
+    "url": "https://github.com/GIFTEDLab/voxel-elasticity-gpu-records",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Data"
+  },
+  {
+    "name": "Verification of two-scale designs",
+    "description": "Compare checks made during the design search with the final evaluation of the realized structure. Only the project description is available.",
+    "url": "https://github.com/GIFTEDLab/SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS",
+    "topic": "GPU solvers and topology optimization",
+    "type": "Project overview"
+  },
+  {
+    "name": "AgenticMetamaterials (AMM)",
+    "description": "Select and verify load-bearing periodic cells that block elastic waves in a target frequency range.",
+    "url": "https://github.com/GIFTEDLab/Designing-Periodic-Cell",
+    "topic": "Inverse design and materials",
+    "type": "Software",
+    "paper": "periodic-cell-band-gaps"
+  },
+  {
+    "name": "Thermal–mechanical lattice search",
+    "description": "Search a registry of lattice properties using a written request. Retrieve a matching cell or identify conflicting constraints.",
+    "url": "https://github.com/GIFTEDLab/A-PROPERTY-REGISTRY-CONTRACT-FOR-RETRIEVE-OR-REFUSE-THERMAL-MECHANICAL-LATTICE-SEARCH",
+    "topic": "Inverse design and materials",
+    "type": "Software",
+    "paper": "lattice-registry"
+  },
+  {
+    "name": "Inverse design of periodic cells",
+    "description": "Compare learning, search and solver feedback when matching stiffness and thermal conductivity targets in at most 30 simulations.",
+    "url": "https://github.com/GIFTEDLab/Budgeted-inverse-design-of-periodic-unit-cells",
+    "topic": "Inverse design and materials",
+    "type": "Benchmark",
+    "arxiv": "2611.20480",
+    "arxiv_title": "Separating learning from search and feedback in budgeted inverse design of periodic unit cells"
+  },
+  {
+    "name": "IH-GAN",
+    "description": "Generate cellular structures from target material properties using implicit surfaces and a conditional generative adversarial network.",
+    "url": "https://github.com/GIFTEDLab/IH-GAN_CMAME_2022",
+    "topic": "Inverse design and materials",
+    "type": "Software",
+    "paper": "ih-gan"
+  },
+  {
     "name": "CEBGAN",
-    "description": "Conditional generative design of airfoil shapes.",
+    "description": "Generate and optimize two-dimensional airfoils for target aerodynamic performance with conditional generative models.",
     "url": "https://github.com/GIFTEDLab/CEBGAN_JMD_2021",
+    "topic": "Inverse design and materials",
+    "type": "Software",
     "paper": "conditional-airfoils"
   },
   {
-    "name": "Inverse design for heat conduction",
-    "description": "Experiments and data for evaluating topology optimization warm starts.",
-    "url": "https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022",
-    "paper": "mse-conference"
+    "name": "Airfoil parameterization benchmark",
+    "description": "Compare airfoil representations under the same simulation budget using XFOIL verification and a database lookup baseline.",
+    "url": "https://github.com/GIFTEDLab/airfoil-param-benchmark",
+    "topic": "Inverse design and materials",
+    "type": "Benchmark",
+    "arxiv": "2612.05269",
+    "arxiv_title": "A matched-budget benchmark of airfoil parameterizations with XFOIL verification and a database-lookup baseline"
   },
   {
-    "name": "Learn to compose",
-    "description": "Modeling the behavior of fluid components and combining them into devices.",
-    "url": "https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020",
-    "paper": "mechanical-device-composition"
-  },
-  {
-    "name": "SLA print stress prediction",
-    "description": "Surrogate simulation of the pull-up process in bottom-up stereolithography.",
-    "url": "https://github.com/GIFTEDLab/SLAPred_CAD_2018",
-    "paper": "sla-journal"
-  },
-  {
-    "name": "3D Slicer Inventor add-in",
-    "description": "CAD slicing tools for the published SLA stress-prediction workflow.",
-    "url": "https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019",
-    "paper": "sla-stress"
+    "name": "TPDLF",
+    "description": "Use a single autoencoder to represent 2D curves with Bézier, B-spline and NURBS parameterizations.",
+    "url": "https://github.com/GIFTEDLab/TPDLF_CAD_2025",
+    "topic": "Geometry and manufacturing",
+    "type": "Software",
+    "paper": "triple-parametric"
   },
   {
     "name": "HexGen and Hex2Spline",
-    "description": "Hexahedral mesh generation and volumetric spline construction.",
+    "description": "Generate hexahedral meshes and volumetric splines for isogeometric analysis with tools from Yongjie Jessica Zhang’s group at Carnegie Mellon.",
     "url": "https://github.com/GIFTEDLab/HexGen_Hex2Spline",
-    "paper": ""
+    "topic": "Geometry and manufacturing",
+    "type": "Software"
+  },
+  {
+    "name": "Learn to compose",
+    "description": "Combine graph neural networks and pipe-flow simulations to predict how fluid components behave when assembled into a device.",
+    "url": "https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020",
+    "topic": "Geometry and manufacturing",
+    "type": "Software",
+    "paper": "mechanical-device-composition"
+  },
+  {
+    "name": "3D Slicer Inventor add-in",
+    "description": "Slice CAD parts in Autodesk Inventor to prepare layer geometry for stereolithography simulations.",
+    "url": "https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019",
+    "topic": "Geometry and manufacturing",
+    "type": "Software",
+    "paper": "sla-stress"
+  },
+  {
+    "name": "SLA print stress prediction",
+    "description": "Predict stresses during the pull-up step of bottom-up stereolithography using a data-driven simulation model.",
+    "url": "https://github.com/GIFTEDLab/SLAPred_CAD_2018",
+    "topic": "Geometry and manufacturing",
+    "type": "Software",
+    "paper": "sla-journal"
+  },
+  {
+    "name": "Inverse design for heat conduction",
+    "description": "Evaluate how learned starting designs affect topology optimization of two-dimensional heat sinks.",
+    "url": "https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022",
+    "topic": "Geometry and manufacturing",
+    "type": "Software",
+    "paper": "mse-conference"
+  },
+  {
+    "name": "SafeRestore",
+    "description": "Choose between raw and restored inspection images to reduce the risk of losing evidence of defects.",
+    "url": "https://github.com/GIFTEDLab/SafeRestore",
+    "topic": "Inspection and reliability",
+    "type": "Software",
+    "paper": "saferestore"
+  },
+  {
+    "name": "WaferInspectSR-Bench",
+    "description": "Test whether super-resolution preserves semiconductor wafer defects at low false alarm rates.",
+    "url": "https://github.com/GIFTEDLab/WAFERINSPECTSR-BENCH",
+    "topic": "Inspection and reliability",
+    "type": "Benchmark",
+    "paper": "inspection-super-resolution"
+  },
+  {
+    "name": "Bearing life prediction",
+    "description": "Check whether estimates of remaining useful life for bearings stay calibrated as operating conditions change.",
+    "url": "https://github.com/GIFTEDLab/Empirical-Calibration-and-Conditional-Reliability-Diagnostics",
+    "topic": "Inspection and reliability",
+    "type": "Software",
+    "paper": "bearing-reliability"
   }
 ]

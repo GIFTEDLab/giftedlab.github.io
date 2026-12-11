@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Open research code and software from the GIFTED Lab.">
+  <meta name="description" content="Find GIFTED Lab software, benchmarks, data and papers on AI in engineering design, GPU solvers, materials and manufacturing.">
   <meta name="theme-color" content="#a32035">
   <meta property="og:site_name" content="GIFTED Lab">
   <meta property="og:title" content="Software &amp; code | GIFTED Lab">
-  <meta property="og:description" content="Open research code and software from the GIFTED Lab.">
+  <meta property="og:description" content="Find GIFTED Lab software, benchmarks, data and papers on AI in engineering design, GPU solvers, materials and manufacturing.">
   <meta property="og:image" content="https://giftedlab.scu.edu/assets/images/architected-cellular-cube.webp">
   <link rel="canonical" href="https://giftedlab.scu.edu/software-and-code/">
   <title>Software &amp; code | GIFTED Lab</title>
   <link rel="icon" href="../assets/images/scu-favicon.png" type="image/png" sizes="32x32">
-  <link rel="stylesheet" href="../assets/site.css?v=1d12dc0d23b1">
-  <script src="../assets/site.js?v=15f8ae503802" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=af26225cf16f">
+  <script src="../assets/site.js?v=6f982ca69a83" defer></script>
 </head>
 <body class="software-and-code">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -35,45 +35,238 @@
   <main id="main">
     <header class="page-heading"><div class="wrap">
       <h1>Software &amp; code</h1>
-
-      <div class="action-set"><a class="button" href="https://github.com/GIFTEDLab">GIFTED Lab on GitHub</a></div>
-    </div></header><div class="section wrap"><div class="link-grid"><article class="link-card">
-          <h2>IH-GAN</h2>
-          <p class="paper-venue">Implicit surface-based inverse design of cellular structures.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/IH-GAN_CMAME_2022">Code</a><a class="button" href="../publications/#ih-gan">Publication</a></div>
-        </article><article class="link-card">
-          <h2>TPDLF</h2>
-          <p class="paper-venue">An autoencoder for Bézier, B-spline, and NURBS parameterizations of 2D curves.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/TPDLF_CAD_2025">Code</a><a class="button" href="../publications/#triple-parametric">Publication</a></div>
-        </article><article class="link-card">
-          <h2>Fused Gather-GEMM-Scatter</h2>
-          <p class="paper-venue">GPU kernels for matrix-free 3D topology optimization.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels">Code</a><a class="button" href="../publications/#fused-kernels">Publication</a></div>
-        </article><article class="link-card">
-          <h2>CEBGAN</h2>
-          <p class="paper-venue">Conditional generative design of airfoil shapes.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/CEBGAN_JMD_2021">Code</a><a class="button" href="../publications/#conditional-airfoils">Publication</a></div>
-        </article><article class="link-card">
-          <h2>Inverse design for heat conduction</h2>
-          <p class="paper-venue">Experiments and data for evaluating topology optimization warm starts.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022">Code</a><a class="button" href="../publications/#mse-conference">Publication</a></div>
-        </article><article class="link-card">
-          <h2>Learn to compose</h2>
-          <p class="paper-venue">Modeling the behavior of fluid components and combining them into devices.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020">Code</a><a class="button" href="../publications/#mechanical-device-composition">Publication</a></div>
-        </article><article class="link-card">
-          <h2>SLA print stress prediction</h2>
-          <p class="paper-venue">Surrogate simulation of the pull-up process in bottom-up stereolithography.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/SLAPred_CAD_2018">Code</a><a class="button" href="../publications/#sla-journal">Publication</a></div>
-        </article><article class="link-card">
-          <h2>3D Slicer Inventor add-in</h2>
-          <p class="paper-venue">CAD slicing tools for the published SLA stress-prediction workflow.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019">Code</a><a class="button" href="../publications/#sla-stress">Publication</a></div>
-        </article><article class="link-card">
-          <h2>HexGen and Hex2Spline</h2>
-          <p class="paper-venue">Hexahedral mesh generation and volumetric spline construction.</p>
-          <div class="action-set" style="margin-top:.65rem"><a class="button" href="https://github.com/GIFTEDLab/HexGen_Hex2Spline">Code</a></div>
-        </article></div></div>
+      <p class="lead">Explore the lab’s software, benchmarks and data alongside the papers that describe them.</p>
+      <div class="action-set"><a class="button" href="https://github.com/GIFTEDLab"><img src="../assets/images/github.svg" width="16" height="16" alt="">GIFTED Lab on GitHub</a></div>
+    </div></header><div class="section wrap">
+      <div class="software-controls" hidden>
+        <form class="filter-fields" role="search" aria-label="Filter projects">
+          <label>Search projects<input name="query" type="search" placeholder="Project, paper or keyword"></label>
+          <label>Research topic<select name="topic"><option value="">All topics</option><option>LLMs in engineering design</option><option>AI evaluation and reliability</option><option>GPU solvers and topology optimization</option><option>Inverse design and materials</option><option>Geometry and manufacturing</option><option>Inspection and reliability</option></select></label>
+          <label>Resource type<select name="type"><option value="">All types</option><option>Software</option><option>Benchmark</option><option>Project overview</option><option>Data</option></select></label>
+          <button class="button" type="reset">Clear</button>
+          <p class="meta filter-status" role="status"></p>
+        </form>
+      </div>
+      <p class="no-results" hidden>No projects match your search. Try a different keyword or clear the filters.</p>
+      <section class="software-group"><h2>LLMs in engineering design</h2><div class="link-grid"><article class="link-card software-card" id="AutoSiMP"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="AutoSiMP LLMs in engineering design AutoSiMP: Autonomous Topology Optimization from Natural Language via LLM-Driven Problem Configuration and Adaptive Solver Control Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>AutoSiMP</h3>
+          <p class="paper-venue">Turn a written design brief into an editable topology optimization problem with loads, supports, passive regions and solver settings.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/AutoSiMP"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for AutoSiMP</span></a><a class="button" href="../publications/#autosimp">Publication</a></div>
+        </article><article class="link-card software-card" id="From-brief-design-to-verified-release"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="From-brief-design-to-verified-release LLMs in engineering design From topology-optimization brief to solver-checked release: separating intent, admissibility and acceptance knowledge for language agents Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>AgenticTO</h3>
+          <p class="paper-venue">Run a design brief through a GPU optimizer and check whether the result meets the engineer’s intent and performance requirements.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/From-brief-design-to-verified-release"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for AgenticTO</span></a><a class="button" href="../publications/#agenticto-solver-checked-release">Publication</a></div>
+        </article><article class="link-card software-card" id="Large-Language-Models-as-Optimization-Controllers"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="Large-Language-Models-as-Optimization-Controllers LLMs in engineering design Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>LLM optimization controllers</h3>
+          <p class="paper-venue">Use solver feedback to let a large language model adjust the continuation schedule during SIMP topology optimization.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Large-Language-Models-as-Optimization-Controllers"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for LLM optimization controllers</span></a><a class="button" href="../publications/#llm-optimization">Publication</a></div>
+        </article><article class="link-card software-card" id="IterSIMP-sigma-LLM-Public-release"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="IterSIMP-sigma-LLM-Public-release LLMs in engineering design IterSIMP-σ: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>IterSIMP-σ</h3>
+          <p class="paper-venue">Test how local changes suggested by a language model affect stress and material distribution during topology optimization.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/IterSIMP-sigma-LLM-Public-release"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for IterSIMP-σ</span></a><a class="button" href="../publications/#itersimp">Publication</a></div>
+        </article><article class="link-card software-card" id="consequence-guided-clarification"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="consequence-guided-clarification LLMs in engineering design Consequence-guided clarification: releasing minimum-compliance topology-optimized designs from incomplete specifications Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>Consequence-guided clarification</h3>
+          <p class="paper-venue">Identify which missing design requirements could change the optimized structure and need clarification before release.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/consequence-guided-clarification"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Consequence-guided clarification</span></a><a class="button" href="../publications/#consequence-guided-clarification">Publication</a></div>
+        </article><article class="link-card software-card" id="Forward-diagnostics"
+            data-topic="LLMs in engineering design" data-type="Software" data-keywords="Forward-diagnostics LLMs in engineering design 2612.08265 Forward diagnostics in agent-guided inverse design under matched end-to-end time caps">
+          <p class="eyebrow">Software</p>
+          <h3>Forward diagnostics for inverse design</h3>
+          <p class="paper-venue">Test when feedback from a physics solver helps a language agent deliver a verified design within a time limit.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Forward-diagnostics"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Forward diagnostics for inverse design</span></a><a class="button" href="https://arxiv.org/abs/2612.08265">arXiv</a></div>
+        </article></div></section><section class="software-group"><h2>AI evaluation and reliability</h2><div class="link-grid"><article class="link-card software-card" id="Evaluating-language-agents-on-exact-restatements-of-structural-optimization-benchmarks"
+            data-topic="AI evaluation and reliability" data-type="Benchmark" data-keywords="Evaluating-language-agents-on-exact-restatements-of-structural-optimization-benchmarks AI evaluation and reliability 2612.08264 Evaluating language agents on exact restatements of structural optimization benchmarks">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Equivalent structural problems</h3>
+          <p class="paper-venue">Test whether changing units, orientation or variable names alters an agent’s solution to the same structural optimization problem.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Evaluating-language-agents-on-exact-restatements-of-structural-optimization-benchmarks"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Equivalent structural problems</span></a><a class="button" href="https://arxiv.org/abs/2612.08264">arXiv</a></div>
+        </article><article class="link-card software-card" id="Certified-feasibility-margins"
+            data-topic="AI evaluation and reliability" data-type="Benchmark" data-keywords="Certified-feasibility-margins AI evaluation and reliability 2610.38096 Calculation and rejection diverge in language models tested at known mechanical limits">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Certified feasibility margins</h3>
+          <p class="paper-venue">Measure how well language models recognize impossible loads and speeds near the limits of beams and rotating disks.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Certified-feasibility-margins"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Certified feasibility margins</span></a><a class="button" href="https://arxiv.org/abs/2610.38096">arXiv</a></div>
+        </article><article class="link-card software-card" id="Paired-flawed-engineering-problems"
+            data-topic="AI evaluation and reliability" data-type="Benchmark" data-keywords="Paired-flawed-engineering-problems AI evaluation and reliability Language models can notice an impossible engineering problem yet still report it as solved Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Paired engineering problems</h3>
+          <p class="paper-venue">Compare language model responses to valid problems and subtly flawed versions with incompatible requirements.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Paired-flawed-engineering-problems"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Paired engineering problems</span></a><a class="button" href="../publications/#impossible-engineering-problems">Publication</a></div>
+        </article><article class="link-card software-card" id="LLM-counsel"
+            data-topic="AI evaluation and reliability" data-type="Software" data-keywords="LLM-counsel AI evaluation and reliability 2612.06170 Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports">
+          <p class="eyebrow">Software</p>
+          <h3>LLM review of structural calculations</h3>
+          <p class="paper-venue">Compare numerical replay and majority voting when language models review structural calculation reports for errors.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/LLM-counsel"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for LLM review of structural calculations</span></a><a class="button" href="https://arxiv.org/abs/2612.06170">arXiv</a></div>
+        </article><article class="link-card software-card" id="Ranking-Agreements"
+            data-topic="AI evaluation and reliability" data-type="Software" data-keywords="Ranking-Agreements AI evaluation and reliability 2611.06789 Ranking Agreement Does Not Reveal Paragraph-Edit Agreement in Two Released Paper Acceptance Predictors">
+          <p class="eyebrow">Software</p>
+          <h3>Paper rankings and paragraph edits</h3>
+          <p class="paper-venue">Check whether two models that rank papers similarly also agree on which paragraph edits improve a paper’s score.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Ranking-Agreements"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Paper rankings and paragraph edits</span></a><a class="button" href="https://arxiv.org/abs/2611.06789">arXiv</a></div>
+        </article><article class="link-card software-card" id="SMALL-MODEL-J-SPACE"
+            data-topic="AI evaluation and reliability" data-type="Project overview" data-keywords="SMALL-MODEL-J-SPACE AI evaluation and reliability">
+          <p class="eyebrow">Project overview</p>
+          <h3>Small-model J-space</h3>
+          <p class="paper-venue">Study whether a small language model’s internal representation of engineering roles drives its next decision. Only the project description is available.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/SMALL-MODEL-J-SPACE"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Small-model J-space</span></a></div>
+        </article></div></section><section class="software-group"><h2>GPU solvers and topology optimization</h2><div class="link-grid"><article class="link-card software-card" id="TopoGPU"
+            data-topic="GPU solvers and topology optimization" data-type="Software" data-keywords="TopoGPU GPU solvers and topology optimization">
+          <p class="eyebrow">Software</p>
+          <h3>TopoGPU</h3>
+          <p class="paper-venue">Run 3D SIMP topology optimization on a GPU using a Python package, command-line tools and example problems with numerical checks.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/TopoGPU"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for TopoGPU</span></a><a class="button" href="https://doi.org/10.5281/zenodo.20100693">Zenodo</a></div>
+        </article><article class="link-card software-card" id="Fused-Gather-GEMM-Scatter-Kernels"
+            data-topic="GPU solvers and topology optimization" data-type="Software" data-keywords="Fused-Gather-GEMM-Scatter-Kernels GPU solvers and topology optimization Matrix-Free 3D SIMP Topology Optimization with Fused Gather-GEMM-Scatter Kernels Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>Fused Gather-GEMM-Scatter</h3>
+          <p class="paper-venue">Use fused CUDA kernels to solve 3D topology optimization problems without assembling a global stiffness matrix.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Fused Gather-GEMM-Scatter</span></a><a class="button" href="../publications/#fused-kernels">Publication</a></div>
+        </article><article class="link-card software-card" id="Fused-Gather-GEMM-Scatter-Kernels-SMO"
+            data-topic="GPU solvers and topology optimization" data-type="Benchmark" data-keywords="Fused-Gather-GEMM-Scatter-Kernels-SMO GPU solvers and topology optimization">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Fused and node-owned GPU kernels</h3>
+          <p class="paper-venue">Compare two ways of computing finite-element forces on a single GPU with the revised SIMP kernels and performance measurements.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Fused-Gather-GEMM-Scatter-Kernels-SMO"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Fused and node-owned GPU kernels</span></a></div>
+        </article><article class="link-card software-card" id="Mixed-Precision-GMG-SIMP"
+            data-topic="GPU solvers and topology optimization" data-type="Software" data-keywords="Mixed-Precision-GMG-SIMP GPU solvers and topology optimization A Matrix-Free Galerkin Multigrid Solver and Failure-Mode Screen for Single-GPU 3D SIMP Linear Systems Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>Mixed-precision Galerkin multigrid</h3>
+          <p class="paper-venue">Solve 3D SIMP linear systems on one GPU and check for failures in the matrix-free multigrid solver.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Mixed-Precision-GMG-SIMP"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Mixed-precision Galerkin multigrid</span></a><a class="button" href="../publications/#galerkin-multigrid">Publication</a></div>
+        </article><article class="link-card software-card" id="solver-admissibility-and-guarded-floor-selection"
+            data-topic="GPU solvers and topology optimization" data-type="Software" data-keywords="solver-admissibility-and-guarded-floor-selection GPU solvers and topology optimization When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>SIMP density floor selection</h3>
+          <p class="paper-venue">Recompute residuals to detect false convergence and select a minimum material density for GPU multigrid solves.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/solver-admissibility-and-guarded-floor-selection"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for SIMP density floor selection</span></a><a class="button" href="../publications/#simp-density-floor">Publication</a></div>
+        </article><article class="link-card software-card" id="An-admissibility-verified-matrix-free-multigrid-workflow"
+            data-topic="GPU solvers and topology optimization" data-type="Software" data-keywords="An-admissibility-verified-matrix-free-multigrid-workflow GPU solvers and topology optimization">
+          <p class="eyebrow">Software</p>
+          <h3>Multigrid preconditioner checks</h3>
+          <p class="paper-venue">Check whether a matrix-free multigrid preconditioner is suitable for conjugate gradients on GPU-optimized structures.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/An-admissibility-verified-matrix-free-multigrid-workflow"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Multigrid preconditioner checks</span></a></div>
+        </article><article class="link-card software-card" id="ml-to-baseline-audit"
+            data-topic="GPU solvers and topology optimization" data-type="Benchmark" data-keywords="ml-to-baseline-audit GPU solvers and topology optimization How the Classical Baseline Shapes Machine-Learning Speed Claims in Topology Optimization Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Topology optimization speed comparisons</h3>
+          <p class="paper-venue">Compare eight machine learning methods with classical solvers to see how the choice of baseline affects reported speedups.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/ml-to-baseline-audit"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Topology optimization speed comparisons</span></a><a class="button" href="../publications/#classical-baselines-topology-speed">Publication</a></div>
+        </article><article class="link-card software-card" id="voxel-elasticity-gpu-records"
+            data-topic="GPU solvers and topology optimization" data-type="Data" data-keywords="voxel-elasticity-gpu-records GPU solvers and topology optimization">
+          <p class="eyebrow">Data</p>
+          <h3>GPU voxel elasticity measurements</h3>
+          <p class="paper-venue">Explore timing, memory use and accuracy for eight GPU implementations of voxel elasticity. Includes run logs and readers for the data.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/voxel-elasticity-gpu-records"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for GPU voxel elasticity measurements</span></a></div>
+        </article><article class="link-card software-card" id="SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS"
+            data-topic="GPU solvers and topology optimization" data-type="Project overview" data-keywords="SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS GPU solvers and topology optimization">
+          <p class="eyebrow">Project overview</p>
+          <h3>Verification of two-scale designs</h3>
+          <p class="paper-venue">Compare checks made during the design search with the final evaluation of the realized structure. Only the project description is available.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/SEARCH-TIME-CERTIFICATES-AND-TERMINAL-ADJUDICATION-IN-REALISED-TWO-SCALE-DESIGNS"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Verification of two-scale designs</span></a></div>
+        </article></div></section><section class="software-group"><h2>Inverse design and materials</h2><div class="link-grid"><article class="link-card software-card" id="Designing-Periodic-Cell"
+            data-topic="Inverse design and materials" data-type="Software" data-keywords="Designing-Periodic-Cell Inverse design and materials Selecting and verifying load-bearing periodic cells for elastic-wave band gaps with numerical acceptance checks Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>AgenticMetamaterials (AMM)</h3>
+          <p class="paper-venue">Select and verify load-bearing periodic cells that block elastic waves in a target frequency range.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Designing-Periodic-Cell"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for AgenticMetamaterials (AMM)</span></a><a class="button" href="../publications/#periodic-cell-band-gaps">Publication</a></div>
+        </article><article class="link-card software-card" id="A-PROPERTY-REGISTRY-CONTRACT-FOR-RETRIEVE-OR-REFUSE-THERMAL-MECHANICAL-LATTICE-SEARCH"
+            data-topic="Inverse design and materials" data-type="Software" data-keywords="A-PROPERTY-REGISTRY-CONTRACT-FOR-RETRIEVE-OR-REFUSE-THERMAL-MECHANICAL-LATTICE-SEARCH Inverse design and materials A property-registry contract for retrieve-or-refuse thermal-mechanical lattice search Shaoliang Yang, Henry Chu, Zu Yashengjiang, and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>Thermal–mechanical lattice search</h3>
+          <p class="paper-venue">Search a registry of lattice properties using a written request. Retrieve a matching cell or identify conflicting constraints.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/A-PROPERTY-REGISTRY-CONTRACT-FOR-RETRIEVE-OR-REFUSE-THERMAL-MECHANICAL-LATTICE-SEARCH"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Thermal–mechanical lattice search</span></a><a class="button" href="../publications/#lattice-registry">Publication</a></div>
+        </article><article class="link-card software-card" id="Budgeted-inverse-design-of-periodic-unit-cells"
+            data-topic="Inverse design and materials" data-type="Benchmark" data-keywords="Budgeted-inverse-design-of-periodic-unit-cells Inverse design and materials 2611.20480 Separating learning from search and feedback in budgeted inverse design of periodic unit cells">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Inverse design of periodic cells</h3>
+          <p class="paper-venue">Compare learning, search and solver feedback when matching stiffness and thermal conductivity targets in at most 30 simulations.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Budgeted-inverse-design-of-periodic-unit-cells"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Inverse design of periodic cells</span></a><a class="button" href="https://arxiv.org/abs/2611.20480">arXiv</a></div>
+        </article><article class="link-card software-card" id="IH-GAN_CMAME_2022"
+            data-topic="Inverse design and materials" data-type="Software" data-keywords="IH-GAN_CMAME_2022 Inverse design and materials IH-GAN: A Conditional Generative Model for Implicit Surface-Based Inverse Design of Cellular Structures Jun Wang, Wei (Wayne) Chen, Daicong Da, Mark Fuge, and Rahul Rai">
+          <p class="eyebrow">Software</p>
+          <h3>IH-GAN</h3>
+          <p class="paper-venue">Generate cellular structures from target material properties using implicit surfaces and a conditional generative adversarial network.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/IH-GAN_CMAME_2022"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for IH-GAN</span></a><a class="button" href="../publications/#ih-gan">Publication</a></div>
+        </article><article class="link-card software-card" id="CEBGAN_JMD_2021"
+            data-topic="Inverse design and materials" data-type="Software" data-keywords="CEBGAN_JMD_2021 Inverse design and materials Inverse Design of 2D Airfoils using Conditional Generative Models and Surrogate Log-Likelihoods Qiuyi Chen, Jun Wang, Phillip Pope, Wei (Wayne) Chen, and Mark Fuge">
+          <p class="eyebrow">Software</p>
+          <h3>CEBGAN</h3>
+          <p class="paper-venue">Generate and optimize two-dimensional airfoils for target aerodynamic performance with conditional generative models.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/CEBGAN_JMD_2021"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for CEBGAN</span></a><a class="button" href="../publications/#conditional-airfoils">Publication</a></div>
+        </article><article class="link-card software-card" id="airfoil-param-benchmark"
+            data-topic="Inverse design and materials" data-type="Benchmark" data-keywords="airfoil-param-benchmark Inverse design and materials 2612.05269 A matched-budget benchmark of airfoil parameterizations with XFOIL verification and a database-lookup baseline">
+          <p class="eyebrow">Benchmark</p>
+          <h3>Airfoil parameterization benchmark</h3>
+          <p class="paper-venue">Compare airfoil representations under the same simulation budget using XFOIL verification and a database lookup baseline.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/airfoil-param-benchmark"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Airfoil parameterization benchmark</span></a><a class="button" href="https://arxiv.org/abs/2612.05269">arXiv</a></div>
+        </article></div></section><section class="software-group"><h2>Geometry and manufacturing</h2><div class="link-grid"><article class="link-card software-card" id="TPDLF_CAD_2025"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="TPDLF_CAD_2025 Geometry and manufacturing Triple-parametric autoencoder for 2D reparameterization via Bézier, B-spline, and NURBS representations Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>TPDLF</h3>
+          <p class="paper-venue">Use a single autoencoder to represent 2D curves with Bézier, B-spline and NURBS parameterizations.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/TPDLF_CAD_2025"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for TPDLF</span></a><a class="button" href="../publications/#triple-parametric">Publication</a></div>
+        </article><article class="link-card software-card" id="HexGen_Hex2Spline"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="HexGen_Hex2Spline Geometry and manufacturing">
+          <p class="eyebrow">Software</p>
+          <h3>HexGen and Hex2Spline</h3>
+          <p class="paper-venue">Generate hexahedral meshes and volumetric splines for isogeometric analysis with tools from Yongjie Jessica Zhang’s group at Carnegie Mellon.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/HexGen_Hex2Spline"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for HexGen and Hex2Spline</span></a></div>
+        </article><article class="link-card software-card" id="Learn_to_compose_IDETC_2020"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="Learn_to_compose_IDETC_2020 Geometry and manufacturing Learning to Abstract and Compose Mechanical Device Function and Behavior Jun Wang, Kevin Chiu, and Mark Fuge">
+          <p class="eyebrow">Software</p>
+          <h3>Learn to compose</h3>
+          <p class="paper-venue">Combine graph neural networks and pipe-flow simulations to predict how fluid components behave when assembled into a device.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Learn_to_compose_IDETC_2020"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Learn to compose</span></a><a class="button" href="../publications/#mechanical-device-composition">Publication</a></div>
+        </article><article class="link-card software-card" id="3d_Slicer_Inventor_Add-In_IJAMT_2019"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="3d_Slicer_Inventor_Add-In_IJAMT_2019 Geometry and manufacturing Deep Learning-Based Stress Prediction for Bottom-Up SLA 3D Printing Process Aditya Khadilkar, Jun Wang, and Rahul Rai">
+          <p class="eyebrow">Software</p>
+          <h3>3D Slicer Inventor add-in</h3>
+          <p class="paper-venue">Slice CAD parts in Autodesk Inventor to prepare layer geometry for stereolithography simulations.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/3d_Slicer_Inventor_Add-In_IJAMT_2019"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for 3D Slicer Inventor add-in</span></a><a class="button" href="../publications/#sla-stress">Publication</a></div>
+        </article><article class="link-card software-card" id="SLAPred_CAD_2018"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="SLAPred_CAD_2018 Geometry and manufacturing Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-lithography Jun Wang, Sonjoy Das, Rahul Rai, and Chi Zhou">
+          <p class="eyebrow">Software</p>
+          <h3>SLA print stress prediction</h3>
+          <p class="paper-venue">Predict stresses during the pull-up step of bottom-up stereolithography using a data-driven simulation model.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/SLAPred_CAD_2018"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for SLA print stress prediction</span></a><a class="button" href="../publications/#sla-journal">Publication</a></div>
+        </article><article class="link-card software-card" id="ID_Conduction_IDETC_2022"
+            data-topic="Geometry and manufacturing" data-type="Software" data-keywords="ID_Conduction_IDETC_2022 Geometry and manufacturing Mean Squared Error May Lead You Astray When Optimizing Your Inverse Design Methods Shai Bernard, Jun Wang, Mark Fuge">
+          <p class="eyebrow">Software</p>
+          <h3>Inverse design for heat conduction</h3>
+          <p class="paper-venue">Evaluate how learned starting designs affect topology optimization of two-dimensional heat sinks.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/ID_Conduction_IDETC_2022"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Inverse design for heat conduction</span></a><a class="button" href="../publications/#mse-conference">Publication</a></div>
+        </article></div></section><section class="software-group"><h2>Inspection and reliability</h2><div class="link-grid"><article class="link-card software-card" id="SafeRestore"
+            data-topic="Inspection and reliability" data-type="Software" data-keywords="SafeRestore Inspection and reliability SafeRestore: Detector-Relative Risk Certificates for Selective Industrial Image Restoration Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Software</p>
+          <h3>SafeRestore</h3>
+          <p class="paper-venue">Choose between raw and restored inspection images to reduce the risk of losing evidence of defects.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/SafeRestore"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for SafeRestore</span></a><a class="button" href="../publications/#saferestore">Publication</a></div>
+        </article><article class="link-card software-card" id="WAFERINSPECTSR-BENCH"
+            data-topic="Inspection and reliability" data-type="Benchmark" data-keywords="WAFERINSPECTSR-BENCH Inspection and reliability Does Super-Resolution Preserve Defect Evidence? A Low-False-Call Benchmark for Semiconductor Inspection Shaoliang Yang and Jun Wang">
+          <p class="eyebrow">Benchmark</p>
+          <h3>WaferInspectSR-Bench</h3>
+          <p class="paper-venue">Test whether super-resolution preserves semiconductor wafer defects at low false alarm rates.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/WAFERINSPECTSR-BENCH"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for WaferInspectSR-Bench</span></a><a class="button" href="../publications/#inspection-super-resolution">Publication</a></div>
+        </article><article class="link-card software-card" id="Empirical-Calibration-and-Conditional-Reliability-Diagnostics"
+            data-topic="Inspection and reliability" data-type="Software" data-keywords="Empirical-Calibration-and-Conditional-Reliability-Diagnostics Inspection and reliability Empirical Calibration and Conditional-Reliability Diagnostics for Bearing RUL Prediction under Operating-Regime Shift Shaoliang Yang, Jun Wang, and Yunsheng Wang">
+          <p class="eyebrow">Software</p>
+          <h3>Bearing life prediction</h3>
+          <p class="paper-venue">Check whether estimates of remaining useful life for bearings stay calibrated as operating conditions change.</p>
+          <div class="paper-actions"><a class="button" href="https://github.com/GIFTEDLab/Empirical-Calibration-and-Conditional-Reliability-Diagnostics"><img src="../assets/images/github.svg" width="16" height="16" alt="">GitHub<span class="sr-only"> repository for Bearing life prediction</span></a><a class="button" href="../publications/#bearing-reliability">Publication</a></div>
+        </article></div></section>
+      <p class="software-source meta"><a href="https://github.com/GIFTEDLab/giftedlab.github.io">Website source on GitHub</a></p>
+    </div>
   </main>
   <footer class="site-footer" id="contact">
       <div class="wrap footer-grid">

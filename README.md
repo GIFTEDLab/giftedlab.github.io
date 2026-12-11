@@ -17,10 +17,12 @@ Open [localhost:8000](http://localhost:8000/).
 | --- | --- |
 | About, openings, research, bios, news, teaching, talks, grants, and links | `_data/lab.json` |
 | Publication records, images, and resource links | `_data/publications.json` |
-| Software list | `_data/software.json` |
+| Software & code catalog | `_data/software.json` |
 | Page layout and templates | `_templates/base.html` and `_scripts/build_site.py` |
 | Typography, layout, and interactions | `assets/site.css` and `assets/site.js` |
 | Site images | `assets/images/` |
+
+For Software & code, add one record per public [GIFTEDLab research repository](https://github.com/orgs/GIFTEDLab/repositories). The page groups projects by `topic` in file order and builds filters from the topic and resource `type`. Use `Project overview` for a README-only repository. Set `paper` to the matching publication ID, or use `arxiv` and `arxiv_title` for a preprint missing from the publication list. The site repository has a separate link below the catalog.
 
 Add a new publication by copying a record in `_data/publications.json`. Use a unique `id`, add the reference and image, and include public PDF and code links when available. Give a research summary an `abstract_source` link. Rebuild and commit the source and generated HTML together. The Pages workflow verifies that the checked-in pages match their sources.
 
