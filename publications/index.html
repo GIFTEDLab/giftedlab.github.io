@@ -12,8 +12,11 @@
   <link rel="canonical" href="https://giftedlab.scu.edu/publications/">
   <title>Publications | GIFTED Lab</title>
   <link rel="icon" href="../assets/images/scu-favicon.png" type="image/png" sizes="32x32">
-  <link rel="stylesheet" href="../assets/site.css?v=3f40b6da23fd">
-  <script src="../assets/site.js?v=b74640801253" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=da31c9d8600c">
+  <link rel="stylesheet" href="../assets/layout.css?v=f2e569ab4ce9">
+  <script src="../assets/site.js?v=51087cb7bcbd" defer></script>
+  <link rel="stylesheet" href="../assets/visitors.css?v=76a6a5fab7f3">
+  <script src="../assets/visitors.js?v=b7f63c3e404b" defer></script>
 </head>
 <body class="publications">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,7 +41,7 @@
       <p class="lead">Explore the GIFTED Lab’s research by year, with graphical abstracts, papers, and code.</p>
       <div class="action-set"><a class="button" href="https://scholar.google.com/citations?user=hnPB1o8AAAAJ&amp;hl=en">Google Scholar</a></div>
     </div></header>
-    <div class="section wrap">
+    <div class="section wrap publication-layout">
       <div class="paper-controls" hidden>
         <form class="filter-fields" role="search" aria-label="Filter publications">
           <label>Search publications<input name="query" type="search" placeholder="Title, author, or keyword"></label>
@@ -48,8 +51,9 @@
         </form>
         <p class="meta filter-status" role="status"></p>
       </div>
-      <p class="no-results" hidden>No publications match these filters.</p>
-      <section class="paper-group" id="year-2026"><h2>2026</h2><div class="paper-list"><article class="paper" id="llm-optimization" data-year="2026" data-type="Journal articles">
+      <div class="publication-results">
+        <p class="no-results" hidden>No publications match these filters.</p>
+        <section class="paper-group" id="year-2026"><h2>2026</h2><div class="paper-list"><article class="paper" id="llm-optimization" data-year="2026" data-type="Journal articles">
       <a class="figure-link paper-figure" href="../assets/images/llmctrl-paper-figure.webp" data-zoom data-caption="Figure from the authors · Large language models as optimization controllers: Adaptive continuation for SIMP topology optimization" data-source="https://nbbllxx0.github.io/assets/pubs/llmctrl_arch.jpg"><img src="../assets/images/llmctrl-paper-figure.webp" alt="Workflow for solver-state observation, guarded LLM control, and SIMP continuation" width="1121" height="1050" decoding="async" loading="lazy"></a>
       <div class="paper-content">
         <p class="paper-meta">2026 · Journal article</p>
@@ -581,6 +585,7 @@
         <div class="paper-actions"><a class="button" href="https://doi.org/10.1115/DETC2016-59723">Paper</a><a class="button" href="https://drive.google.com/file/d/1qNJMW52MPNmA7MBFHRH6vfEsdXRaHwiw/view?usp=sharing">PDF</a><details class="paper-disclosure"><summary class="button">Abstract<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text"><p>The method represents 2D cross-sections as binary grids and trains a neural network on cohesive finite-element simulations. The network rapidly estimates the separation stress distribution for a new stereolithography layer.</p><p class="meta">Research summary. <a href="https://doi.org/10.1115/DETC2016-59723">Full abstract</a></p></div></details><details class="paper-disclosure"><summary class="button">Citation<span class="chevron" aria-hidden="true"></span></summary><div class="abstract-text paper-citation"><p>Jun Wang, Sonjoy Das, Chi Zhou, and Rahul Rai. &quot;Data-Driven Simulation for Fast Prediction of Pull-Up Process in Bottom-Up Stereo-Lithography.&quot; Proceedings of ASME 2016 International Design Engineering Technical Conferences &amp; Computers and Information in Engineering Conference, August 21-24, 2016, Charlotte, North Carolina, USA. <a href="https://doi.org/10.1115/DETC2016-59723">https://doi.org/10.1115/DETC2016-59723</a>. [<a href="https://drive.google.com/file/d/1qNJMW52MPNmA7MBFHRH6vfEsdXRaHwiw/view?usp=sharing">PDF</a>]</p></div></details></div>
       </div>
     </article></div></section>
+      </div>
     </div>
   </main>
   <footer class="site-footer" id="contact">
@@ -591,13 +596,14 @@
           <address><a href="https://www.google.com/maps/search/?api=1&amp;query=500+El+Camino+Real+Santa+Clara+CA+95053">500 El Camino Real, Santa Clara, CA 95053</a><br><a href="mailto:jwang22@scu.edu">jwang22@scu.edu</a></address>
           <div class="action-set"><a class="text-link" href="https://github.com/GIFTEDLab">GitHub</a><a class="text-link" href="https://scholar.google.com/citations?user=hnPB1o8AAAAJ&amp;hl=en&amp;authuser=1">Google Scholar</a><a class="text-link" href="https://www.linkedin.com/in/mejunwang/">LinkedIn</a></div>
         </div>
-        <nav class="footer-nav" aria-label="Explore"><h2>Explore</h2><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../team/">Team</a><a href="../news/">News</a><a href="../teaching/">Teaching</a></nav><nav class="footer-nav" aria-label="Lab resources"><h2>Lab resources</h2><a href="../talk/">Talks</a><a href="../software-and-code/">Software &amp; code</a><a href="../others/">Resources</a><a href="../awards/">Awards &amp; grants</a><a href="../join/">Openings</a></nav>
+        <nav class="footer-nav" aria-label="Explore"><h2>Explore</h2><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../team/">Team</a><a href="../news/">News</a><a href="../teaching/">Teaching</a><a href="../#visitors" data-visitor-link hidden>Visitor map</a></nav><nav class="footer-nav" aria-label="Lab resources"><h2>Lab resources</h2><a href="../talk/">Talks</a><a href="../software-and-code/">Software &amp; code</a><a href="../others/">Resources</a><a href="../awards/">Awards &amp; grants</a><a href="../join/">Openings</a></nav>
       </div>
       <div class="wrap footer-bottom">
         <span>Geometric Informatics for Technology, Engineering, and Design</span>
         <a href="https://www.scu.edu/">Santa Clara University</a>
       </div>
     </footer>
+
   <dialog class="image-viewer" aria-label="Research figure">
     <form method="dialog"><button class="button button-light">Close figure</button></form>
     <img alt="">

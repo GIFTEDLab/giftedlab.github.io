@@ -75,7 +75,11 @@ def asset_version(filename):
 
 
 STYLE_VERSION = asset_version("site.css")
+LAYOUT_VERSION = asset_version("layout.css")
 SCRIPT_VERSION = asset_version("site.js")
+VISITOR_STYLES = asset_version("visitors.css")
+VISITOR_SCRIPT = asset_version("visitors.js")
+VISITOR_MAP = (REPO / "_templates" / "visitors.html").read_text(encoding="utf-8")
 
 
 def url(route=""):
@@ -144,6 +148,8 @@ def footer():
     blocks = []
     for heading, items in (("Explore", NAV), ("Lab resources", MORE + [("join", "Openings")])):
         navigation = "".join(link(url(route), label) for route, label in items)
+        if heading == "Explore":
+            navigation += f'<a href="{url()}#visitors" data-visitor-link hidden>Visitor map</a>'
         blocks.append(f'<nav class="footer-nav" aria-label="{heading}"><h2>{heading}</h2>{navigation}</nav>')
     return f"""<footer class="site-footer" id="contact">
       <div class="wrap footer-grid">
@@ -308,7 +314,7 @@ def area_index(on_research_page=False):
             continue
         links.append(
             f'<a href="#{key}"><span>{escape(area["label"])}</span>'
-            f'<span class="topic-count">{count}<span class="sr-only"> publications</span></span></a>'
+            f'<span class="topic-count"><span class="count-value">{count}</span><span class="sr-only"> publications</span></span></a>'
         )
     return f'<nav class="topic-index" id="topics" aria-label="Research topics">{"".join(links)}</nav>'
 
@@ -458,8 +464,22 @@ def research_page():
         </section>""")
     return f"""{page_heading("Research", LAB["research_intro"])}
     <div class="wrap section" id="project-gallery">
-      {area_index(on_research_page=True)}
-      {"".join(sections)}
+      <div class="research-sidebar">
+        <div class="research-controls" hidden>
+          <form class="filter-fields" role="search" aria-label="Filter research">
+            <label>Search research<input name="query" type="search" placeholder="Topic, author, or keyword"></label>
+            <div class="research-status" hidden>
+              <span class="meta filter-status" role="status"></span>
+              <button class="text-link" type="reset">Clear</button>
+            </div>
+          </form>
+        </div>
+        {area_index(on_research_page=True)}
+      </div>
+      <div class="research-sections">
+        <p class="no-results" hidden>No research matches this search.</p>
+        {"".join(sections)}
+      </div>
     </div>"""
 
 
@@ -479,7 +499,7 @@ def publications_page():
         ["Explore the GIFTED Lab’s research by year, with graphical abstracts, papers, and code."],
         button(SCHOLAR, "Google Scholar"))
     return f"""{heading}
-    <div class="section wrap">
+    <div class="section wrap publication-layout">
       <div class="paper-controls" hidden>
         <form class="filter-fields" role="search" aria-label="Filter publications">
           <label>Search publications<input name="query" type="search" placeholder="Title, author, or keyword"></label>
@@ -489,8 +509,10 @@ def publications_page():
         </form>
         <p class="meta filter-status" role="status"></p>
       </div>
-      <p class="no-results" hidden>No publications match these filters.</p>
-      {"".join(groups)}
+      <div class="publication-results">
+        <p class="no-results" hidden>No publications match these filters.</p>
+        {"".join(groups)}
+      </div>
     </div>"""
 
 
@@ -714,9 +736,11 @@ def write_page(slug, title, description, content):
     canonical = "" if status_page else f'<link rel="canonical" href="{SITE_URL}{slug + "/" if slug else ""}">'
     html = BASE.substitute(
         root=ROOT, site_url=SITE_URL, title=escape(title), description=escape(description),
-        style_version=STYLE_VERSION, script_version=SCRIPT_VERSION,
+        style_version=STYLE_VERSION, layout_version=LAYOUT_VERSION, script_version=SCRIPT_VERSION,
+        visitor_script=VISITOR_SCRIPT, visitor_styles=VISITOR_STYLES,
         page_class=slug or "home", canonical=canonical,
         header=header(slug), content=content, footer=footer(),
+        visitor_map=VISITOR_MAP if not slug else "",
     ).replace(ROOT, rel)
     normalized = "\n".join(line.rstrip() for line in html.splitlines()) + "\n"
     path.write_text(normalized, encoding="utf-8", newline="\n")

@@ -13,7 +13,10 @@
   <title>$title</title>
   <link rel="icon" href="${root}assets/images/scu-favicon.png" type="image/png" sizes="32x32">
   <link rel="stylesheet" href="${root}assets/site.css?v=$style_version">
+  <link rel="stylesheet" href="${root}assets/layout.css?v=$layout_version">
   <script src="${root}assets/site.js?v=$script_version" defer></script>
+  <link rel="stylesheet" href="${root}assets/visitors.css?v=$visitor_styles">
+  <script src="${root}assets/visitors.js?v=$visitor_script" defer></script>
 </head>
 <body class="$page_class">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,6 +25,7 @@
     $content
   </main>
   $footer
+  $visitor_map
   <dialog class="image-viewer" aria-label="Research figure">
     <form method="dialog"><button class="button button-light">Close figure</button></form>
     <img alt="">

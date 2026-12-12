@@ -19,7 +19,8 @@ Open [localhost:8000](http://localhost:8000/).
 | Publication records, images, and resource links | `_data/publications.json` |
 | Software & code catalog | `_data/software.json` |
 | Page layout and templates | `_templates/base.html` and `_scripts/build_site.py` |
-| Typography, layout, and interactions | `assets/site.css` and `assets/site.js` |
+| Typography, banners, archive layouts, and search | `assets/site.css`, `assets/layout.css`, and `assets/site.js` |
+| Visitor map | `_templates/visitors.html`, `assets/visitors.css`, `assets/visitors.js`, and `assets/map-positions.js` |
 | Site images | `assets/images/` |
 
 Edit `home.news` in `_data/lab.json` in newest-first order. Keep each story’s `id` stable so existing links keep working. Give it a category in `kind`, the original announcement in `html`, and one visual. Use `paper` for a publication ID, `person` for a team member ID, or `image` for a specific photograph or illustration. Add a `featured` object with `title`, `year` and `venue` to show the same story and image on Home.
@@ -39,6 +40,12 @@ Every record needs an `area` matching an ID in `_data/lab.json` under `research`
 For each homepage research card, set `cover_paper` in `_data/lab.json` to a paper ID from that topic. The card uses the paper’s graphical abstract by default. An optional `cover_image` selects a different figure from the same publication. Keep its original URL in `source`, and include a figure link and credit when available. The magnifier opens the figure with the publication citation.
 
 The Home banner opens with `home.research_overview`, which links to the Research page. Slide 2 shows `home.research_areas_figure`. Selecting it opens the full-size illustration with a link to the eight research topics. The following slides and the Selected publications list use `home.selection` in `_data/lab.json`. It includes papers strictly above the citation threshold plus journal articles and arXiv preprints from the selected focus areas and year. To refresh the Google Scholar snapshot, update `scholar_as_of` and `scholar_citations` using publication IDs. The optional `short_title` on a publication supplies its banner caption. The `first_slide` entry sets the first publication after the two illustrations. The banner advances every seven seconds unless paused or offscreen, and starts paused when reduced motion is enabled.
+
+## Visitor map
+
+The map below the Home footer and its navigation link remain hidden until a statistics service returns visits. The default build leaves the service disconnected. The widget makes no analytics requests and stores no visitor identifiers in this configuration.
+
+To enable it, first set up a private collector and check that its retention and access controls match the visitor disclosure. Set `data-endpoint` on the `visitors.js` script in `_templates/base.html` to the collector's HTTPS base URL ending in a slash. The widget sends page events to `visit` and reads country totals from `summary?days=30` (also 7 and 90). Keep credentials and individual visit records outside this public repository. The map uses [Natural Earth](https://www.naturalearthdata.com/) geography.
 
 ## Sources
 

@@ -41,6 +41,7 @@ if (banner) {
   const pause = banner.querySelector(".banner-toggle");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let current = 0;
+  let visibleSlide = slides[0];
   let paused = reducedMotion.matches;
   let inView = true;
   let hovering = false;
@@ -52,10 +53,23 @@ if (banner) {
     timer = window.setTimeout(() => showSlide(1), 7000);
   }
 
-  function showSlide(step) {
-    slides[current].hidden = true;
+  async function showSlide(step) {
     current = (current + step + slides.length) % slides.length;
-    slides[current].hidden = false;
+    const nextSlide = slides[current];
+    const image = nextSlide.querySelector("img");
+    image.loading = "eager";
+    // Keep the last illustration in view while a large figure is decoded.
+    if (image.decode) {
+      try { await image.decode(); } catch { /* Leave the linked caption and alt text available. */ }
+    }
+    if (nextSlide !== slides[current]) return;
+    if (visibleSlide !== nextSlide) {
+      visibleSlide.inert = true;
+      visibleSlide.hidden = true;
+      nextSlide.inert = false;
+      nextSlide.hidden = false;
+      visibleSlide = nextSlide;
+    }
     counter.textContent = `${current + 1} / ${slides.length}`;
     slides[(current + 1) % slides.length].querySelector("img").loading = "eager";
     scheduleSlide();
@@ -102,20 +116,30 @@ if (banner) {
   }
 }
 
-const search = document.querySelector(".paper-controls, .software-controls");
+const search = document.querySelector(".paper-controls, .software-controls, .research-controls");
 if (search) {
   const form = search.querySelector("form");
   const results = search.querySelector("[role=status]");
   const software = search.classList.contains("software-controls");
-  const groups = document.querySelectorAll(software ? ".software-group" : ".paper-group");
+  const research = search.classList.contains("research-controls");
+  const groups = document.querySelectorAll(software ? ".software-group" : research ? ".research-topic" : ".paper-group");
   const itemSelector = software ? ".software-card" : ".paper";
-  const items = [...document.querySelectorAll(software ? ".software-card" : ".paper-group .paper")];
+  const items = [...document.querySelectorAll(itemSelector)];
   const filters = [...form.querySelectorAll("select")];
   const empty = document.querySelector(".no-results");
+  const topicLinks = new Map([...document.querySelectorAll(".research .topic-index a")].map(link =>
+    [document.getElementById(link.hash.slice(1)), link]
+  ));
+  const sidebar = document.querySelector(".research-sidebar, .paper-controls");
+  const list = document.querySelector(".research-sections, .publication-results");
   const searchText = new Map(items.map((item) => {
-    const text = software
+    let text = software
       ? item.dataset.keywords + " " + item.textContent
       : item.querySelector(".paper-content").textContent;
+    if (research) {
+      const topic = item.closest(".research-topic");
+      text += " " + topic.querySelector("h2").textContent + " " + topicLinks.get(topic).firstElementChild.textContent;
+    }
     return [item, normalize(text)];
   }));
 
@@ -124,7 +148,20 @@ if (search) {
     return software ? lower.replace(/[-_–—]/g, " ").replace(/σ/g, "sigma") : lower;
   }
 
-  function filterItems() {
+  function markTopic() {
+    const line = Math.max(120, innerHeight * 0.28);
+    let current;
+    for (const [topic, link] of topicLinks) {
+      if (topic.hidden) continue;
+      if (!current || topic.getBoundingClientRect().top <= line) current = link;
+    }
+    for (const link of topicLinks.values()) {
+      if (link === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+  }
+
+  function filterItems(event) {
     const query = normalize(form.elements.query.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     for (const item of items) {
@@ -133,15 +170,39 @@ if (search) {
       item.hidden = !(matchesText && matchesFilters);
       if (!item.hidden) count++;
     }
-    for (const group of groups) group.hidden = !group.querySelector(itemSelector + ":not([hidden])");
+    for (const group of groups) {
+      const visible = group.querySelectorAll(itemSelector + ":not([hidden])").length;
+      group.hidden = visible === 0;
+      if (research) {
+        const link = topicLinks.get(group);
+        link.hidden = group.hidden;
+        link.querySelector(".count-value").textContent = String(visible);
+      }
+    }
+    if (research) {
+      form.querySelector(".research-status").hidden = !query.length;
+      markTopic();
+    }
     results.textContent = `${count} of ${items.length} ${software ? "projects" : "works"}`;
     empty.hidden = count > 0;
+    // Make the first result visible when filtering partway down a long list.
+    if (event && sidebar && getComputedStyle(sidebar).position === "sticky" &&
+        list.getBoundingClientRect().top < document.querySelector(".site-header").offsetHeight) {
+      list.scrollIntoView({behavior: "instant"});
+    }
   }
 
+  if (research) {
+    window.addEventListener("scroll", markTopic, {passive: true});
+    window.addEventListener("resize", markTopic);
+  }
   form.addEventListener("input", filterItems);
   form.addEventListener("change", filterItems);
   form.addEventListener("submit", (event) => event.preventDefault());
-  form.addEventListener("reset", () => window.requestAnimationFrame(filterItems));
+  form.addEventListener("reset", event => {
+    window.requestAnimationFrame(() => filterItems(event));
+    if (research) form.elements.query.focus({preventScroll: true});
+  });
   search.hidden = false;
   filterItems();
 }

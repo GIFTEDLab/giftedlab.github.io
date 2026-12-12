@@ -12,8 +12,11 @@
   <link rel="canonical" href="https://giftedlab.scu.edu/research/">
   <title>Research | GIFTED Lab</title>
   <link rel="icon" href="../assets/images/scu-favicon.png" type="image/png" sizes="32x32">
-  <link rel="stylesheet" href="../assets/site.css?v=3f40b6da23fd">
-  <script src="../assets/site.js?v=b74640801253" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=da31c9d8600c">
+  <link rel="stylesheet" href="../assets/layout.css?v=f2e569ab4ce9">
+  <script src="../assets/site.js?v=51087cb7bcbd" defer></script>
+  <link rel="stylesheet" href="../assets/visitors.css?v=76a6a5fab7f3">
+  <script src="../assets/visitors.js?v=b7f63c3e404b" defer></script>
 </head>
 <body class="research">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,8 +42,21 @@
 
     </div></header>
     <div class="wrap section" id="project-gallery">
-      <nav class="topic-index" id="topics" aria-label="Research topics"><a href="#human-ai"><span>LLMs in engineering design</span><span class="topic-count">9<span class="sr-only"> publications</span></span></a><a href="#gpu-acceleration"><span>GPU acceleration</span><span class="topic-count">4<span class="sr-only"> publications</span></span></a><a href="#data-driven-design"><span>Inverse and generative design</span><span class="topic-count">15<span class="sr-only"> publications</span></span></a><a href="#topology-optimization"><span>Topology optimization</span><span class="topic-count">7<span class="sr-only"> publications</span></span></a><a href="#geometric-modeling"><span>Geometric modeling and CAD</span><span class="topic-count">5<span class="sr-only"> publications</span></span></a><a href="#architected-materials"><span>Architected materials</span><span class="topic-count">11<span class="sr-only"> publications</span></span></a><a href="#manufacturing-simulation"><span>Manufacturing and simulation</span><span class="topic-count">5<span class="sr-only"> publications</span></span></a><a href="#inspection-reliability"><span>Inspection and reliability</span><span class="topic-count">3<span class="sr-only"> publications</span></span></a></nav>
-      <section class="research-topic" id="human-ai" aria-labelledby="human-ai-heading">
+      <div class="research-sidebar">
+        <div class="research-controls" hidden>
+          <form class="filter-fields" role="search" aria-label="Filter research">
+            <label>Search research<input name="query" type="search" placeholder="Topic, author, or keyword"></label>
+            <div class="research-status" hidden>
+              <span class="meta filter-status" role="status"></span>
+              <button class="text-link" type="reset">Clear</button>
+            </div>
+          </form>
+        </div>
+        <nav class="topic-index" id="topics" aria-label="Research topics"><a href="#human-ai"><span>LLMs in engineering design</span><span class="topic-count"><span class="count-value">9</span><span class="sr-only"> publications</span></span></a><a href="#gpu-acceleration"><span>GPU acceleration</span><span class="topic-count"><span class="count-value">4</span><span class="sr-only"> publications</span></span></a><a href="#data-driven-design"><span>Inverse and generative design</span><span class="topic-count"><span class="count-value">15</span><span class="sr-only"> publications</span></span></a><a href="#topology-optimization"><span>Topology optimization</span><span class="topic-count"><span class="count-value">7</span><span class="sr-only"> publications</span></span></a><a href="#geometric-modeling"><span>Geometric modeling and CAD</span><span class="topic-count"><span class="count-value">5</span><span class="sr-only"> publications</span></span></a><a href="#architected-materials"><span>Architected materials</span><span class="topic-count"><span class="count-value">11</span><span class="sr-only"> publications</span></span></a><a href="#manufacturing-simulation"><span>Manufacturing and simulation</span><span class="topic-count"><span class="count-value">5</span><span class="sr-only"> publications</span></span></a><a href="#inspection-reliability"><span>Inspection and reliability</span><span class="topic-count"><span class="count-value">3</span><span class="sr-only"> publications</span></span></a></nav>
+      </div>
+      <div class="research-sections">
+        <p class="no-results" hidden>No research matches this search.</p>
+        <section class="research-topic" id="human-ai" aria-labelledby="human-ai-heading">
           <div class="topic-heading">
             <h2 id="human-ai-heading">Human–AI collaboration in engineering design</h2>
             <a class="text-link" href="#topics">All topics <span aria-hidden="true">↑</span></a>
@@ -628,6 +644,7 @@
       </div>
     </article></div>
         </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer" id="contact">
@@ -638,13 +655,14 @@
           <address><a href="https://www.google.com/maps/search/?api=1&amp;query=500+El+Camino+Real+Santa+Clara+CA+95053">500 El Camino Real, Santa Clara, CA 95053</a><br><a href="mailto:jwang22@scu.edu">jwang22@scu.edu</a></address>
           <div class="action-set"><a class="text-link" href="https://github.com/GIFTEDLab">GitHub</a><a class="text-link" href="https://scholar.google.com/citations?user=hnPB1o8AAAAJ&amp;hl=en&amp;authuser=1">Google Scholar</a><a class="text-link" href="https://www.linkedin.com/in/mejunwang/">LinkedIn</a></div>
         </div>
-        <nav class="footer-nav" aria-label="Explore"><h2>Explore</h2><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../team/">Team</a><a href="../news/">News</a><a href="../teaching/">Teaching</a></nav><nav class="footer-nav" aria-label="Lab resources"><h2>Lab resources</h2><a href="../talk/">Talks</a><a href="../software-and-code/">Software &amp; code</a><a href="../others/">Resources</a><a href="../awards/">Awards &amp; grants</a><a href="../join/">Openings</a></nav>
+        <nav class="footer-nav" aria-label="Explore"><h2>Explore</h2><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../team/">Team</a><a href="../news/">News</a><a href="../teaching/">Teaching</a><a href="../#visitors" data-visitor-link hidden>Visitor map</a></nav><nav class="footer-nav" aria-label="Lab resources"><h2>Lab resources</h2><a href="../talk/">Talks</a><a href="../software-and-code/">Software &amp; code</a><a href="../others/">Resources</a><a href="../awards/">Awards &amp; grants</a><a href="../join/">Openings</a></nav>
       </div>
       <div class="wrap footer-bottom">
         <span>Geometric Informatics for Technology, Engineering, and Design</span>
         <a href="https://www.scu.edu/">Santa Clara University</a>
       </div>
     </footer>
+
   <dialog class="image-viewer" aria-label="Research figure">
     <form method="dialog"><button class="button button-light">Close figure</button></form>
     <img alt="">
