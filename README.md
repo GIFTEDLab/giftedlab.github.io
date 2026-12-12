@@ -43,9 +43,9 @@ The Home banner opens with `home.research_overview`, which links to the Research
 
 ## Visitor map
 
-The map below the Home footer and its navigation link remain hidden until a statistics service returns visits. The default build leaves the service disconnected. The widget makes no analytics requests and stores no visitor identifiers in this configuration.
+The map below the Home footer shows aggregate counts from the `giftedlab-visits` Cloudflare Worker. Only pages on `https://giftedlab.scu.edu` use the service. Local previews, mirrors and 404 pages never count. The widget and its footer link stay hidden if there are no visits or the service is unavailable. To disconnect the counter, remove `data-endpoint` from the visitor script in `_templates/base.html` and rebuild.
 
-To enable it, first set up a private collector and check that its retention and access controls match the visitor disclosure. Set `data-endpoint` on the `visitors.js` script in `_templates/base.html` to the collector's HTTPS base URL ending in a slash. The widget sends page events to `visit` and reads country totals from `summary?days=30` (also 7 and 90). Keep credentials and individual visit records outside this public repository. The map uses [Natural Earth](https://www.naturalearthdata.com/) geography.
+The client sends the page identifier and a random per-tab token to `visit`. It skips recording when Global Privacy Control or Do Not Track is enabled. Home reads totals from `summary?days=30` (also 7 and 90). Other pages check `available` to show the link. An hourly job expires private event records and old country totals. Keep the footer disclosure and the service retention settings in sync. Keep credentials, database exports and individual visitor records outside this public repository. The map uses [Natural Earth](https://www.naturalearthdata.com/) geography.
 
 ## Sources
 

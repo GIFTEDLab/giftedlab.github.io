@@ -56,6 +56,11 @@
 .visit-privacy summary span { display:grid; place-items:center; width:1.05rem; height:1.05rem; border:1.35px solid; border-radius:50%; line-height:1; font-weight:700; font-size:.8rem; }
 .visit-privacy summary:hover { text-decoration:underline; }
 .visit-privacy p { margin-top:.63rem; }
+.footer-bottom .visit-privacy { font-size:inherit; }
+.footer-bottom .visit-privacy summary { cursor:pointer; white-space:nowrap; }
+.footer-bottom:has(.visit-privacy[open]) { flex-wrap:wrap; }
+.footer-bottom .visit-privacy[open] { order:1; width:100%; max-width:none; }
+.footer-bottom .visit-privacy p { max-width:84ch; }
 .map-credit { font-size:.82rem; color:var(--muted); white-space:nowrap; }
 .map-credit a { color:inherit; }
 .location-dialog { width:min(92vw,34rem); padding:1.55rem; border:0; border-radius:10px; color:var(--black); box-shadow:0 16px 60px #0002; }

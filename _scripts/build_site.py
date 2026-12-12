@@ -163,6 +163,11 @@ def footer():
       </div>
       <div class="wrap footer-bottom">
         <span>{EXPANSION}</span>
+        <details class="visit-privacy">
+          <summary><span aria-hidden="true">i</span>Visitor privacy</summary>
+          <p>The GIFTED Lab uses Cloudflare to count visits. The lab keeps the page, time, approximate country and IP address in a private log for up to 30 days. Only totals appear on the map. We keep daily country totals for 90 days.</p>
+          <p>A random identifier in this tab helps count visits. A new visit starts after 30 minutes of inactivity. To opt out of the counter, enable Global Privacy Control or Do Not Track in your browser.</p>
+        </details>
         {link(SCU, "Santa Clara University")}
       </div>
     </footer>"""

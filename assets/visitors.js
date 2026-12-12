@@ -1,8 +1,8 @@
 (() => {
   'use strict';
-  // The site is inert until an approved endpoint is configured by the host.
+  // Keep local builds, mirrors and missing pages out of the live statistics.
   const endpoint = document.currentScript.dataset.endpoint;
-  if (!endpoint) return;
+  if (!endpoint || location.origin !== 'https://giftedlab.scu.edu' || document.body.classList.contains('404')) return;
   const api = new URL(endpoint, location.href);
   const page = document.body.className;
   const widget = document.getElementById('visitors');
@@ -22,7 +22,7 @@
   }
 
   async function countPage() {
-    if (page === '404' || navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
+    if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
     if (document.prerendering) await new Promise(done => document.addEventListener('prerenderingchange',done,{once:true}));
     try {
       await fetch(new URL('visit',api), {...options,method:'POST',headers:{'Content-Type':'application/json'},
@@ -44,8 +44,9 @@
   }
   const recorded = countPage();
   if (!widget) {
-    if (links.length) recorded.then(()=>summary(30)).then(data=>{
-      if (data?.visits) revealLinks();
+    // Other pages only need to know whether the footer link should be visible.
+    if (links.length) recorded.then(()=>fetch(new URL('available',api),options)).then(response=>{
+      if (response.status === 204) revealLinks();
     }).catch(()=>{});
     return;
   }
@@ -108,7 +109,7 @@
       const pin = document.createElement('button');
       pin.type='button';
       pin.className='visit-dot';
-      pin.setAttribute('aria-label',names.of(entry.country)+', '+count(entry.visits)+' visits');
+      pin.setAttribute('aria-label',names.of(entry.country)+', '+count(entry.visits)+(entry.visits===1?' visit':' visits'));
       pin.style.left=(point[0]/8.4)+'%';
       pin.style.top=(point[1]/3.54)+'%';
       pin.style.setProperty('--diameter', (8+17*Math.sqrt(entry.visits/max))+'px');
@@ -162,7 +163,7 @@
     get('.visit-top-list').replaceChildren(...data.locations.slice(0,5).map(e=>countryRow(e,false)));
     get('.visit-show-all').disabled=!data.locations.length;
     if(!data.locations.length)get('.visit-top-list').textContent='No visits with location data in this period.';
-    get('.visit-period-note').textContent='Last '+data.days+' days  ·  '+count(data.countries)+' countries';
+    get('.visit-period-note').textContent='Last '+data.days+' days  ·  '+count(data.countries)+(data.countries===1?' country':' countries');
     if(first) {
       widget.hidden=false;
       revealLinks();
